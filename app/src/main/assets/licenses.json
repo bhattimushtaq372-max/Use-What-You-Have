@@ -1,0 +1,44 @@
+{
+  "_comment": [
+    "The machine-readable half of the licence record required by CODE PRD §1.5 and §13.",
+    "The Open-source licences screen renders R.string.licenses_body; this file is the",
+    "source that copy is checked against, and the thing to update when a dependency is",
+    "added. Only Apache-2.0, MIT and SIL-OFL-1.1 are allowed — anything else is a build",
+    "review, not an edit here.",
+    "Scope: dependencies that ship inside the APK. Test-only libraries (JUnit, Turbine,",
+    "Espresso, Robolectric, Macrobenchmark) are deliberately absent — they are not",
+    "distributed to users."
+  ],
+  "allowedLicenses": ["Apache-2.0", "MIT", "SIL-OFL-1.1"],
+  "dependencies": [
+    { "name": "AndroidX Core KTX", "coordinates": "androidx.core:core-ktx", "license": "Apache-2.0" },
+    { "name": "AndroidX AppCompat", "coordinates": "androidx.appcompat:appcompat", "license": "Apache-2.0" },
+    { "name": "AndroidX Core SplashScreen", "coordinates": "androidx.core:core-splashscreen", "license": "Apache-2.0" },
+    { "name": "AndroidX Activity Compose", "coordinates": "androidx.activity:activity-compose", "license": "Apache-2.0" },
+    { "name": "AndroidX Lifecycle", "coordinates": "androidx.lifecycle:lifecycle-runtime-ktx, lifecycle-process, lifecycle-viewmodel-compose", "license": "Apache-2.0" },
+    { "name": "AndroidX Navigation Compose", "coordinates": "androidx.navigation:navigation-compose", "license": "Apache-2.0" },
+    { "name": "Jetpack Compose", "coordinates": "androidx.compose.ui:ui, ui-graphics, ui-tooling-preview", "license": "Apache-2.0" },
+    { "name": "Material 3 for Compose", "coordinates": "androidx.compose.material3:material3", "license": "Apache-2.0" },
+    { "name": "AndroidX Room", "coordinates": "androidx.room:room-runtime, room-ktx, room-compiler", "license": "Apache-2.0" },
+    { "name": "AndroidX DataStore", "coordinates": "androidx.datastore:datastore-preferences", "license": "Apache-2.0" },
+    { "name": "AndroidX WorkManager", "coordinates": "androidx.work:work-runtime-ktx", "license": "Apache-2.0" },
+    { "name": "AndroidX CameraX", "coordinates": "androidx.camera:camera-core, camera-camera2, camera-lifecycle, camera-view", "license": "Apache-2.0" },
+    { "name": "AndroidX ProfileInstaller", "coordinates": "androidx.profileinstaller:profileinstaller", "license": "Apache-2.0" },
+    { "name": "ML Kit Object Detection (bundled model)", "coordinates": "com.google.mlkit:object-detection", "license": "Apache-2.0" },
+    { "name": "ML Kit Image Labeling (bundled model)", "coordinates": "com.google.mlkit:image-labeling", "license": "Apache-2.0" },
+    { "name": "Kotlin standard library", "coordinates": "org.jetbrains.kotlin:kotlin-stdlib", "license": "Apache-2.0" },
+    { "name": "kotlinx.coroutines", "coordinates": "org.jetbrains.kotlinx:kotlinx-coroutines-core", "license": "Apache-2.0" },
+    { "name": "kotlinx.serialization", "coordinates": "org.jetbrains.kotlinx:kotlinx-serialization-json", "license": "Apache-2.0" },
+    { "name": "kotlinx.collections.immutable", "coordinates": "org.jetbrains.kotlinx:kotlinx-collections-immutable", "license": "Apache-2.0" },
+    { "name": "Koin", "coordinates": "io.insert-koin:koin-core, koin-androidx-compose, koin-androidx-workmanager", "license": "Apache-2.0" },
+    { "name": "Coil", "coordinates": "io.coil-kt.coil3:coil-compose", "license": "Apache-2.0" },
+    { "name": "Lottie for Android", "coordinates": "com.airbnb.android:lottie-compose", "license": "Apache-2.0" }
+  ],
+  "fonts": [
+    { "name": "Inter", "author": "Rasmus Andersson", "license": "SIL-OFL-1.1" },
+    { "name": "Manrope", "author": "Mikhail Sharanda", "license": "SIL-OFL-1.1" }
+  ],
+  "artwork": {
+    "note": "Every icon is a VectorDrawable authored in this repo and every illustration is drawn in Compose. No paid or third-party icon set, illustration pack or stock photograph is bundled."
+  }
+}

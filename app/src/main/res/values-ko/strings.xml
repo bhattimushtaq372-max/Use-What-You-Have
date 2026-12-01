@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Korean. Korean has one plural form, so the plurals carry only "other" — that is the
+  complete set for this locale, not an omission.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">작은 실천, 큰 변화.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">생각보다 많이 갖고 있어요</string>
+    <string name="onb_1_body">병, 유리병, 상자, 낡은 옷 — 쓰레기가 아니라 재료입니다.</string>
+    <string name="onb_2_title">가진 물건을 조합해 새 쓰임을 만드세요</string>
+    <string name="onb_2_body">이미 갖고 있는 것을 다시 쓰는 창의적인 방법을 찾아보세요.</string>
+    <string name="onb_3_title">기록하고, 나아지고, 바꿔 나가세요.</string>
+    <string name="onb_3_body">진행 상황을 확인하고, 챌린지에 참여하고, 매일 하나씩 바꿔 보세요.</string>
+    <string name="onb_skip">건너뛰기</string>
+    <string name="onb_next">다음</string>
+    <string name="onb_start">만들기 시작</string>
+    <string name="onb_page_indicator">%2$d페이지 중 %1$d페이지</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">알림을 받아 볼까요?</string>
+    <string name="notif_title_highlight">알림</string>
+    <string name="notif_body">하루에 하나씩 아이디어를 보내 드립니다. 스팸도, 계정도 없고, 어떤 데이터도 휴대폰 밖으로 나가지 않습니다.</string>
+    <string name="notif_benefit_daily">매일 하나의 아이디어</string>
+    <string name="notif_benefit_challenge">챌린지 날 알림</string>
+    <string name="notif_benefit_projects">내 물건에 맞는 새 프로젝트</string>
+    <string name="notif_allow">알림 켜기</string>
+    <string name="notif_allow_pre33">알림 켜기</string>
+    <string name="notif_not_now">나중에</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">홈</string>
+    <string name="combine_tab">조합</string>
+    <string name="profile_tab">프로필</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">좋은 아침이에요, %1$s 님 👋</string>
+    <string name="home_greeting_afternoon">안녕하세요, %1$s 님 👋</string>
+    <string name="home_greeting_evening">좋은 저녁이에요, %1$s 님 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="other">사용할 수 있는 물건이 %1$d개 있어요</item>
+    </plurals>
+    <string name="home_streak_unit">일 연속</string>
+    <string name="home_hero_title">오늘은 뭘 만들 수 있을까?</string>
+    <string name="home_hero_body">가진 물건을 고르면 진짜 만들 수 있는 아이디어를 드려요</string>
+    <string name="home_hero_cta">내 물건 조합하기</string>
+    <string name="home_badge_ideas">똑똑한 아이디어</string>
+    <string name="home_badge_save">돈 절약</string>
+    <string name="home_badge_love">가진 것을 아끼기</string>
+    <string name="home_badge_ideas_sub">창의적이고 실용적</string>
+    <string name="home_badge_save_sub">이미 가진 것을 활용</string>
+    <string name="home_badge_love_sub">지속 가능하고 의미 있게</string>
+    <string name="home_pairs_title">두 가지로 하나의 아이디어</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">빠른 모드</string>
+    <string name="home_mode_surprise">알아서 골라 줘</string>
+    <string name="home_mode_surprise_sub">제가 골라 드릴게요</string>
+    <string name="home_mode_zero_buy">안 사기 모드</string>
+    <string name="home_mode_zero_buy_sub">있는 걸로 만들기</string>
+    <string name="home_mode_one_object">하나로 여러 쓰임</string>
+    <string name="home_mode_one_object_sub">다른 쓰임 찾아보기</string>
+    <string name="home_mode_what_if">이렇게 하면?</string>
+    <string name="home_mode_what_if_sub">뜻밖의 조합을 시도해 보세요</string>
+    <string name="home_add_item">물건 추가</string>
+    <string name="home_add_item_sub">카메라, 갤러리 또는 직접 입력</string>
+    <string name="home_throw_title">버리기 전에</string>
+    <string name="home_throw_body">쓰레기통에 넣기 전에 하나만 확인해 보세요.</string>
+    <string name="home_throw_cta">물건 하나 확인</string>
+    <string name="scan_body_single">화면에 물건 하나만 두세요. 확실할 때만 저장합니다.</string>
+    <string name="scan_missed_matches">내 목록에서</string>
+    <string name="home_throw_slot">물건 상자</string>
+    <string name="home_throw_browse">또는 파일에서 선택</string>
+    <string name="throwit_photo_reading">사진을 읽는 중…</string>
+    <string name="throwit_photo_unknown">알아보지 못했어요. 아래 내 물건에서 골라 주세요.</string>
+    <string name="cd_throwit_photo">선택한 사진</string>
+    <string name="home_todays_idea">오늘의 아이디어</string>
+    <string name="home_badge_todays_idea">오늘의 아이디어</string>
+    <string name="home_badge_zero_buy">안 사기</string>
+    <string name="home_badge_saved">%1$s 절약</string>
+    <string name="home_badge_active">진행 중</string>
+    <plurals name="home_item_count">
+        <item quantity="other">%1$d개</item>
+    </plurals>
+    <string name="home_make_this">이거 만들기</string>
+    <string name="home_made_from">내 물건으로 만든 것</string>
+    <string name="home_see_all">전체 보기</string>
+    <string name="home_continue">계속하기</string>
+    <string name="home_join">참여하기</string>
+    <string name="home_stat_items_saved">살린 물건</string>
+    <string name="home_stat_items_saved_sub">버려질 뻔한</string>
+    <string name="home_stat_projects">만든 프로젝트</string>
+    <string name="home_stat_projects_sub">직접 만든</string>
+    <string name="home_stat_money">아낀 돈</string>
+    <string name="home_stat_money_sub">지금까지</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">내 물건</string>
+    <string name="stuff_subtitle">이미 가지고 있는 모든 것</string>
+    <string name="stuff_your_items">내 물건</string>
+    <string name="stuff_sort_by">정렬</string>
+    <string name="stuff_sort_recent">최근 추가순</string>
+    <string name="stuff_sort_most">개수 많은순</string>
+    <string name="stuff_sort_alpha">가나다순</string>
+    <string name="stuff_stat_items">물건</string>
+    <string name="stuff_stat_items_sub">전체</string>
+    <string name="stuff_stat_categories">분류</string>
+    <string name="stuff_stat_categories_sub">정리됨</string>
+    <string name="stuff_stat_projects">프로젝트</string>
+    <string name="stuff_stat_projects_sub">만들 수 있어요</string>
+    <string name="stuff_stat_waste">쓰레기</string>
+    <string name="stuff_stat_waste_sub">줄일 수 있어요</string>
+    <string name="stuff_add_more">물건 더 추가하기</string>
+    <string name="stuff_add_more_body">물건을 많이 추가할수록 더 많은 아이디어를 받을 수 있어요.</string>
+    <string name="stuff_add_item">물건 추가</string>
+    <string name="stuff_empty_title">아직 아무것도 없어요</string>
+    <string name="stuff_empty_body">이미 있는 걸 추가해 보세요. 유리병, 상자, 낡은 티셔츠 같은 것들요. 아무것도 휴대폰 밖으로 나가지 않습니다.</string>
+    <string name="stuff_item_count">%1$d개</string>
+    <string name="stuff_item_count_one">1개</string>
+
+    <!-- Categories -->
+    <string name="cat_all">전체</string>
+    <string name="cat_containers">용기</string>
+    <string name="cat_fabric">천</string>
+    <string name="cat_paper_card">종이·판지</string>
+    <string name="cat_plastic">플라스틱</string>
+    <string name="cat_glass">유리</string>
+    <string name="cat_wood">나무</string>
+    <string name="cat_misc">기타</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">물건 추가</string>
+    <string name="add_search">목록에서 검색</string>
+    <string name="add_quantity">수량</string>
+    <string name="add_photo">사진 추가</string>
+    <string name="add_photo_attached">사진이 추가됨</string>
+    <string name="add_photo_failed">사진을 저장할 공간을 만들지 못했습니다.</string>
+    <string name="add_photo_no_camera">이 기기에는 카메라 앱이 없습니다.</string>
+    <string name="add_pick_first">먼저 목록에서 하나 선택하세요</string>
+    <string name="add_kind_title">무엇과 비슷한가요?</string>
+    <string name="add_kind_hint">가장 비슷한 것을 골라야 아이디어에 쓸 수 있어요. 선택 사항.</string>
+    <string name="stuff_needs_kind">종류를 정하려면 탭하세요</string>
+    <string name="room_all">집 전체</string>
+    <string name="room_kitchen">주방</string>
+    <string name="room_living">거실</string>
+    <string name="room_bedroom">침실</string>
+    <string name="room_bathroom">욕실</string>
+    <string name="room_utility">다용도실</string>
+    <string name="room_outdoor">실외</string>
+    <string name="add_cta">내 물건에 추가</string>
+
+    <!-- Combine -->
+    <string name="combine_title">내 물건 조합하기</string>
+    <string name="combine_subtitle">내 물건 중 2~5개를 고르세요</string>
+    <string name="combine_reset">초기화</string>
+    <string name="combine_hero_title">2~5개를 고르세요</string>
+    <string name="combine_hero_body">무엇이 될 수 있는지 보여 드릴게요</string>
+    <string name="combine_search">내 물건에서 검색</string>
+    <string name="combine_search_placeholder">내 물건에서 검색</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">선택한 물건 (%1$d)</string>
+    <string name="combine_select_hint">최소 2개를 고르세요</string>
+    <string name="combine_cta">조합하기</string>
+    <string name="combine_cta_count">조합하기 (%1$d)</string>
+    <string name="combine_cta_sub">아이디어 찾기</string>
+    <string name="combine_mixing">물건을 섞는 중…</string>
+    <string name="combine_load_1">400개가 넘는 아이디어 확인 중</string>
+    <string name="combine_load_2">가진 물건과 대조 중</string>
+    <string name="combine_load_3">재질 기준으로 점수 매기는 중</string>
+    <string name="combine_load_4">품이 적은 순으로 정렬 중</string>
+    <string name="combine_results">결과</string>
+    <string name="combine_result_count">%1$d가지를 만들 수 있어요</string>
+    <string name="combine_result_count_one">1가지를 만들 수 있어요</string>
+    <string name="combine_filter_all">전체</string>
+    <string name="combine_filter_easy">쉬움</string>
+    <string name="combine_filter_quick">30분 미만</string>
+    <string name="combine_filter_zero_buy">무료</string>
+    <string name="combine_filter_low_budget">저예산</string>
+    <string name="combine_filter_home">집·수납</string>
+    <string name="combine_filter_garden">정원</string>
+    <string name="combine_filter_complete">더 살 것 없음</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="other">%1$d개 모두 사용</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">1개가 더 필요해요</string>
+    <string name="combine_saves">약 %1$s 절약</string>
+    <string name="combine_empty_title">이 조합으로는 마땅한 게 안 나왔어요</string>
+    <string name="combine_almost_title">거의 — 하나만 더</string>
+    <string name="combine_almost_body">이 조합으로 완성되는 건 없지만, 아래는 하나만 더 있으면 됩니다.</string>
+    <string name="combine_empty_body">하나를 빼거나 아래에서 다른 걸로 바꿔 보세요. 길은 늘 있습니다.</string>
+    <string name="combine_needs_kind_title">먼저, 이건 뭔가요?</string>
+    <string name="combine_needs_kind_body">%1$s이(가) 무엇과 비슷한지 아직 정하지 않아서 어떤 아이디어도 쓸 수 없어요. 정해 주면 매칭이 시작됩니다.</string>
+    <string name="combine_needs_kind_cta">무엇인지 정하기</string>
+    <string name="combine_change_items">물건 바꾸기</string>
+    <string name="combine_surprise">알아서 골라 줘</string>
+
+    <!-- Scan -->
+    <string name="scan_title">내 물건 스캔하기</string>
+    <string name="scan_on_device">기기에서 처리</string>
+    <string name="scan_body">선반, 서랍, 쌓아 둔 곳을 비춰 보세요. 알아본 것에 이름을 붙여 드리며, 아무것도 휴대폰 밖으로 나가지 않습니다.</string>
+    <string name="scan_results_title">스캔 결과</string>
+    <string name="scan_rescan">다시 스캔</string>
+    <string name="scan_capture_failed">사진을 찍지 못했어요. 다시 시도해 주세요.</string>
+    <string name="scan_commit_failed">저장하지 못했어요. 아무것도 추가되지 않았습니다 — 다시 시도해 주세요.</string>
+    <plurals name="scan_found">
+        <item quantity="other">%1$d개를 찾았어요</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="other">%1$d개는 인식해서 선택했어요. %2$d개는 이름이 필요합니다 — 아래에서 확인하거나 이름을 바꿔 주세요.</item>
+    </plurals>
+    <string name="scan_detected">이 사진에서 찾음</string>
+    <string name="scan_confidence">확신 %1$d%%</string>
+    <string name="scan_needs_name">이름 필요</string>
+    <string name="scan_in_your_items">내 물건에 있음</string>
+    <string name="scan_confirm_rename">확인 또는 이름 변경</string>
+    <string name="scan_missed_title">놓친 게 있나요?</string>
+    <string name="scan_missed_body">이름을 입력하거나 따로 찍어 주세요. 같은 스캔에 추가해 드립니다.</string>
+    <string name="scan_missed_hint">예: 비스킷 통</string>
+    <string name="scan_shoot_alone">따로 찍기</string>
+    <string name="scan_best_match">이번 스캔에서 가장 잘 맞는 것</string>
+    <plurals name="scan_commit">
+        <item quantity="other">%1$d개를 내 물건에 추가</item>
+    </plurals>
+    <string name="scan_watch_video">이 스캔에 대한 영상 보기</string>
+    <string name="scan_watch_video_sub">어떻게 알아봤는지 확인해 보세요</string>
+    <string name="scan_privacy">내 데이터는 비공개이며 이 기기에만 남습니다.</string>
+    <string name="scan_nothing_title">아무것도 알아보지 못했어요</string>
+    <string name="scan_nothing_body">조금 더 밝게 하거나 하나씩 찍어 보세요. 이름으로 추가하는 건 언제든 가능합니다.</string>
+    <string name="scan_add_by_name">이름으로 추가</string>
+    <string name="scan_pick_from_gallery">갤러리에서 선택</string>
+    <string name="scan_photo_unreadable">이 사진을 읽지 못했습니다.</string>
+    <string name="scan_no_camera_banner">이름으로도 물건을 추가할 수 있어요.</string>
+    <string name="scan_low_light">조금 어둡습니다 — 밝게 하면 더 잘 보여요.</string>
+    <string name="scan_no_link_app">이 기기에는 링크를 열 수 있는 앱이 없습니다.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">소요 시간</string>
+    <string name="project_effort">난이도</string>
+    <string name="project_cost">비용</string>
+    <string name="project_free">무료</string>
+    <string name="project_what_you_need">필요한 것</string>
+    <string name="project_you_have_this">이건 갖고 있어요</string>
+    <string name="project_you_have_all">다 갖고 있어요</string>
+    <string name="project_also_needs">추가로 필요: %1$s</string>
+    <string name="project_optional">선택 사항</string>
+    <string name="project_substitutes">대체품</string>
+    <string name="project_steps">단계</string>
+    <string name="project_see_all_steps">%1$d단계 전체 보기</string>
+    <string name="project_start">만들기 시작</string>
+    <string name="guide_step_of">%2$d단계 중 %1$d단계</string>
+    <string name="guide_step">%1$d단계</string>
+    <string name="guide_done">이 단계 완료</string>
+    <string name="guide_back">이전</string>
+    <string name="guide_next">다음</string>
+    <string name="guide_finish">마치기</string>
+
+    <!-- Completion -->
+    <string name="complete_title">해내셨어요</string>
+    <string name="complete_body">%1$s 완성. %2$s를 아꼈고 %3$s를 쓰레기에서 건졌어요.</string>
+    <string name="complete_stat_project">프로젝트</string>
+    <string name="complete_stat_items">살린 물건</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">내 작품에 저장</string>
+    <string name="complete_share">공유</string>
+    <string name="complete_home">홈으로</string>
+
+    <!-- Discover -->
+    <string name="discover_title">둘러보기</string>
+    <string name="discover_subtitle">이미 가진 것을 최대한 활용할 아이디어와 프로젝트를 찾아보세요.</string>
+    <string name="discover_search">400개 이상의 프로젝트 검색</string>
+    <string name="discover_browse">탐색</string>
+    <string name="discover_collections">모음</string>
+    <string name="discover_view_all">전체 보기</string>
+    <string name="discover_project_count">프로젝트 %1$d개</string>
+    <string name="discover_cat_storage">수납과 정리</string>
+    <string name="discover_cat_garden">정원과 식물</string>
+    <string name="discover_cat_kids">아이와 방학</string>
+    <string name="discover_cat_lighting">조명</string>
+    <string name="discover_cat_gifts">선물</string>
+    <string name="discover_cat_repair">사지 말고 고치기</string>
+    <string name="discover_empty_title">결과가 없어요</string>
+    <string name="discover_empty_body">다른 단어로 검색하거나 아래 분류를 살펴보세요.</string>
+    <string name="discover_all">전체 프로젝트</string>
+    <string name="discover_popular">인기 프로젝트</string>
+    <string name="discover_zero_buy">안 사기 모드</string>
+    <string name="discover_quick">5분 아이디어</string>
+    <string name="discover_results">결과 %1$d개</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">%1$s 대신</string>
+    <string name="project_tip">팁</string>
+    <string name="project_you_need_count">%2$d개 중 %1$d개</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">가이드 나가기</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">안 사기 모드</string>
+    <string name="zero_buy_subtitle">보통 사서 쓰는 물건들, 그리고 대신 만들 수 있는 것.</string>
+    <string name="zero_buy_toggle_on">Combine은 돈이 들지 않는 프로젝트만 추천해요.</string>
+    <string name="zero_buy_toggle_off">켜면 Combine에 무료 프로젝트만 남습니다.</string>
+    <string name="zero_buy_turn_off">끄기</string>
+    <string name="zero_buy_make_instead">사지 말고 만들기</string>
+    <string name="zero_buy_avoided">%1$d번의 구매를 아꼈어요</string>
+    <string name="oneobject_pick">물건 하나 고르기</string>
+    <string name="oneobject_pick_body">내 물건 하나를 고르면 다시 쓸 수 있는 모든 방법을 보여 드릴게요.</string>
+    <string name="throwit_pick_body">버리려던 물건을 골라 주세요.</string>
+    <string name="throwit_empty_title">아직 고른 것이 없어요</string>
+    <string name="throwit_empty_body">위에서 물건을 하나 누르거나 사진을 사용하세요. 보관할 가치가 있는지 알려 드릴게요.</string>
+    <string name="throwit_uses">아직 이렇게 쓸 수 있어요</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">아직 아무것도 없어요</string>
+    <string name="empty_no_projects_body">몇 개만 추가해도 금방 채워집니다.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">선택됨</string>
+    <string name="privacy_policy_body">Use What You Have는 아무것도 수집하지 않습니다.\n\n계정도, 로그인도, 분석도 없습니다. 이 앱에는 INTERNET 권한 자체가 없어서, 보내고 싶어도 어디로도 보낼 수 없습니다.\n\n추가한 모든 것 — 물건, 사진, 작품, 챌린지, 설정 — 은 이 기기의 앱 전용 저장 공간에만 남습니다. 클라우드 백업과 기기 간 이전에서도 제외되어 있습니다.\n\n카메라: 선택 사항입니다. 찍은 사진은 앱 전용 저장 공간에 남고 절대 업로드되지 않습니다. 인식은 앱에 포함된 모델로 기기 안에서 모두 처리됩니다.\n\n알림: 선택 사항입니다. 오늘의 아이디어는 앱에 포함된 프로젝트 중에서 기기 안에서 선택됩니다.\n\n앱 밖으로 나가는 것은 직접 링크나 공유 버튼을 눌렀을 때뿐이며, 그때 선택한 앱으로 전달됩니다.\n\n설정에서 전부 JSON 파일로 내보내거나 모두 삭제할 수 있습니다. 앱을 삭제해도 모두 지워집니다.</string>
+    <string name="licenses_body">이 앱은 모두 관대한 라이선스의 오픈소스 소프트웨어 위에 만들어졌습니다.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose 및 Material 3\n• Google ML Kit — Object Detection 및 Image Labeling (포함된 모델)\n• Kotlin 및 Kotlin 표준 라이브러리\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, Rasmus Andersson\n• Manrope, Mikhail Sharanda\n\n이 앱 어디에도 유료 라이브러리, 글꼴, 아이콘, 일러스트를 쓰지 않았습니다. 모든 아이콘은 앱 안에서 벡터로 그렸고, 모든 그림은 코드로 만들어집니다.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">내 작품</string>
+    <string name="creations_delete">삭제</string>
+    <string name="creations_delete_title">이 작품을 삭제할까요?</string>
+    <string name="creations_delete_body">“%1$s”와 진행 상황이 삭제됩니다. 프로젝트 자체는 둘러보기에 남습니다.</string>
+    <string name="creations_in_progress">진행 중</string>
+    <string name="creations_completed">완료</string>
+    <string name="creations_empty_title">아직 만든 게 없어요</string>
+    <string name="creations_empty_body">작은 것부터 시작해 보세요.</string>
+    <string name="favorites_title">즐겨찾기</string>
+    <string name="favorites_empty_title">아직 저장한 게 없어요</string>
+    <string name="favorites_empty_body">어떤 프로젝트든 북마크를 누르면 여기에 남습니다.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d일 연속 🔥</string>
+    <string name="challenges_streak_sub">계속 이대로, 아주 잘하고 있어요</string>
+    <string name="challenges_history">연속 기록</string>
+    <string name="challenges_day_of">%2$d일 중 %1$d일째</string>
+    <string name="challenges_on_fire">기세가 좋아요 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%2$d일 챔피언 배지까지 %1$d일 남았어요</string>
+    <string name="challenges_unlock_done">%1$d일 챔피언 배지를 받았어요</string>
+    <string name="cd_challenges_trophy">금빛 트로피</string>
+    <string name="challenges_stat_avoided">아낀 구매</string>
+    <string name="challenges_stat_kept">아낀 돈</string>
+    <string name="challenges_stat_waste">줄인 쓰레기</string>
+    <string name="challenges_seven_day">7일간의 기록</string>
+    <string name="challenges_legend_done">완료</string>
+    <string name="challenges_legend_missed">놓침</string>
+    <string name="cd_week_done">%1$s, 완료</string>
+    <string name="cd_week_today">%1$s, 오늘</string>
+    <string name="cd_week_missed">%1$s, 놓침</string>
+    <string name="cd_week_upcoming">%1$s, 아직 남음</string>
+    <string name="challenges_completed">완료</string>
+    <string name="challenges_missed">놓침</string>
+    <string name="challenges_title">챌린지</string>
+    <string name="challenges_state_active">진행 중</string>
+    <string name="challenges_state_new">새로움</string>
+    <string name="challenges_state_done">완료</string>
+    <string name="challenges_tasks">%1$d / %2$d개 과제</string>
+    <plurals name="challenges_days">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <string name="challenges_achievements">업적</string>
+    <string name="challenges_unlocked">달성</string>
+    <string name="challenges_locked">잠김</string>
+    <string name="challenges_daily_tip">오늘의 팁</string>
+    <string name="challenges_daily_tip_body">오늘의 작은 실천이 내일을 더 낫게 만듭니다.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d개를 살렸어요</string>
+    <string name="impact_since">%1$s부터 버려질 뻔한</string>
+    <string name="impact_stat_reused">다시 쓴 물건</string>
+    <string name="impact_stat_completed">완료한 프로젝트</string>
+    <string name="impact_stat_money">아낀 돈</string>
+    <string name="impact_stat_waste">줄인 쓰레기</string>
+    <string name="impact_last_six">최근 6개월</string>
+    <string name="impact_by_material">재질별</string>
+    <string name="impact_footnote">저장한 프로젝트를 바탕으로 한 추정치입니다. 업로드되는 것은 없습니다.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">계정 없음 · 완전 오프라인</string>
+    <string name="profile_maker_since">%1$s부터 만드는 중</string>
+    <string name="profile_reminders_off">알림이 꺼져 있어요</string>
+    <string name="profile_reminders_off_body">알림을 받지 않습니다</string>
+    <string name="profile_turn_on">켜기</string>
+    <string name="profile_stat_made">만든 것</string>
+    <string name="profile_stat_made_sub">완성한 프로젝트</string>
+    <string name="profile_stat_saved">저장한 것</string>
+    <string name="profile_stat_saved_sub">저장한 아이디어</string>
+    <string name="profile_stat_streak">연속</string>
+    <string name="profile_stat_streak_sub">계속 이어가세요</string>
+    <string name="settings_preferences">환경설정</string>
+    <string name="settings_theme">테마</string>
+    <string name="settings_theme_light">밝게</string>
+    <string name="settings_theme_dark">어둡게</string>
+    <string name="settings_theme_system">시스템 설정</string>
+    <string name="settings_language">언어</string>
+    <string name="language_welcome">환영합니다!</string>
+    <string name="language_subtitle">언어를 고르고, 이미 가진 것으로 더 많이 만들어 보세요.</string>
+    <string name="language_default">기본값</string>
+    <string name="language_continue">계속하기</string>
+    <string name="cd_language_hero">지구본 옆에 놓인 생활용품 바구니와 여러 언어의 인사말</string>
+    <string name="settings_units">단위</string>
+    <string name="settings_currency">통화</string>
+    <string name="settings_reminders">알림</string>
+    <string name="settings_daily_idea">매일 아이디어</string>
+    <string name="settings_reminder_on">켜짐, %1$s</string>
+    <string name="settings_reminder_off">꺼짐</string>
+    <string name="settings_reminder_blocked">차단됨</string>
+    <string name="settings_my_data">내 데이터</string>
+    <string name="settings_export">내 데이터 내보내기</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">내보내기 파일을 저장하지 못했습니다.</string>
+    <string name="complete_share_text">내 물건만으로 %1$s를 만들었어요 — 새 재료는 없습니다.</string>
+    <string name="settings_clear_items">내 물건 삭제</string>
+    <string name="settings_reset">전체 초기화</string>
+    <string name="settings_about">앱 정보</string>
+    <string name="settings_privacy">개인정보 처리방침</string>
+    <string name="settings_licenses">오픈소스 라이선스</string>
+    <string name="settings_version">버전</string>
+    <string name="settings_privacy_statement">이 앱은 완전히 오프라인으로 동작합니다. 계정도, 추적도, 데이터 수집도 없습니다. 모든 것이 이 기기에 남습니다.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">알아서 골라 줘 ✨</string>
+    <string name="surprise_subtitle">내 물건 중에서 재미있는 걸 골라 드려요</string>
+    <string name="surprise_how">어떻게 작동하나요</string>
+    <string name="surprise_heading">오늘의 추천이에요</string>
+    <string name="surprise_sub">지금 가진 것으로 만들 수 있는 좋은 아이디어를 찾았어요.</string>
+    <string name="surprise_great_match">아주 잘 맞아요</string>
+    <string name="surprise_eco">집에도 지구에도 좋아요</string>
+    <string name="surprise_saves">%1$s 절약</string>
+    <string name="surprise_needs">이걸로 만들 수 있어요</string>
+    <string name="surprise_why">왜 이걸까요?</string>
+    <string name="surprise_why_body">이미 갖고 있는 물건들이고, 서로 잘 어울려요.</string>
+    <string name="surprise_shuffle">다시 고르기</string>
+    <string name="surprise_open">프로젝트 열기</string>
+    <string name="surprise_footer">100%% 뜻밖. 100%% 내 물건으로.</string>
+    <string name="whatif_title">이렇게 하면</string>
+    <string name="whatif_subtitle">재미있는 조합을 시도하고 새 아이디어를 찾아보세요</string>
+    <string name="whatif_prompt_lead">만약</string>
+    <string name="whatif_prompt_combine">를 합치면</string>
+    <string name="whatif_prompt_and">와</string>
+    <string name="whatif_lets_see">무엇을 만들 수 있는지 볼까요</string>
+    <string name="whatif_your_items">내 물건</string>
+    <string name="whatif_scenarios">다른 상황도 시도해 보세요</string>
+    <string name="whatif_ideas">만들 수 있는 것</string>
+    <string name="whatif_wild">과감한 아이디어</string>
+    <string name="whatif_feasibility">실현 가능성</string>
+    <string name="whatif_why_works">왜 되는지</string>
+    <string name="whatif_more">아이디어 더 보기</string>
+    <string name="oneobject_title">하나로 여러 쓰임</string>
+    <string name="oneobject_subtitle">물건 하나가 몇 가지로 다시 쓰일 수 있는지 알아보세요.</string>
+    <string name="oneobject_selected">선택한 물건</string>
+    <string name="oneobject_lives">%1$d가지 쓰임을 찾았어요</string>
+    <string name="oneobject_another_title">다른 아이디어가 있나요?</string>
+    <string name="oneobject_another_body">이 물건으로 나만의 아이디어를 떠올려도 좋아요.</string>
+    <string name="throwit_title">버리기 전에</string>
+    <plurals name="throwit_dont">
+        <item quantity="other">버리지 마세요 — %1$d가지 쓰임</item>
+    </plurals>
+    <string name="throwit_recycle">올바르게 분리배출하기</string>
+    <string name="throwit_recycle_body">이걸 쓰는 아이디어가 없어요. 알맞은 분리수거함에 넣고, 위에서 다른 걸 골라보세요.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">물건 사진을 추가할까요?</string>
+    <string name="dialog_camera_body">사진은 기기에만 남습니다. 아무것도 업로드하지 않습니다.</string>
+    <string name="dialog_camera_allow">카메라 켜기</string>
+    <string name="dialog_camera_skip">건너뛰기</string>
+    <string name="dialog_camera_blocked">사진 없이도 물건을 추가할 수 있어요.</string>
+    <string name="dialog_open_settings">설정 열기</string>
+    <string name="dialog_how_title">어떻게 작동하나요</string>
+    <string name="dialog_how_body">내 물건 목록을 읽고, 각 프로젝트에 얼마나 준비돼 있는지로 점수를 매긴 뒤 상위 중에서 하나를 고릅니다. 인터넷도 계정도 필요 없고, 목록 전체가 앱 안에 있습니다.</string>
+    <string name="dialog_got_it">알겠어요</string>
+    <string name="dialog_exit_title">벌써 가시나요?</string>
+    <string name="dialog_exit_body">아직 끝내지 않은 아이디어가 %1$d개 있어요.</string>
+    <string name="dialog_stay">남기</string>
+    <string name="dialog_exit">종료</string>
+    <string name="dialog_leave_guide_title">이 가이드를 나갈까요?</string>
+    <string name="dialog_leave_guide_body">진행 상황은 저장되어 있어요.</string>
+    <string name="dialog_keep_making">계속 만들기</string>
+    <string name="dialog_leave">나가기</string>
+    <string name="dialog_keep_everything">전부 유지</string>
+    <string name="dialog_type_to_confirm">확인하려면 “%1$s”을(를) 입력하세요</string>
+    <string name="dialog_clear_items_title">내 물건을 삭제할까요?</string>
+    <string name="dialog_clear_items_body">모든 물건과 스캔 기록이 삭제됩니다. 작품과 챌린지는 남습니다.</string>
+    <string name="dialog_reset_title">전체를 초기화할까요?</string>
+    <string name="dialog_reset_body">이 기기의 모든 물건, 작품, 챌린지, 설정이 삭제됩니다. 되돌릴 수 없습니다.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">쉬움</string>
+    <string name="difficulty_medium">보통</string>
+    <string name="difficulty_hard">어려움</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">분</string>
+    <string name="unit_hours">시간</string>
+    <string name="units_metric">미터법</string>
+    <string name="units_imperial">야드파운드법</string>
+
+    <!-- Generic -->
+    <string name="action_back">뒤로</string>
+    <string name="action_close">닫기</string>
+    <string name="action_search">검색</string>
+    <string name="action_sort">정렬</string>
+    <string name="action_filter">필터</string>
+    <string name="action_share">공유</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_edit">편집</string>
+    <string name="action_retry">다시 시도</string>
+    <string name="action_bookmark">북마크</string>
+    <string name="action_save">저장</string>
+    <string name="action_cancel">취소</string>
+    <string name="profile_rename">이름 바꾸기</string>
+    <string name="profile_rename_body">인사말에만 쓰입니다. 이 기기에만 남습니다.</string>
+    <string name="profile_rename_placeholder">이름</string>
+    <string name="action_favorite_add">즐겨찾기에 추가</string>
+    <string name="action_favorite_remove">즐겨찾기에서 제거</string>
+    <string name="action_scan">스캔</string>
+    <string name="action_add">추가</string>
+    <string name="action_remove">제거</string>
+    <string name="action_more">추가 옵션</string>
+    <string name="action_increase">늘리기</string>
+    <string name="action_decrease">줄이기</string>
+    <string name="error_generic_title">문제가 발생했어요</string>
+    <string name="share_app">앱 공유</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, 선택됨, %3$d개 중 %2$d번째</string>
+    <string name="cd_not_selected">%1$s, 선택 안 됨</string>
+    <string name="cd_splash_shelf">식물, 유리병, 책, 개어 둔 천이 놓인 선반</string>
+    <string name="cd_onb_1">말아 넣은 천으로 가득한 유리병과 그 옆의 화분</string>
+    <string name="cd_onb_2">식물, 개어 둔 담요, 노끈, 유리병이 담긴 나무 상자</string>
+    <string name="cd_onb_3">스탠드, 식물, 전구 줄이 든 유리병, 메모판이 있는 책상</string>
+    <string name="cd_notif_box">식물, 유리병, 개어 둔 데님, 흙 화분이 담긴 “내 물건”이라고 적힌 상자</string>
+    <string name="cd_home_basket">공예 재료가 담긴 바구니</string>
+    <string name="cd_scan_photo">방금 찍은 사진</string>
+    <plurals name="cd_home_streak">
+        <item quantity="other">%1$d일 연속. 챌린지가 열립니다.</item>
+    </plurals>
+
+</resources>

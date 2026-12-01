@@ -1,0 +1,45 @@
+# Gradle
+.gradle/
+.gradle
+.codex-gradle/
+build/
+/build
+app/build/
+/captures
+captures/
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/vcs.xml
+/.idea/.name
+
+# Local configuration & secrets (never commit)
+local.properties
+/local.properties
+/secret.properties
+
+# Native build
+.externalNativeBuild
+.cxx
+
+# Keystores
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Spec / design bundle (inputs, not part of the app source)
+/.shots

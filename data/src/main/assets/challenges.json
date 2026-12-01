@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "challenges": [
+    {
+      "id": "c_zero_buy_fortnight",
+      "title": "Zero Buy fortnight",
+      "description": "Create useful things without buying anything new.",
+      "days": 14,
+      "tasks": 8,
+      "color": 0,
+      "icon": "flame"
+    },
+    {
+      "id": "c_one_jar_five_uses",
+      "title": "One jar, five uses",
+      "description": "Find 5 different ways to reuse one jar.",
+      "days": 5,
+      "tasks": 5,
+      "color": 3,
+      "icon": "jar"
+    },
+    {
+      "id": "c_cardboard_week",
+      "title": "Cardboard week",
+      "description": "Use cardboard in 5 creative ways.",
+      "days": 7,
+      "tasks": 5,
+      "color": 2,
+      "icon": "box"
+    },
+    {
+      "id": "c_fix_three_things",
+      "title": "Fix three things",
+      "description": "Repair or repurpose 3 broken items.",
+      "days": 10,
+      "tasks": 3,
+      "color": 4,
+      "icon": "wand"
+    },
+    {
+      "id": "c_five_minute_five",
+      "title": "Five in five",
+      "description": "Finish five projects that each take under five minutes.",
+      "days": 5,
+      "tasks": 5,
+      "color": 1,
+      "icon": "clock"
+    },
+    {
+      "id": "c_garden_from_nothing",
+      "title": "Garden from nothing",
+      "description": "Grow something in a container you already owned.",
+      "days": 21,
+      "tasks": 4,
+      "color": 3,
+      "icon": "leaf"
+    }
+  ],
+  "achievements": [
+    { "id": "a_first_make",    "title": "First Make",     "icon": "star",    "color": 2 },
+    { "id": "a_reuse_lover",   "title": "Reuse Lover",    "icon": "heart",   "color": 1 },
+    { "id": "a_zero_waste",    "title": "Zero Waste",     "icon": "recycle", "color": 3 },
+    { "id": "a_money_saver",   "title": "Money Saver",    "icon": "wallet",  "color": 4 },
+    { "id": "a_thirty_day",    "title": "30 Day Champ",   "icon": "trophy",  "color": 0 }
+  ]
+}

@@ -1,0 +1,1868 @@
+{
+    "version":  2,
+    "items":  [
+                  {
+                      "id":  "jar",
+                      "name":  "Glass jar",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  3,
+                      "icon":  "jar",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "mason_jar",
+                      "name":  "Mason jar",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  3,
+                      "icon":  "jar",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "jam_jar",
+                      "name":  "Jam jar",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  1,
+                      "icon":  "jar",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "sauce_jar",
+                      "name":  "Sauce jar",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  2,
+                      "icon":  "jar",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "olive_jar",
+                      "name":  "Olive jar",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  3,
+                      "icon":  "jar",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "candle_jar",
+                      "name":  "Old candle jar",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  2,
+                      "icon":  "jar",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "glass_bottle",
+                      "name":  "Glass bottle",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  4,
+                      "icon":  "bottle",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "wine_bottle",
+                      "name":  "Wine bottle",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  5,
+                      "icon":  "bottle",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "perfume_bottle",
+                      "name":  "Perfume bottle",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  5,
+                      "icon":  "bottle",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "glass_tumbler",
+                      "name":  "Chipped tumbler",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  4,
+                      "icon":  "cup",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "glass_vase",
+                      "name":  "Plain glass vase",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  0,
+                      "icon":  "cup",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "lid",
+                      "name":  "Jar lids",
+                      "category":  "GLASS",
+                      "material":  "METAL",
+                      "color":  2,
+                      "icon":  "lid",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "bottle",
+                      "name":  "Plastic bottle",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  4,
+                      "icon":  "bottle",
+                      "room":  "ANY"
+                  },
+                  {
+                      "id":  "milk_jug",
+                      "name":  "Milk jug",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  4,
+                      "icon":  "bottle",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "shampoo_bottle",
+                      "name":  "Shampoo bottle",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  5,
+                      "icon":  "bottle",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "detergent_bottle",
+                      "name":  "Detergent bottle",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  0,
+                      "icon":  "bottle",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "cd",
+                      "name":  "CD cases",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  5,
+                      "icon":  "cd",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "plastic_tub",
+                      "name":  "Plastic tub",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  3,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "yoghurt_pot",
+                      "name":  "Yoghurt pots",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "ice_cream_tub",
+                      "name":  "Ice cream tub",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  4,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "food_container",
+                      "name":  "Food container",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  3,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "plastic_crate",
+                      "name":  "Plastic crate",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  0,
+                      "icon":  "crate",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "plastic_hanger",
+                      "name":  "Wire hangers",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  2,
+                      "icon":  "wire",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "bottle_cap",
+                      "name":  "Bottle caps",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "cap",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "straw",
+                      "name":  "Plastic straws",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  5,
+                      "icon":  "straw",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "pen_barrel",
+                      "name":  "Empty pens",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  0,
+                      "icon":  "straw",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "toothbrush",
+                      "name":  "Old toothbrushes",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  4,
+                      "icon":  "brush",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "plastic_bag",
+                      "name":  "Plastic bags",
+                      "category":  "PLASTIC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  3,
+                      "icon":  "bag",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "bubble_wrap",
+                      "name":  "Bubble wrap",
+                      "category":  "PLASTIC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  4,
+                      "icon":  "bag",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "blister_pack",
+                      "name":  "Blister packs",
+                      "category":  "PLASTIC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  1,
+                      "icon":  "tray",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "cling_film_tube",
+                      "name":  "Cling film tube",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  2,
+                      "icon":  "tube",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "box",
+                      "name":  "Cardboard box",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "shoebox",
+                      "name":  "Shoebox",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  1,
+                      "icon":  "shoebox",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "pizza_box",
+                      "name":  "Pizza box",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  1,
+                      "icon":  "box",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cereal_box",
+                      "name":  "Cereal box",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "tea_box",
+                      "name":  "Tea box",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  3,
+                      "icon":  "box",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "matchbox",
+                      "name":  "Matchboxes",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "egg",
+                      "name":  "Egg carton",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  3,
+                      "icon":  "egg",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "egg_box_large",
+                      "name":  "Large egg tray",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  3,
+                      "icon":  "egg",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "toilet_roll",
+                      "name":  "Toilet roll tubes",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  2,
+                      "icon":  "tube",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "kitchen_roll",
+                      "name":  "Kitchen roll tube",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  2,
+                      "icon":  "tube",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cardboard_tube",
+                      "name":  "Postal tube",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  0,
+                      "icon":  "tube",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "corrugated_sheet",
+                      "name":  "Corrugated sheet",
+                      "category":  "PAPER_CARD",
+                      "material":  "CARDBOARD",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "newspaper",
+                      "name":  "Newspaper",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  0,
+                      "icon":  "paper",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "magazine",
+                      "name":  "Old magazines",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  5,
+                      "icon":  "paper",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "paper_bag",
+                      "name":  "Paper bags",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  2,
+                      "icon":  "bag",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "envelope",
+                      "name":  "Used envelopes",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  4,
+                      "icon":  "paper",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "gift_wrap",
+                      "name":  "Wrapping paper",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  5,
+                      "icon":  "paper",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "paper_cup",
+                      "name":  "Paper cups",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  1,
+                      "icon":  "cup",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "shirt",
+                      "name":  "Old t-shirt",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  1,
+                      "icon":  "shirt",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "tshirt_kids",
+                      "name":  "Kids t-shirt",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  5,
+                      "icon":  "shirt",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "sweater",
+                      "name":  "Worn sweater",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "shirt",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "denim",
+                      "name":  "Denim jeans",
+                      "category":  "FABRIC",
+                      "material":  "DENIM",
+                      "color":  4,
+                      "icon":  "denim",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "denim_jacket",
+                      "name":  "Denim jacket",
+                      "category":  "FABRIC",
+                      "material":  "DENIM",
+                      "color":  4,
+                      "icon":  "denim",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "sock",
+                      "name":  "Odd socks",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  2,
+                      "icon":  "sock",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "tights",
+                      "name":  "Laddered tights",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  5,
+                      "icon":  "sock",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "towel",
+                      "name":  "Old towel",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  3,
+                      "icon":  "towel",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "tea_towel",
+                      "name":  "Tea towel",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  3,
+                      "icon":  "towel",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "bedsheet",
+                      "name":  "Worn bedsheet",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  4,
+                      "icon":  "towel",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "pillowcase",
+                      "name":  "Pillowcase",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "towel",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "blanket",
+                      "name":  "Old blanket",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  1,
+                      "icon":  "towel",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "curtain",
+                      "name":  "Spare curtain",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  2,
+                      "icon":  "towel",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "scarf",
+                      "name":  "Old scarf",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  5,
+                      "icon":  "shirt",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "canvas_bag",
+                      "name":  "Canvas tote",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  3,
+                      "icon":  "bag",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "felt_scrap",
+                      "name":  "Felt scraps",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  1,
+                      "icon":  "shirt",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "ribbon",
+                      "name":  "Ribbon offcuts",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  5,
+                      "icon":  "rope",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "apron",
+                      "name":  "Old apron",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  2,
+                      "icon":  "shirt",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "plank",
+                      "name":  "Wooden plank",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  0,
+                      "icon":  "plank",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "pallet",
+                      "name":  "Pallet wood",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "pallet",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "crate_wood",
+                      "name":  "Wooden crate",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "crate",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "drawer_front",
+                      "name":  "Old drawer front",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  0,
+                      "icon":  "plank",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "picture_frame",
+                      "name":  "Empty picture frame",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  5,
+                      "icon":  "frame",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "dowel",
+                      "name":  "Wooden dowel",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "stick",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "broom_handle",
+                      "name":  "Broom handle",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  0,
+                      "icon":  "stick",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "bamboo_cane",
+                      "name":  "Bamboo canes",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  3,
+                      "icon":  "stick",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "chopstick",
+                      "name":  "Chopsticks",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "stick",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "skewer",
+                      "name":  "Wooden skewers",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "stick",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "lolly_stick",
+                      "name":  "Lolly sticks",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  1,
+                      "icon":  "stick",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "clothes_peg",
+                      "name":  "Wooden pegs",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "wooden_spoon",
+                      "name":  "Cracked wooden spoon",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  2,
+                      "icon":  "stick",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cork_board",
+                      "name":  "Cork tile",
+                      "category":  "WOOD",
+                      "material":  "CORK",
+                      "color":  2,
+                      "icon":  "board",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "can",
+                      "name":  "Tin can",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "can",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "foil_tray",
+                      "name":  "Foil trays",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "baking_tin",
+                      "name":  "Old baking tin",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  2,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "ice_tray",
+                      "name":  "Ice cube tray",
+                      "category":  "MISC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  4,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "colander",
+                      "name":  "Dented colander",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  3,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "paint_tin",
+                      "name":  "Empty paint tin",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  0,
+                      "icon":  "can",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "tin_lid",
+                      "name":  "Tin lids",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "lid",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cap_metal",
+                      "name":  "Metal bottle caps",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  1,
+                      "icon":  "cap",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cork",
+                      "name":  "Wine corks",
+                      "category":  "MISC",
+                      "material":  "CORK",
+                      "color":  2,
+                      "icon":  "cork",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "rope",
+                      "name":  "Rope offcut",
+                      "category":  "MISC",
+                      "material":  "ROPE",
+                      "color":  3,
+                      "icon":  "rope",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "string",
+                      "name":  "Garden twine",
+                      "category":  "MISC",
+                      "material":  "ROPE",
+                      "color":  3,
+                      "icon":  "rope",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "elastic_band",
+                      "name":  "Elastic bands",
+                      "category":  "MISC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  1,
+                      "icon":  "rope",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "wire",
+                      "name":  "Spare wire",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  0,
+                      "icon":  "wire",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "chain",
+                      "name":  "Short chain",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "wire",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "cable",
+                      "name":  "Old charging cable",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  0,
+                      "icon":  "wire",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "earphone",
+                      "name":  "Broken earphones",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  5,
+                      "icon":  "wire",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "button",
+                      "name":  "Spare buttons",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  5,
+                      "icon":  "clip",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "safety_pin",
+                      "name":  "Safety pins",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "clip",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "paper_clip",
+                      "name":  "Paper clips",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  0,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "key_ring",
+                      "name":  "Loose key rings",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  2,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "old_key",
+                      "name":  "Old keys",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  2,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "screw",
+                      "name":  "Loose screws",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  0,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "nail",
+                      "name":  "Loose nails",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  0,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "hinge",
+                      "name":  "Spare hinges",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "magnet",
+                      "name":  "Fridge magnets",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  1,
+                      "icon":  "clip",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "zip",
+                      "name":  "Salvaged zips",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  3,
+                      "icon":  "clip",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "cutlery",
+                      "name":  "Odd cutlery",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "stick",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "brush",
+                      "name":  "Worn paintbrush",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "brush",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "sponge",
+                      "name":  "Old sponges",
+                      "category":  "MISC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  3,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "light_bulb",
+                      "name":  "Burnt-out bulb",
+                      "category":  "MISC",
+                      "material":  "GLASS",
+                      "color":  2,
+                      "icon":  "bulb",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "spectacle_frame",
+                      "name":  "Old glasses frame",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  5,
+                      "icon":  "frame",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "mouse_pad",
+                      "name":  "Old mouse mat",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  0,
+                      "icon":  "board",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "keyboard_key",
+                      "name":  "Keyboard keys",
+                      "category":  "MISC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  0,
+                      "icon":  "clip",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "dvd",
+                      "name":  "Scratched DVDs",
+                      "category":  "MISC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  4,
+                      "icon":  "cd",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "marble",
+                      "name":  "Glass marbles",
+                      "category":  "MISC",
+                      "material":  "GLASS",
+                      "color":  4,
+                      "icon":  "cap",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "dice",
+                      "name":  "Spare dice",
+                      "category":  "MISC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "cap",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "coin",
+                      "name":  "Foreign coins",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  2,
+                      "icon":  "cap",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "tyre_tube",
+                      "name":  "Bike inner tube",
+                      "category":  "MISC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  0,
+                      "icon":  "rope",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "battery_case",
+                      "name":  "Battery case",
+                      "category":  "MISC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  3,
+                      "icon":  "tub",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "clock_hands",
+                      "name":  "Broken clock",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  5,
+                      "icon":  "frame",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "kitchen_chair",
+                      "name":  "Old kitchen chair",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "chair",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "wooden_stool",
+                      "name":  "Wooden stool",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "chair",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "plastic_stool",
+                      "name":  "Plastic stool",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "chair",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "kitchen_bin",
+                      "name":  "Kitchen bin",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "bin",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "saucepan",
+                      "name":  "Old saucepan",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "pan",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "frying_pan",
+                      "name":  "Scratched frying pan",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "pan",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "kettle",
+                      "name":  "Dead kettle",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "pan",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "teapot",
+                      "name":  "Chipped teapot",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "pot",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "mug",
+                      "name":  "Chipped mug",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "cup",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "steel_plate",
+                      "name":  "Dented steel plate",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "steel_bowl",
+                      "name":  "Old steel bowl",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cutting_board",
+                      "name":  "Scored chopping board",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "board",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "grater",
+                      "name":  "Blunt grater",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "sieve",
+                      "name":  "Bent sieve",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "tray",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "tiffin_box",
+                      "name":  "Old tiffin box",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "tub",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "thermos",
+                      "name":  "Leaky thermos",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "bottle",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "rolling_pin",
+                      "name":  "Rolling pin",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "stick",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "cabinet_door",
+                      "name":  "Cupboard door",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "door",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "kitchen_drawer",
+                      "name":  "Loose kitchen drawer",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "crate",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "spice_jar",
+                      "name":  "Empty spice jars",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  3,
+                      "icon":  "jar",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "pressure_cooker",
+                      "name":  "Old pressure cooker",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "pan",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "water_filter",
+                      "name":  "Dead water filter",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "bottle",
+                      "room":  "KITCHEN"
+                  },
+                  {
+                      "id":  "coffee_table",
+                      "name":  "Wobbly coffee table",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "table",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "side_table",
+                      "name":  "Old side table",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "table",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "tv_stand",
+                      "name":  "Empty TV stand",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "shelf",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "bookshelf",
+                      "name":  "Sagging bookshelf",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "shelf",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "sofa_cushion",
+                      "name":  "Flat sofa cushion",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "cushion",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "cushion_cover",
+                      "name":  "Faded cushion cover",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "cushion",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "floor_rug",
+                      "name":  "Worn floor rug",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "cushion",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "lampshade",
+                      "name":  "Torn lampshade",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "bulb",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "curtain_rod",
+                      "name":  "Spare curtain rod",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "stick",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "table_fan",
+                      "name":  "Dead table fan",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "fan",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "remote_shell",
+                      "name":  "Broken remote",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "box",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "wall_clock",
+                      "name":  "Stopped wall clock",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "board",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "door_mat",
+                      "name":  "Frayed doormat",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "cushion",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "wardrobe_door",
+                      "name":  "Wardrobe door",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "door",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "bedside_table",
+                      "name":  "Bedside table",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "table",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "bed_slat",
+                      "name":  "Bed slats",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "plank",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "mattress_foam",
+                      "name":  "Old foam mattress",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "bed",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "dressing_mirror",
+                      "name":  "Cracked mirror",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  3,
+                      "icon":  "mirror",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "suitcase",
+                      "name":  "Old suitcase",
+                      "category":  "FABRIC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "trunk_box",
+                      "name":  "Metal trunk",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "crate",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "wooden_hanger",
+                      "name":  "Wooden hangers",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "stick",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "jewellery_box",
+                      "name":  "Empty jewellery box",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "box",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "bathroom_bucket",
+                      "name":  "Cracked bucket",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "bucket",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "bath_mug",
+                      "name":  "Plastic bath mug",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "cup",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "shower_curtain",
+                      "name":  "Old shower curtain",
+                      "category":  "PLASTIC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  1,
+                      "icon":  "bag",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "towel_rail",
+                      "name":  "Loose towel rail",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "stick",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "soap_dish",
+                      "name":  "Cracked soap dish",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "tub",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "bathroom_mirror",
+                      "name":  "Spotted mirror",
+                      "category":  "GLASS",
+                      "material":  "GLASS",
+                      "color":  3,
+                      "icon":  "mirror",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "bath_stool",
+                      "name":  "Plastic bath stool",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "chair",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "old_tap",
+                      "name":  "Dripping tap",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "cap",
+                      "room":  "BATHROOM"
+                  },
+                  {
+                      "id":  "step_ladder",
+                      "name":  "Wobbly step ladder",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "ladder",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "mop_handle",
+                      "name":  "Snapped mop handle",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "stick",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "ironing_board",
+                      "name":  "Old ironing board",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "table",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "laundry_basket",
+                      "name":  "Split laundry basket",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "crate",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "clothes_line",
+                      "name":  "Old washing line",
+                      "category":  "MISC",
+                      "material":  "ROPE",
+                      "color":  2,
+                      "icon":  "rope",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "shoe_rack",
+                      "name":  "Rusted shoe rack",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "shelf",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "tool_box",
+                      "name":  "Empty tool box",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "box",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "paint_roller",
+                      "name":  "Worn paint roller",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "brush",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "flower_pot",
+                      "name":  "Cracked flower pot",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "pot",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "watering_can",
+                      "name":  "Leaky watering can",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "bucket",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "garden_chair",
+                      "name":  "Broken garden chair",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "chair",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "car_tyre",
+                      "name":  "Worn car tyre",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "tyre",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "bike_wheel",
+                      "name":  "Buckled bike wheel",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  5,
+                      "icon":  "wheel",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "umbrella_frame",
+                      "name":  "Broken umbrella",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "umbrella",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "brick",
+                      "name":  "Spare bricks",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "garden_hose",
+                      "name":  "Split garden hose",
+                      "category":  "PLASTIC",
+                      "material":  "SOFT_PLASTIC",
+                      "color":  1,
+                      "icon":  "rope",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "wooden_gate",
+                      "name":  "Old wooden gate",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "door",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "dustbin_lid",
+                      "name":  "Dustbin lid",
+                      "category":  "PLASTIC",
+                      "material":  "RIGID_PLASTIC",
+                      "color":  1,
+                      "icon":  "lid",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "dress",
+                      "name":  "Old dress",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  4,
+                      "icon":  "shirt",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "trousers",
+                      "name":  "Worn trousers",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  3,
+                      "icon":  "denim",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "kurta",
+                      "name":  "Old kurta",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  0,
+                      "icon":  "shirt",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "dupatta",
+                      "name":  "Old dupatta",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  5,
+                      "icon":  "towel",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "shawl",
+                      "name":  "Worn shawl",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  2,
+                      "icon":  "towel",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "leather_belt",
+                      "name":  "Cracked leather belt",
+                      "category":  "MISC",
+                      "material":  "TEXTILE",
+                      "color":  1,
+                      "icon":  "rope",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "handbag",
+                      "name":  "Worn handbag",
+                      "category":  "FABRIC",
+                      "material":  "TEXTILE",
+                      "color":  3,
+                      "icon":  "bag",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "film_camera",
+                      "name":  "Old film camera",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  2,
+                      "icon":  "box",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "brass_horn",
+                      "name":  "Tarnished brass horn",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  4,
+                      "icon":  "cup",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "rubber_stamp",
+                      "name":  "Old rubber stamps",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  1,
+                      "icon":  "stick",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "dried_flowers",
+                      "name":  "Dried flowers",
+                      "category":  "MISC",
+                      "material":  "MIXED",
+                      "color":  5,
+                      "icon":  "pot",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "old_photo",
+                      "name":  "Old photographs",
+                      "category":  "PAPER_CARD",
+                      "material":  "PAPER",
+                      "color":  0,
+                      "icon":  "paper",
+                      "room":  "LIVING"
+                  },
+                  {
+                      "id":  "shoes",
+                      "name":  "Old shoes",
+                      "category":  "MISC",
+                      "material":  "TEXTILE",
+                      "color":  1,
+                      "icon":  "shoebox",
+                      "room":  "BEDROOM"
+                  },
+                  {
+                      "id":  "leather_boots",
+                      "name":  "Worn leather boots",
+                      "category":  "MISC",
+                      "material":  "TEXTILE",
+                      "color":  2,
+                      "icon":  "shoebox",
+                      "room":  "UTILITY"
+                  },
+                  {
+                      "id":  "metal_dustbin",
+                      "name":  "Rusty metal dustbin",
+                      "category":  "MISC",
+                      "material":  "METAL",
+                      "color":  3,
+                      "icon":  "bin",
+                      "room":  "OUTDOOR"
+                  },
+                  {
+                      "id":  "bed_headboard",
+                      "name":  "Carved bed headboard",
+                      "category":  "WOOD",
+                      "material":  "WOOD",
+                      "color":  4,
+                      "icon":  "bed",
+                      "room":  "BEDROOM"
+                  }
+              ]
+}

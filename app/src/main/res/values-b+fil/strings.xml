@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Filipino. The folder is `values-b+fil` — `fil` is a three-letter code, which the plain
+  language qualifier does not accept, so it has to go through the BCP 47 form.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Maliliit na hakbang. Malaking epekto.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Mas marami ka kaysa sa akala mo</string>
+    <string name="onb_1_body">Bote, garapon, kahon, lumang damit — hilaw na materyal, hindi basura.</string>
+    <string name="onb_2_title">Pagsamahin ang gamit mo, lumikha ng bagong gamit</string>
+    <string name="onb_2_body">Tuklasin ang malikhaing paraan para magamit muli ang nasa iyo na.</string>
+    <string name="onb_3_title">Subaybayan. Umunlad. Magdulot ng pagbabago.</string>
+    <string name="onb_3_body">Tingnan ang iyong progreso, sumali sa mga hamon, at magbago ng isang bagay araw-araw.</string>
+    <string name="onb_skip">Laktawan</string>
+    <string name="onb_next">Susunod</string>
+    <string name="onb_start">Magsimulang gumawa</string>
+    <string name="onb_page_indicator">Pahina %1$d ng %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Gusto mo ng paalala?</string>
+    <string name="notif_title_highlight">paalala</string>
+    <string name="notif_body">Magpapadala kami ng isang malikhaing ideya bawat araw. Walang spam, walang account, at walang datos na lumalabas sa telepono mo.</string>
+    <string name="notif_benefit_daily">Isang malikhaing ideya araw-araw</string>
+    <string name="notif_benefit_challenge">Paalala tuwing araw ng hamon</string>
+    <string name="notif_benefit_projects">Bagong proyekto para sa gamit mo</string>
+    <string name="notif_allow">I-on ang mga abiso</string>
+    <string name="notif_allow_pre33">I-on ang mga paalala</string>
+    <string name="notif_not_now">Hindi ngayon</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Home</string>
+    <string name="combine_tab">Pagsamahin</string>
+    <string name="profile_tab">Profile</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Magandang umaga, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Magandang hapon, %1$s 👋</string>
+    <string name="home_greeting_evening">Magandang gabi, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">May %1$d bagay kang handa nang gamitin</item>
+        <item quantity="other">May %1$d bagay kang handa nang gamitin</item>
+    </plurals>
+    <string name="home_streak_unit">araw na sunod-sunod</string>
+    <string name="home_hero_title">Ano ang pwede kong gawin ngayon?</string>
+    <string name="home_hero_body">Piliin ang gamit mo, kumuha ng totoong ideya</string>
+    <string name="home_hero_cta">Pagsamahin ang gamit ko</string>
+    <string name="home_badge_ideas">Matalinong ideya</string>
+    <string name="home_badge_save">Makatipid</string>
+    <string name="home_badge_love">Mahalin ang meron ka</string>
+    <string name="home_badge_ideas_sub">Malikhain at praktikal</string>
+    <string name="home_badge_save_sub">Gamitin ang meron ka na</string>
+    <string name="home_badge_love_sub">Sustainable at makabuluhan</string>
+    <string name="home_pairs_title">Dalawang bagay, isang ideya</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Mabilisang mode</string>
+    <string name="home_mode_surprise">Gulatin mo ako</string>
+    <string name="home_mode_surprise_sub">Ako na ang pipili</string>
+    <string name="home_mode_zero_buy">Zero-bili mode</string>
+    <string name="home_mode_zero_buy_sub">Gawin mula sa nasa iyo na</string>
+    <string name="home_mode_one_object">Isang bagay, maraming buhay</string>
+    <string name="home_mode_one_object_sub">Tuklasin ang iba pang gamit</string>
+    <string name="home_mode_what_if">Paano kung?</string>
+    <string name="home_mode_what_if_sub">Subukan ang di-inaasahang halo</string>
+    <string name="home_add_item">Magdagdag ng bagay</string>
+    <string name="home_add_item_sub">Camera, gallery, o i-type mo</string>
+    <string name="home_throw_title">Bago mo itapon</string>
+    <string name="home_throw_body">Tingnan muna ang isang bagay bago ito mapunta sa basurahan.</string>
+    <string name="home_throw_cta">Suriin ang isang bagay</string>
+    <string name="scan_body_single">Isang bagay lang ang iwan sa frame. Itatago lang namin ito kapag sigurado kami.</string>
+    <string name="scan_missed_matches">Mula sa listahan mo</string>
+    <string name="home_throw_slot">Kahon ng gamit</string>
+    <string name="home_throw_browse">O mag-browse ng file</string>
+    <string name="throwit_photo_reading">Binabasa ang larawan mo…</string>
+    <string name="throwit_photo_unknown">Hindi namin ito nakilala. Pumili mula sa gamit mo sa ibaba.</string>
+    <string name="cd_throwit_photo">Ang larawang pinili mo</string>
+    <string name="home_todays_idea">Ideya ngayong araw</string>
+    <string name="home_badge_todays_idea">Ideya ngayong araw</string>
+    <string name="home_badge_zero_buy">Zero bili</string>
+    <string name="home_badge_saved">Nakakatipid ng %1$s</string>
+    <string name="home_badge_active">Aktibo</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d bagay</item>
+        <item quantity="other">%1$d na bagay</item>
+    </plurals>
+    <string name="home_make_this">Gawin ito</string>
+    <string name="home_made_from">Gawa sa gamit mo</string>
+    <string name="home_see_all">Tingnan lahat</string>
+    <string name="home_continue">Magpatuloy</string>
+    <string name="home_join">Sumali</string>
+    <string name="home_stat_items_saved">Nailigtas na gamit</string>
+    <string name="home_stat_items_saved_sub">mula sa basurahan</string>
+    <string name="home_stat_projects">Natapos na proyekto</string>
+    <string name="home_stat_projects_sub">gawa mo</string>
+    <string name="home_stat_money">Naipong pera</string>
+    <string name="home_stat_money_sub">hanggang ngayon</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Mga gamit ko</string>
+    <string name="stuff_subtitle">Lahat ng nasa iyo na</string>
+    <string name="stuff_your_items">Mga gamit mo</string>
+    <string name="stuff_sort_by">Ayusin</string>
+    <string name="stuff_sort_recent">Kadadagdag lang</string>
+    <string name="stuff_sort_most">Pinakamarami</string>
+    <string name="stuff_sort_alpha">A hanggang Z</string>
+    <string name="stuff_stat_items">Gamit</string>
+    <string name="stuff_stat_items_sub">kabuuan</string>
+    <string name="stuff_stat_categories">Kategorya</string>
+    <string name="stuff_stat_categories_sub">nakaayos</string>
+    <string name="stuff_stat_projects">Proyekto</string>
+    <string name="stuff_stat_projects_sub">pwede mong gawin</string>
+    <string name="stuff_stat_waste">Basura</string>
+    <string name="stuff_stat_waste_sub">maiiwasan</string>
+    <string name="stuff_add_more">Magdagdag pa ng gamit</string>
+    <string name="stuff_add_more_body">Mas maraming gamit ang idagdag mo, mas maraming malikhaing ideya ang makukuha mo.</string>
+    <string name="stuff_add_item">Magdagdag ng bagay</string>
+    <string name="stuff_empty_title">Wala pa rito</string>
+    <string name="stuff_empty_body">Idagdag ang nasa iyo na: garapon, kahon, lumang t-shirt. Walang lumalabas sa telepono mo.</string>
+    <string name="stuff_item_count">%1$d na bagay</string>
+    <string name="stuff_item_count_one">1 bagay</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Lahat</string>
+    <string name="cat_containers">Lalagyan</string>
+    <string name="cat_fabric">Tela</string>
+    <string name="cat_paper_card">Papel at karton</string>
+    <string name="cat_plastic">Plastik</string>
+    <string name="cat_glass">Salamin</string>
+    <string name="cat_wood">Kahoy</string>
+    <string name="cat_misc">Iba pa</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Magdagdag ng bagay</string>
+    <string name="add_search">Maghanap sa listahan</string>
+    <string name="add_quantity">Dami</string>
+    <string name="add_photo">Magdagdag ng larawan</string>
+    <string name="add_photo_attached">Naidagdag ang larawan</string>
+    <string name="add_photo_failed">Hindi makapaghanda ng lugar para sa larawan.</string>
+    <string name="add_photo_no_camera">Walang camera app sa device na ito.</string>
+    <string name="add_pick_first">Pumili muna ng isang bagay sa listahan</string>
+    <string name="add_kind_title">Ano ang katulad nito?</string>
+    <string name="add_kind_hint">Piliin ang pinakamalapit para magamit sa mga ideya. Opsyonal.</string>
+    <string name="stuff_needs_kind">I-tap para itakda ang uri</string>
+    <string name="room_all">Buong bahay</string>
+    <string name="room_kitchen">Kusina</string>
+    <string name="room_living">Sala</string>
+    <string name="room_bedroom">Kwarto</string>
+    <string name="room_bathroom">Banyo</string>
+    <string name="room_utility">Utility</string>
+    <string name="room_outdoor">Labas</string>
+    <string name="add_cta">Idagdag sa mga gamit ko</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Pagsamahin ang gamit ko</string>
+    <string name="combine_subtitle">Pumili ng 2 hanggang 5 sa gamit mo</string>
+    <string name="combine_reset">I-reset</string>
+    <string name="combine_hero_title">Pumili ng 2 hanggang 5 bagay</string>
+    <string name="combine_hero_body">Ipapakita namin kung ano ang pwedeng maging</string>
+    <string name="combine_search">Maghanap sa gamit mo</string>
+    <string name="combine_search_placeholder">Maghanap sa gamit mo</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Napiling gamit (%1$d)</string>
+    <string name="combine_select_hint">Pumili ng hindi bababa sa 2 bagay</string>
+    <string name="combine_cta">Pagsamahin</string>
+    <string name="combine_cta_count">Pagsamahin (%1$d)</string>
+    <string name="combine_cta_sub">Maghanap ng ideya</string>
+    <string name="combine_mixing">Pinaghahalo ang gamit mo…</string>
+    <string name="combine_load_1">Tinitingnan ang mahigit 400 ideya</string>
+    <string name="combine_load_2">Itinutugma sa nasa iyo</string>
+    <string name="combine_load_3">Nagpupuntos ayon sa materyal</string>
+    <string name="combine_load_4">Inaayos ayon sa hirap</string>
+    <string name="combine_results">Resulta</string>
+    <string name="combine_result_count">Pwede kang gumawa ng %1$d bagay</string>
+    <string name="combine_result_count_one">Pwede kang gumawa ng 1 bagay</string>
+    <string name="combine_filter_all">Lahat</string>
+    <string name="combine_filter_easy">Madali</string>
+    <string name="combine_filter_quick">Wala pang 30 minuto</string>
+    <string name="combine_filter_zero_buy">Libre</string>
+    <string name="combine_filter_low_budget">Mababang badyet</string>
+    <string name="combine_filter_home">Bahay at imbakan</string>
+    <string name="combine_filter_garden">Hardin</string>
+    <string name="combine_filter_complete">Wala nang kailangan pa</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">Ginagamit ang %1$d bagay mo</item>
+        <item quantity="other">Ginagamit ang lahat ng %1$d bagay</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Kailangan pa ng 1 bagay</string>
+    <string name="combine_saves">Nakakatipid ng humigit-kumulang %1$s</string>
+    <string name="combine_empty_title">Walang matibay na lumabas sa halong ito</string>
+    <string name="combine_almost_title">Muntik na — kulang ng isa</string>
+    <string name="combine_almost_body">Walang kumpletong magagawa rito, pero isang bagay na lang ang kulang.</string>
+    <string name="combine_empty_body">Mag-alis ng isang bagay, o magpalit ng isa sa ibaba. Laging may paraan.</string>
+    <string name="combine_needs_kind_title">Una, ano ang mga ito?</string>
+    <string name="combine_needs_kind_body">Hindi pa sinasabi ng %1$s kung ano ang katulad ng mga ito, kaya wala pang ideyang makakagamit. Sabihin mo at magsisimula na silang tumugma.</string>
+    <string name="combine_needs_kind_cta">Itakda kung ano ang mga ito</string>
+    <string name="combine_change_items">Palitan ang gamit</string>
+    <string name="combine_surprise">Gulatin mo ako</string>
+
+    <!-- Scan -->
+    <string name="scan_title">I-scan ang gamit mo</string>
+    <string name="scan_on_device">Nasa device</string>
+    <string name="scan_body">Itutok sa istante, drawer, o tumpok. Papangalanan namin ang nakikilala namin, at walang lumalabas sa telepono mo.</string>
+    <string name="scan_results_title">Resulta ng scan</string>
+    <string name="scan_rescan">I-scan ulit</string>
+    <string name="scan_capture_failed">Hindi nakuha ang larawan. Subukan ulit.</string>
+    <string name="scan_commit_failed">Hindi na-save ang mga iyon. Walang naidagdag — subukan ulit.</string>
+    <plurals name="scan_found">
+        <item quantity="one">May nakita kaming %1$d bagay</item>
+        <item quantity="other">May nakita kaming %1$d na bagay</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d ang nakilala at napili. %2$d ang kailangan ng pangalan — kumpirmahin o palitan sa ibaba.</item>
+        <item quantity="other">%1$d ang nakilala at napili. %2$d ang kailangan ng pangalan — kumpirmahin o palitan ang mga ito sa ibaba.</item>
+    </plurals>
+    <string name="scan_detected">Natukoy sa larawang ito</string>
+    <string name="scan_confidence">%1$d%% na sigurado</string>
+    <string name="scan_needs_name">Kailangan ng pangalan</string>
+    <string name="scan_in_your_items">Nasa gamit mo</string>
+    <string name="scan_confirm_rename">Kumpirmahin o palitan ang pangalan</string>
+    <string name="scan_missed_title">May nalampasan ba?</string>
+    <string name="scan_missed_body">I-type ang pangalan o kunan ito nang mag-isa — idadagdag namin sa parehong scan.</string>
+    <string name="scan_missed_hint">hal. lata ng biskwit</string>
+    <string name="scan_shoot_alone">Kunan ito nang mag-isa</string>
+    <string name="scan_best_match">Pinakamahusay na tugma sa scan na ito</string>
+    <plurals name="scan_commit">
+        <item quantity="one">Idagdag ang %1$d bagay sa mga gamit ko</item>
+        <item quantity="other">Idagdag ang %1$d na bagay sa mga gamit ko</item>
+    </plurals>
+    <string name="scan_watch_video">Manood ng video para sa scan na ito</string>
+    <string name="scan_watch_video_sub">Alamin kung paano namin nakilala ang mga ito</string>
+    <string name="scan_privacy">Pribado ang datos mo at nananatili sa device na ito.</string>
+    <string name="scan_nothing_title">Wala kaming nakilala</string>
+    <string name="scan_nothing_body">Subukan ang mas maliwanag na ilaw, o isa-isa. Palaging pwede ang pagdagdag sa pangalan.</string>
+    <string name="scan_add_by_name">Idagdag sa pangalan</string>
+    <string name="scan_pick_from_gallery">Pumili mula sa gallery</string>
+    <string name="scan_photo_unreadable">Hindi mabasa ang larawang iyon.</string>
+    <string name="scan_no_camera_banner">Pwede ka ring magdagdag ng gamit sa pangalan.</string>
+    <string name="scan_low_light">Medyo madilim — makakatulong ang mas maraming ilaw.</string>
+    <string name="scan_no_link_app">Walang app sa device na ito ang makakabukas ng link.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Oras</string>
+    <string name="project_effort">Pagsisikap</string>
+    <string name="project_cost">Halaga</string>
+    <string name="project_free">Libre</string>
+    <string name="project_what_you_need">Ano ang kailangan mo</string>
+    <string name="project_you_have_this">Meron ka nito</string>
+    <string name="project_you_have_all">Kumpleto ka na</string>
+    <string name="project_also_needs">Kailangan pa: %1$s</string>
+    <string name="project_optional">Opsyonal</string>
+    <string name="project_substitutes">Pamalit</string>
+    <string name="project_steps">Hakbang</string>
+    <string name="project_see_all_steps">Tingnan ang lahat ng %1$d hakbang</string>
+    <string name="project_start">Magsimulang gumawa</string>
+    <string name="guide_step_of">Hakbang %1$d ng %2$d</string>
+    <string name="guide_step">Hakbang %1$d</string>
+    <string name="guide_done">Tapos na ang hakbang</string>
+    <string name="guide_back">Bumalik</string>
+    <string name="guide_next">Susunod</string>
+    <string name="guide_finish">Tapusin</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Nagawa mo</string>
+    <string name="complete_body">Tapos na ang %1$s. Iyon ay %2$s na natipid at %3$s na hindi napunta sa basura.</string>
+    <string name="complete_stat_project">Proyekto</string>
+    <string name="complete_stat_items">Nailigtas na gamit</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">I-save sa mga likha ko</string>
+    <string name="complete_share">Ibahagi</string>
+    <string name="complete_home">Bumalik sa home</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Tuklasin</string>
+    <string name="discover_subtitle">Maghanap ng ideya at proyekto para masulit ang nasa iyo na.</string>
+    <string name="discover_search">Maghanap sa 400+ proyekto</string>
+    <string name="discover_browse">Mag-browse</string>
+    <string name="discover_collections">Koleksyon</string>
+    <string name="discover_view_all">Tingnan lahat</string>
+    <string name="discover_project_count">%1$d proyekto</string>
+    <string name="discover_cat_storage">Pag-iimbak at pag-aayos</string>
+    <string name="discover_cat_garden">Hardin at halaman</string>
+    <string name="discover_cat_kids">Bata at bakasyon</string>
+    <string name="discover_cat_lighting">Ilaw</string>
+    <string name="discover_cat_gifts">Regalo</string>
+    <string name="discover_cat_repair">Ayusin sa halip na bumili</string>
+    <string name="discover_empty_title">Walang nahanap</string>
+    <string name="discover_empty_body">Subukan ang ibang salita, o mag-browse ng kategorya sa ibaba.</string>
+    <string name="discover_all">Lahat ng proyekto</string>
+    <string name="discover_popular">Sikat na proyekto</string>
+    <string name="discover_zero_buy">Zero-bili mode</string>
+    <string name="discover_quick">Ideyang 5 minuto</string>
+    <string name="discover_results">%1$d resulta</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">Kapalit ng %1$s</string>
+    <string name="project_tip">Tip</string>
+    <string name="project_you_need_count">%1$d ng %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Umalis sa gabay</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Zero-bili mode</string>
+    <string name="zero_buy_subtitle">Mga bagay na karaniwang binibili — at kung ano ang pwede mong gawin sa halip.</string>
+    <string name="zero_buy_toggle_on">Mga proyektong walang gastos lang ang imumungkahi ng Combine.</string>
+    <string name="zero_buy_toggle_off">I-on para sa mga libreng proyekto lang sa Combine.</string>
+    <string name="zero_buy_turn_off">I-off</string>
+    <string name="zero_buy_make_instead">Gawin ito sa halip</string>
+    <string name="zero_buy_avoided">Naiwasan mo ang %1$d na pagbili</string>
+    <string name="oneobject_pick">Pumili ng isang bagay</string>
+    <string name="oneobject_pick_body">Pumili ng sarili mong gamit at ipapakita namin ang lahat ng paraan para magamit itong muli.</string>
+    <string name="throwit_pick_body">Piliin ang bagay na itatapon mo na sana.</string>
+    <string name="throwit_empty_title">Wala pang napipili</string>
+    <string name="throwit_empty_body">I-tap ang isa sa mga gamit mo sa itaas, o gumamit ng larawan, at sasabihin namin kung sulit itong itago.</string>
+    <string name="throwit_uses">Ano pa ang pwede nitong maging</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Wala pa rito</string>
+    <string name="empty_no_projects_body">Magdagdag ng ilang gamit at mabilis itong mapupuno.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Napili</string>
+    <string name="privacy_policy_body">Walang kinokolekta ang Use What You Have.\n\nWalang account, walang sign-in, walang analytics. Wala man lang INTERNET permission ang app, kaya hindi ito makakapagpadala ng kahit ano kahit gustuhin nito.\n\nLahat ng idinagdag mo — ang gamit mo, larawan mo, likha mo, hamon mo, at setting mo — nananatili lang sa device na ito, sa pribadong storage ng app. Hindi ito kasama sa cloud backup o sa paglipat ng device.\n\nCamera: opsyonal. Ang mga larawang kinukuha mo ay nananatili sa pribadong storage ng app at hindi kailanman ina-upload. Buo ang pagkilala sa device mo, gamit ang modelong nasa loob ng app.\n\nMga abiso: opsyonal. Pinipili ang ideya ng araw sa device mo mula sa mga proyektong kasama sa app.\n\nMay lumalabas lang sa app kapag ikaw mismo ang pumindot ng link o ng share button, at ibinibigay ito sa app na pipiliin mo.\n\nSa settings pwede mong i-export ang lahat sa isang JSON file, o burahin ang lahat. Ang pag-uninstall ng app ay nagbubura rin ng lahat.</string>
+    <string name="licenses_body">Nakabuo ang app na ito sa open-source software, lahat sa ilalim ng malayang lisensya.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose at Material 3\n• Google ML Kit — Object Detection at Image Labeling (kasamang modelo)\n• Kotlin at ang Kotlin standard library\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, ni Rasmus Andersson\n• Manrope, ni Mikhail Sharanda\n\nWalang bayad na library, font, icon, o guhit na ginagamit kahit saan sa app na ito. Bawat icon ay iginuhit bilang vector sa loob ng app; bawat guhit ay nilikha sa code.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Mga likha ko</string>
+    <string name="creations_delete">Burahin</string>
+    <string name="creations_delete_title">Burahin ang likhang ito?</string>
+    <string name="creations_delete_body">Aalisin ang “%1$s” at ang progreso nito. Mananatili ang proyekto sa Tuklasin.</string>
+    <string name="creations_in_progress">Ginagawa</string>
+    <string name="creations_completed">Tapos na</string>
+    <string name="creations_empty_title">Wala pang nagawa</string>
+    <string name="creations_empty_body">Magsimula sa maliit.</string>
+    <string name="favorites_title">Paborito</string>
+    <string name="favorites_empty_title">Wala pang na-save</string>
+    <string name="favorites_empty_body">Pindutin ang bookmark sa kahit anong proyekto at mananatili ito rito.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d araw na sunod-sunod 🔥</string>
+    <string name="challenges_streak_sub">Ituloy mo lang, ang galing mo</string>
+    <string name="challenges_history">Kasaysayan ng streak</string>
+    <string name="challenges_day_of">Araw %1$d ng %2$d</string>
+    <string name="challenges_on_fire">Ang init mo 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%1$d araw pa bago ang badge ng kampeon ng %2$d araw</string>
+    <string name="challenges_unlock_done">Nakuha mo ang badge ng kampeon ng %1$d araw</string>
+    <string name="cd_challenges_trophy">Isang gintong tropeo</string>
+    <string name="challenges_stat_avoided">Naiwasang pagbili</string>
+    <string name="challenges_stat_kept">Naipong pera</string>
+    <string name="challenges_stat_waste">Naiwasang basura</string>
+    <string name="challenges_seven_day">Ang 7-araw mong streak</string>
+    <string name="challenges_legend_done">Tapos</string>
+    <string name="challenges_legend_missed">Nalaktawan</string>
+    <string name="cd_week_done">%1$s, tapos</string>
+    <string name="cd_week_today">%1$s, ngayon</string>
+    <string name="cd_week_missed">%1$s, nalaktawan</string>
+    <string name="cd_week_upcoming">%1$s, darating pa</string>
+    <string name="challenges_completed">Tapos</string>
+    <string name="challenges_missed">Nalampasan</string>
+    <string name="challenges_title">Mga hamon</string>
+    <string name="challenges_state_active">Aktibo</string>
+    <string name="challenges_state_new">Bago</string>
+    <string name="challenges_state_done">Tapos</string>
+    <string name="challenges_tasks">%1$d / %2$d gawain</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d araw</item>
+        <item quantity="other">%1$d na araw</item>
+    </plurals>
+    <string name="challenges_achievements">Mga tagumpay</string>
+    <string name="challenges_unlocked">Nabuksan</string>
+    <string name="challenges_locked">Naka-lock</string>
+    <string name="challenges_daily_tip">Tip ngayong araw</string>
+    <string name="challenges_daily_tip_body">Ang maliliit na hakbang ngayon ay gumagawa ng mas magandang bukas.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d bagay ang nailigtas</string>
+    <string name="impact_since">mula sa basurahan simula %1$s</string>
+    <string name="impact_stat_reused">Nagamit muli</string>
+    <string name="impact_stat_completed">Natapos na proyekto</string>
+    <string name="impact_stat_money">Naipong pera</string>
+    <string name="impact_stat_waste">Naiwasang basura</string>
+    <string name="impact_last_six">Nakaraang anim na buwan</string>
+    <string name="impact_by_material">Ayon sa materyal</string>
+    <string name="impact_footnote">Tantiya batay sa mga na-save mong proyekto. Walang ina-upload.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Walang account · Ganap na offline</string>
+    <string name="profile_maker_since">Gumagawa mula %1$s</string>
+    <string name="profile_reminders_off">Naka-off ang mga paalala</string>
+    <string name="profile_reminders_off_body">Wala kang matatanggap na paalala</string>
+    <string name="profile_turn_on">I-on</string>
+    <string name="profile_stat_made">Nagawa</string>
+    <string name="profile_stat_made_sub">nalikhang proyekto</string>
+    <string name="profile_stat_saved">Na-save</string>
+    <string name="profile_stat_saved_sub">na-save na ideya</string>
+    <string name="profile_stat_streak">Streak</string>
+    <string name="profile_stat_streak_sub">ituloy mo</string>
+    <string name="settings_preferences">Kagustuhan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Maliwanag</string>
+    <string name="settings_theme_dark">Madilim</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_language">Wika</string>
+    <string name="language_welcome">Maligayang pagdating!</string>
+    <string name="language_subtitle">Piliin ang wika mo at magsimulang gumawa ng mas marami mula sa nasa iyo na.</string>
+    <string name="language_default">Default</string>
+    <string name="language_continue">Magpatuloy</string>
+    <string name="cd_language_hero">Isang basket ng gamit sa bahay katabi ng globo, may mga bati sa iba\'t ibang wika</string>
+    <string name="settings_units">Yunit</string>
+    <string name="settings_currency">Salapi</string>
+    <string name="settings_reminders">Mga paalala</string>
+    <string name="settings_daily_idea">Araw-araw na ideya</string>
+    <string name="settings_reminder_on">Naka-on, %1$s</string>
+    <string name="settings_reminder_off">Naka-off</string>
+    <string name="settings_reminder_blocked">Naka-block</string>
+    <string name="settings_my_data">Datos ko</string>
+    <string name="settings_export">I-export ang datos ko</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Hindi maisulat ang export file.</string>
+    <string name="complete_share_text">Gumawa ako ng %1$s mula lang sa sarili kong gamit — walang bagong materyal.</string>
+    <string name="settings_clear_items">Burahin ang gamit ko</string>
+    <string name="settings_reset">I-reset ang lahat</string>
+    <string name="settings_about">Tungkol sa app</string>
+    <string name="settings_privacy">Patakaran sa privacy</string>
+    <string name="settings_licenses">Mga lisensyang open source</string>
+    <string name="settings_version">Bersyon</string>
+    <string name="settings_privacy_statement">Ganap na offline ang app na ito. Walang account, walang pagsubaybay, walang pangongolekta ng datos. Lahat ay nananatili sa device na ito.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Gulatin mo ako ✨</string>
+    <string name="surprise_subtitle">Pipili kami ng malikhaing bagay mula sa gamit mo</string>
+    <string name="surprise_how">Paano ito gumagana</string>
+    <string name="surprise_heading">Narito ang sorpresa mo</string>
+    <string name="surprise_sub">May nakita kaming magandang ideya mula sa nasa iyo na.</string>
+    <string name="surprise_great_match">Magandang tugma</string>
+    <string name="surprise_eco">Mabuti sa bahay mo at sa planeta</string>
+    <string name="surprise_saves">Nakakatipid ng %1$s</string>
+    <string name="surprise_needs">Pwede mo itong gawin mula sa</string>
+    <string name="surprise_why">Bakit ito?</string>
+    <string name="surprise_why_body">Nasa iyo na ang mga gamit na ito at bagay na bagay silang magkasama.</string>
+    <string name="surprise_shuffle">Pumili ulit</string>
+    <string name="surprise_open">Buksan ang proyekto</string>
+    <string name="surprise_footer">100%% sorpresa. 100%% mula sa gamit mo.</string>
+    <string name="whatif_title">Paano kung</string>
+    <string name="whatif_subtitle">Subukan ang masasayang halo at makahanap ng bagong ideya</string>
+    <string name="whatif_prompt_lead">Paano kung</string>
+    <string name="whatif_prompt_combine">pagsamahin ko</string>
+    <string name="whatif_prompt_and">at</string>
+    <string name="whatif_lets_see">Tingnan natin kung ano ang magagawa</string>
+    <string name="whatif_your_items">Mga gamit mo</string>
+    <string name="whatif_scenarios">Subukan ang ibang senaryo</string>
+    <string name="whatif_ideas">Ano ang pwede mong gawin</string>
+    <string name="whatif_wild">Matapang na ideya</string>
+    <string name="whatif_feasibility">Posibilidad</string>
+    <string name="whatif_why_works">Bakit ito umuubra</string>
+    <string name="whatif_more">Iba pang ideya</string>
+    <string name="oneobject_title">Isang bagay, maraming buhay</string>
+    <string name="oneobject_subtitle">Tuklasin kung ilang paraan magagamit muli ang isang bagay.</string>
+    <string name="oneobject_selected">Napiling bagay</string>
+    <string name="oneobject_lives">%1$d buhay ang nahanap</string>
+    <string name="oneobject_another_title">May iba ka pang ideya?</string>
+    <string name="oneobject_another_body">Pwede kang gumawa ng sarili mong ideya gamit ang bagay na ito.</string>
+    <string name="throwit_title">Bago mo itapon</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Huwag itapon — %1$d gamit</item>
+        <item quantity="other">Huwag itapon — %1$d gamit</item>
+    </plurals>
+    <string name="throwit_recycle">I-recycle nang tama</string>
+    <string name="throwit_recycle_body">Walang proyekto rito ang gumagamit nito. Ilagay sa tamang basurahan, at sumubok ng iba sa itaas.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Magdagdag ng larawan ng gamit mo?</string>
+    <string name="dialog_camera_body">Nananatili ang larawan sa device mo. Wala kaming ina-upload.</string>
+    <string name="dialog_camera_allow">I-on ang camera</string>
+    <string name="dialog_camera_skip">Laktawan</string>
+    <string name="dialog_camera_blocked">Pwede ka ring magdagdag ng gamit nang walang larawan.</string>
+    <string name="dialog_open_settings">Buksan ang settings</string>
+    <string name="dialog_how_title">Paano ito gumagana</string>
+    <string name="dialog_how_body">Binabasa namin ang listahan ng gamit mo, binibigyan ng puntos ang bawat proyekto batay sa dami ng meron ka na, tapos pumipili kami ng isa sa pinakamahusay. Walang internet, walang account — nasa loob ng app ang buong listahan.</string>
+    <string name="dialog_got_it">Naintindihan</string>
+    <string name="dialog_exit_title">Aalis ka na agad?</string>
+    <string name="dialog_exit_body">May %1$d ideya kang hindi pa tapos.</string>
+    <string name="dialog_stay">Manatili</string>
+    <string name="dialog_exit">Lumabas</string>
+    <string name="dialog_leave_guide_title">Umalis sa gabay na ito?</string>
+    <string name="dialog_leave_guide_body">Naka-save ang progreso mo.</string>
+    <string name="dialog_keep_making">Magpatuloy sa paggawa</string>
+    <string name="dialog_leave">Umalis</string>
+    <string name="dialog_keep_everything">Panatilihin lahat</string>
+    <string name="dialog_type_to_confirm">I-type ang “%1$s” para kumpirmahin</string>
+    <string name="dialog_clear_items_title">Burahin ang gamit ko?</string>
+    <string name="dialog_clear_items_body">Buburahin nito ang bawat gamit at scan. Mananatili ang mga likha at hamon mo.</string>
+    <string name="dialog_reset_title">I-reset ang lahat?</string>
+    <string name="dialog_reset_body">Buburahin nito ang bawat gamit, likha, hamon, at setting sa device na ito. Hindi na ito maibabalik.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Madali</string>
+    <string name="difficulty_medium">Katamtaman</string>
+    <string name="difficulty_hard">Mahirap</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">min</string>
+    <string name="unit_hours">oras</string>
+    <string name="units_metric">Metriko</string>
+    <string name="units_imperial">Imperyal</string>
+
+    <!-- Generic -->
+    <string name="action_back">Bumalik</string>
+    <string name="action_close">Isara</string>
+    <string name="action_search">Maghanap</string>
+    <string name="action_sort">Ayusin</string>
+    <string name="action_filter">Salain</string>
+    <string name="action_share">Ibahagi</string>
+    <string name="action_delete">Burahin</string>
+    <string name="action_edit">I-edit</string>
+    <string name="action_retry">Subukan ulit</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_save">I-save</string>
+    <string name="action_cancel">Kanselahin</string>
+    <string name="profile_rename">Palitan ang pangalan mo</string>
+    <string name="profile_rename_body">Para lang sa pagbati. Nananatili sa device na ito.</string>
+    <string name="profile_rename_placeholder">Pangalan mo</string>
+    <string name="action_favorite_add">Idagdag sa paborito</string>
+    <string name="action_favorite_remove">Alisin sa paborito</string>
+    <string name="action_scan">I-scan</string>
+    <string name="action_add">Idagdag</string>
+    <string name="action_remove">Alisin</string>
+    <string name="action_more">Iba pang opsyon</string>
+    <string name="action_increase">Dagdagan</string>
+    <string name="action_decrease">Bawasan</string>
+    <string name="error_generic_title">May mali</string>
+    <string name="share_app">Ibahagi ang app</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, napili, %2$d ng %3$d</string>
+    <string name="cd_not_selected">%1$s, hindi napili</string>
+    <string name="cd_splash_shelf">Isang istante na may halaman, garapon, mga libro at nakatuping tela</string>
+    <string name="cd_onb_1">Garapon na puno ng nakarolyong tela katabi ng halaman sa paso</string>
+    <string name="cd_onb_2">Isang kahon na may halaman, nakatuping kumot, tali at garapon</string>
+    <string name="cd_onb_3">Mesa na may lampara, halaman, garapon na may ilaw at memo board</string>
+    <string name="cd_notif_box">Kahon na may halaman, garapon, nakatuping denim at palayok, may nakasulat na “Mga gamit ko”</string>
+    <string name="cd_home_basket">Basket ng gamit sa craft</string>
+    <string name="cd_scan_photo">Ang kakakuha lang na larawan</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">%1$d araw na streak. Binubuksan ang mga hamon.</item>
+        <item quantity="other">%1$d araw na streak. Binubuksan ang mga hamon.</item>
+    </plurals>
+
+</resources>

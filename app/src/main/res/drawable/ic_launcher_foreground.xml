@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Deliberately empty. The whole icon — basket, magnifier, backdrop — is one rendered image
+  and cannot be split into a foreground subject and a separate background without cutting
+  the artwork apart, so it lives on the background layer and this one stays clear.
+
+  The cost is the parallax a two-layer icon gets on some launchers. The alternative was
+  masking the subject out of a render full of glass, foliage and a purple basket sitting on
+  a purple backdrop, which would have shown at 48dp.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108" />

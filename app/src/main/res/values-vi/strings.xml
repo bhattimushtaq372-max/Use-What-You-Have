@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vietnamese. Vietnamese has one plural form, so the plurals carry only "other" — that is
+  the complete set for this locale, not an omission.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Việc nhỏ. Tác động lớn.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Bạn có nhiều hơn bạn nghĩ</string>
+    <string name="onb_1_body">Chai, lọ, hộp, quần áo cũ — đó là nguyên liệu, không phải rác.</string>
+    <string name="onb_2_title">Kết hợp đồ của bạn, tạo công dụng mới</string>
+    <string name="onb_2_body">Khám phá những cách sáng tạo để tái sử dụng những gì bạn đã có.</string>
+    <string name="onb_3_title">Theo dõi. Tiến bộ. Tạo khác biệt.</string>
+    <string name="onb_3_body">Xem tiến trình của bạn, nhận thử thách và thay đổi điều gì đó mỗi ngày.</string>
+    <string name="onb_skip">Bỏ qua</string>
+    <string name="onb_next">Tiếp</string>
+    <string name="onb_start">Bắt đầu làm</string>
+    <string name="onb_page_indicator">Trang %1$d trên %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Bạn muốn một lời nhắc?</string>
+    <string name="notif_title_highlight">lời nhắc</string>
+    <string name="notif_body">Chúng tôi sẽ gửi một ý tưởng sáng tạo mỗi ngày. Không spam, không tài khoản, và không dữ liệu nào rời khỏi điện thoại của bạn.</string>
+    <string name="notif_benefit_daily">Một ý tưởng sáng tạo mỗi ngày</string>
+    <string name="notif_benefit_challenge">Nhắc vào ngày có thử thách</string>
+    <string name="notif_benefit_projects">Dự án mới cho đồ của bạn</string>
+    <string name="notif_allow">Bật thông báo</string>
+    <string name="notif_allow_pre33">Bật lời nhắc</string>
+    <string name="notif_not_now">Để sau</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Trang chủ</string>
+    <string name="combine_tab">Kết hợp</string>
+    <string name="profile_tab">Hồ sơ</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Chào buổi sáng, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Chào buổi chiều, %1$s 👋</string>
+    <string name="home_greeting_evening">Chào buổi tối, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="other">Bạn có %1$d thứ sẵn sàng dùng</item>
+    </plurals>
+    <string name="home_streak_unit">ngày liên tiếp</string>
+    <string name="home_hero_title">Hôm nay tôi có thể làm gì?</string>
+    <string name="home_hero_body">Chọn đồ của bạn, nhận ý tưởng thật</string>
+    <string name="home_hero_cta">Kết hợp đồ của tôi</string>
+    <string name="home_badge_ideas">Ý tưởng hay</string>
+    <string name="home_badge_save">Tiết kiệm tiền</string>
+    <string name="home_badge_love">Yêu thứ bạn có</string>
+    <string name="home_badge_ideas_sub">Sáng tạo và thiết thực</string>
+    <string name="home_badge_save_sub">Dùng thứ bạn đã có</string>
+    <string name="home_badge_love_sub">Bền vững và ý nghĩa</string>
+    <string name="home_pairs_title">Hai thứ, một ý tưởng</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Chế độ nhanh</string>
+    <string name="home_mode_surprise">Gây bất ngờ cho tôi</string>
+    <string name="home_mode_surprise_sub">Để tôi chọn giúp bạn</string>
+    <string name="home_mode_zero_buy">Chế độ không mua</string>
+    <string name="home_mode_zero_buy_sub">Làm từ những gì đã có</string>
+    <string name="home_mode_one_object">Một món, nhiều vòng đời</string>
+    <string name="home_mode_one_object_sub">Khám phá thêm công dụng</string>
+    <string name="home_mode_what_if">Nếu như?</string>
+    <string name="home_mode_what_if_sub">Thử một kết hợp bất ngờ</string>
+    <string name="home_add_item">Thêm món đồ</string>
+    <string name="home_add_item_sub">Máy ảnh, thư viện hoặc tự nhập</string>
+    <string name="home_throw_title">Trước khi vứt đi</string>
+    <string name="home_throw_body">Kiểm tra một món trước khi nó vào thùng rác.</string>
+    <string name="home_throw_cta">Kiểm tra một món</string>
+    <string name="scan_body_single">Chỉ để một vật trong khung hình. Chúng tôi chỉ giữ khi thật chắc chắn.</string>
+    <string name="scan_missed_matches">Từ danh sách của bạn</string>
+    <string name="home_throw_slot">Hộp đồ</string>
+    <string name="home_throw_browse">Hoặc duyệt tệp</string>
+    <string name="throwit_photo_reading">Đang đọc ảnh của bạn…</string>
+    <string name="throwit_photo_unknown">Chúng tôi không nhận ra được. Hãy chọn từ đồ của bạn bên dưới.</string>
+    <string name="cd_throwit_photo">Ảnh bạn đã chọn</string>
+    <string name="home_todays_idea">Ý tưởng hôm nay</string>
+    <string name="home_badge_todays_idea">Ý tưởng hôm nay</string>
+    <string name="home_badge_zero_buy">Không mua</string>
+    <string name="home_badge_saved">Tiết kiệm %1$s</string>
+    <string name="home_badge_active">Đang làm</string>
+    <plurals name="home_item_count">
+        <item quantity="other">%1$d món</item>
+    </plurals>
+    <string name="home_make_this">Làm cái này</string>
+    <string name="home_made_from">Làm từ đồ của bạn</string>
+    <string name="home_see_all">Xem tất cả</string>
+    <string name="home_continue">Tiếp tục</string>
+    <string name="home_join">Tham gia</string>
+    <string name="home_stat_items_saved">Món được cứu</string>
+    <string name="home_stat_items_saved_sub">khỏi thùng rác</string>
+    <string name="home_stat_projects">Dự án đã làm</string>
+    <string name="home_stat_projects_sub">do bạn làm</string>
+    <string name="home_stat_money">Tiền tiết kiệm</string>
+    <string name="home_stat_money_sub">đến nay</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Đồ của tôi</string>
+    <string name="stuff_subtitle">Tất cả những gì bạn đã có</string>
+    <string name="stuff_your_items">Đồ của bạn</string>
+    <string name="stuff_sort_by">Sắp xếp</string>
+    <string name="stuff_sort_recent">Mới thêm</string>
+    <string name="stuff_sort_most">Nhiều nhất</string>
+    <string name="stuff_sort_alpha">Từ A đến Z</string>
+    <string name="stuff_stat_items">Món</string>
+    <string name="stuff_stat_items_sub">tổng cộng</string>
+    <string name="stuff_stat_categories">Nhóm</string>
+    <string name="stuff_stat_categories_sub">đã sắp</string>
+    <string name="stuff_stat_projects">Dự án</string>
+    <string name="stuff_stat_projects_sub">bạn có thể làm</string>
+    <string name="stuff_stat_waste">Rác</string>
+    <string name="stuff_stat_waste_sub">có thể tránh</string>
+    <string name="stuff_add_more">Thêm đồ nữa</string>
+    <string name="stuff_add_more_body">Bạn thêm càng nhiều đồ thì càng nhận được nhiều ý tưởng sáng tạo.</string>
+    <string name="stuff_add_item">Thêm món đồ</string>
+    <string name="stuff_empty_title">Chưa có gì ở đây</string>
+    <string name="stuff_empty_body">Hãy thêm những gì bạn đã có: lọ, hộp, áo cũ. Không gì rời khỏi điện thoại của bạn.</string>
+    <string name="stuff_item_count">%1$d món</string>
+    <string name="stuff_item_count_one">1 món</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Tất cả</string>
+    <string name="cat_containers">Đồ đựng</string>
+    <string name="cat_fabric">Vải</string>
+    <string name="cat_paper_card">Giấy và bìa</string>
+    <string name="cat_plastic">Nhựa</string>
+    <string name="cat_glass">Thủy tinh</string>
+    <string name="cat_wood">Gỗ</string>
+    <string name="cat_misc">Khác</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Thêm món đồ</string>
+    <string name="add_search">Tìm trong danh sách</string>
+    <string name="add_quantity">Số lượng</string>
+    <string name="add_photo">Thêm ảnh</string>
+    <string name="add_photo_attached">Đã thêm ảnh</string>
+    <string name="add_photo_failed">Không chuẩn bị được chỗ cho ảnh.</string>
+    <string name="add_photo_no_camera">Thiết bị này không có ứng dụng máy ảnh.</string>
+    <string name="add_pick_first">Hãy chọn một mục trong danh sách trước</string>
+    <string name="add_kind_title">Nó giống thứ gì?</string>
+    <string name="add_kind_hint">Chọn thứ gần nhất để ý tưởng dùng được. Không bắt buộc.</string>
+    <string name="stuff_needs_kind">Chạm để đặt loại</string>
+    <string name="room_all">Cả nhà</string>
+    <string name="room_kitchen">Bếp</string>
+    <string name="room_living">Phòng khách</string>
+    <string name="room_bedroom">Phòng ngủ</string>
+    <string name="room_bathroom">Phòng tắm</string>
+    <string name="room_utility">Phòng kho</string>
+    <string name="room_outdoor">Ngoài trời</string>
+    <string name="add_cta">Thêm vào đồ của tôi</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Kết hợp đồ của tôi</string>
+    <string name="combine_subtitle">Chọn 2 đến 5 món của bạn</string>
+    <string name="combine_reset">Đặt lại</string>
+    <string name="combine_hero_title">Chọn 2 đến 5 món</string>
+    <string name="combine_hero_body">Chúng tôi sẽ cho bạn thấy chúng có thể thành gì</string>
+    <string name="combine_search">Tìm trong đồ của bạn</string>
+    <string name="combine_search_placeholder">Tìm trong đồ của bạn</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Món đã chọn (%1$d)</string>
+    <string name="combine_select_hint">Chọn ít nhất 2 món</string>
+    <string name="combine_cta">Kết hợp</string>
+    <string name="combine_cta_count">Kết hợp (%1$d)</string>
+    <string name="combine_cta_sub">Tìm ý tưởng</string>
+    <string name="combine_mixing">Đang trộn đồ của bạn…</string>
+    <string name="combine_load_1">Đang xem hơn 400 ý tưởng</string>
+    <string name="combine_load_2">Đối chiếu với những gì bạn có</string>
+    <string name="combine_load_3">Chấm điểm theo vật liệu</string>
+    <string name="combine_load_4">Xếp theo công sức</string>
+    <string name="combine_results">Kết quả</string>
+    <string name="combine_result_count">Bạn có thể làm %1$d thứ</string>
+    <string name="combine_result_count_one">Bạn có thể làm 1 thứ</string>
+    <string name="combine_filter_all">Tất cả</string>
+    <string name="combine_filter_easy">Dễ</string>
+    <string name="combine_filter_quick">Dưới 30 phút</string>
+    <string name="combine_filter_zero_buy">Miễn phí</string>
+    <string name="combine_filter_low_budget">Ngân sách thấp</string>
+    <string name="combine_filter_home">Nhà và lưu trữ</string>
+    <string name="combine_filter_garden">Vườn</string>
+    <string name="combine_filter_complete">Không cần gì thêm</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="other">Dùng cả %1$d món</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Cần thêm 1 món</string>
+    <string name="combine_saves">Tiết kiệm khoảng %1$s</string>
+    <string name="combine_empty_title">Kết hợp này chưa ra được thứ gì chắc chắn</string>
+    <string name="combine_almost_title">Gần rồi — thiếu một thứ</string>
+    <string name="combine_almost_body">Chưa làm trọn được gì từ tổ hợp này, nhưng những thứ này chỉ thiếu một món.</string>
+    <string name="combine_empty_body">Bỏ bớt một món, hoặc đổi thứ gì đó bên dưới. Luôn có cách.</string>
+    <string name="combine_needs_kind_title">Trước tiên, đây là gì?</string>
+    <string name="combine_needs_kind_body">%1$s chưa cho biết chúng giống thứ gì, nên chưa ý tưởng nào dùng được. Cho biết đi và chúng sẽ bắt đầu khớp.</string>
+    <string name="combine_needs_kind_cta">Đặt chúng là gì</string>
+    <string name="combine_change_items">Đổi món</string>
+    <string name="combine_surprise">Gây bất ngờ cho tôi</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Quét đồ của bạn</string>
+    <string name="scan_on_device">Ngay trên máy</string>
+    <string name="scan_body">Hướng vào kệ, ngăn kéo hoặc đống đồ. Chúng tôi gọi tên những gì nhận ra, và không gì rời khỏi điện thoại của bạn.</string>
+    <string name="scan_results_title">Kết quả quét</string>
+    <string name="scan_rescan">Quét lại</string>
+    <string name="scan_capture_failed">Không chụp được ảnh. Hãy thử lại.</string>
+    <string name="scan_commit_failed">Không lưu được. Chưa thêm gì cả — hãy thử lại.</string>
+    <plurals name="scan_found">
+        <item quantity="other">Chúng tôi tìm thấy %1$d món</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="other">%1$d món đã nhận ra và được chọn. %2$d món cần đặt tên — hãy xác nhận hoặc đổi tên bên dưới.</item>
+    </plurals>
+    <string name="scan_detected">Phát hiện trong ảnh này</string>
+    <string name="scan_confidence">Chắc %1$d%%</string>
+    <string name="scan_needs_name">Cần tên</string>
+    <string name="scan_in_your_items">Trong đồ của bạn</string>
+    <string name="scan_confirm_rename">Xác nhận hoặc đổi tên</string>
+    <string name="scan_missed_title">Có bỏ sót gì không?</string>
+    <string name="scan_missed_body">Gõ tên hoặc chụp riêng nó — chúng tôi sẽ thêm vào chính lần quét này.</string>
+    <string name="scan_missed_hint">vd. hộp bánh quy</string>
+    <string name="scan_shoot_alone">Chụp riêng nó</string>
+    <string name="scan_best_match">Kết quả khớp nhất của lần quét này</string>
+    <plurals name="scan_commit">
+        <item quantity="other">Thêm %1$d món vào đồ của tôi</item>
+    </plurals>
+    <string name="scan_watch_video">Xem video cho lần quét này</string>
+    <string name="scan_watch_video_sub">Xem cách chúng tôi nhận ra những món này</string>
+    <string name="scan_privacy">Dữ liệu của bạn là riêng tư và ở lại trên thiết bị này.</string>
+    <string name="scan_nothing_title">Chúng tôi không nhận ra gì cả</string>
+    <string name="scan_nothing_body">Hãy thử thêm ánh sáng, hoặc từng món một. Thêm bằng tên thì lúc nào cũng được.</string>
+    <string name="scan_add_by_name">Thêm bằng tên</string>
+    <string name="scan_pick_from_gallery">Chọn từ thư viện</string>
+    <string name="scan_photo_unreadable">Không đọc được ảnh đó.</string>
+    <string name="scan_no_camera_banner">Bạn cũng có thể thêm đồ bằng tên.</string>
+    <string name="scan_low_light">Hơi tối — thêm ánh sáng sẽ tốt hơn.</string>
+    <string name="scan_no_link_app">Không ứng dụng nào trên thiết bị này mở được liên kết.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Thời gian</string>
+    <string name="project_effort">Công sức</string>
+    <string name="project_cost">Chi phí</string>
+    <string name="project_free">Miễn phí</string>
+    <string name="project_what_you_need">Bạn cần gì</string>
+    <string name="project_you_have_this">Cái này bạn đã có</string>
+    <string name="project_you_have_all">Bạn đã có đủ</string>
+    <string name="project_also_needs">Cần thêm: %1$s</string>
+    <string name="project_optional">Tùy chọn</string>
+    <string name="project_substitutes">Thay thế</string>
+    <string name="project_steps">Các bước</string>
+    <string name="project_see_all_steps">Xem cả %1$d bước</string>
+    <string name="project_start">Bắt đầu làm</string>
+    <string name="guide_step_of">Bước %1$d trên %2$d</string>
+    <string name="guide_step">Bước %1$d</string>
+    <string name="guide_done">Xong bước này</string>
+    <string name="guide_back">Quay lại</string>
+    <string name="guide_next">Tiếp</string>
+    <string name="guide_finish">Hoàn tất</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Bạn đã làm được</string>
+    <string name="complete_body">%1$s đã xong. Đó là %2$s tiết kiệm và %3$s không thành rác.</string>
+    <string name="complete_stat_project">Dự án</string>
+    <string name="complete_stat_items">Món được cứu</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Lưu vào tác phẩm của tôi</string>
+    <string name="complete_share">Chia sẻ</string>
+    <string name="complete_home">Về trang chủ</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Khám phá</string>
+    <string name="discover_subtitle">Tìm ý tưởng và dự án để tận dụng tối đa những gì bạn đã có.</string>
+    <string name="discover_search">Tìm trong hơn 400 dự án</string>
+    <string name="discover_browse">Duyệt</string>
+    <string name="discover_collections">Bộ sưu tập</string>
+    <string name="discover_view_all">Xem tất cả</string>
+    <string name="discover_project_count">%1$d dự án</string>
+    <string name="discover_cat_storage">Cất giữ và sắp xếp</string>
+    <string name="discover_cat_garden">Vườn và cây</string>
+    <string name="discover_cat_kids">Trẻ em và kỳ nghỉ</string>
+    <string name="discover_cat_lighting">Chiếu sáng</string>
+    <string name="discover_cat_gifts">Quà tặng</string>
+    <string name="discover_cat_repair">Sửa thay vì mua</string>
+    <string name="discover_empty_title">Không tìm thấy gì</string>
+    <string name="discover_empty_body">Thử từ khác, hoặc duyệt một nhóm bên dưới.</string>
+    <string name="discover_all">Tất cả dự án</string>
+    <string name="discover_popular">Dự án phổ biến</string>
+    <string name="discover_zero_buy">Chế độ không mua</string>
+    <string name="discover_quick">Ý tưởng 5 phút</string>
+    <string name="discover_results">%1$d kết quả</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">Thay cho %1$s</string>
+    <string name="project_tip">Mẹo</string>
+    <string name="project_you_need_count">%1$d trên %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Rời hướng dẫn</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Chế độ không mua</string>
+    <string name="zero_buy_subtitle">Những thứ người ta thường mua — và bạn có thể tự làm gì thay thế.</string>
+    <string name="zero_buy_toggle_on">Combine chỉ gợi ý những dự án không tốn gì.</string>
+    <string name="zero_buy_toggle_off">Bật để Combine chỉ còn các dự án miễn phí.</string>
+    <string name="zero_buy_turn_off">Tắt</string>
+    <string name="zero_buy_make_instead">Tự làm thay vì mua</string>
+    <string name="zero_buy_avoided">Bạn đã tránh %1$d lần mua</string>
+    <string name="oneobject_pick">Chọn một món</string>
+    <string name="oneobject_pick_body">Chọn một món của bạn và chúng tôi sẽ chỉ mọi cách tái sử dụng nó.</string>
+    <string name="throwit_pick_body">Chọn thứ bạn định vứt đi.</string>
+    <string name="throwit_empty_title">Chưa chọn gì cả</string>
+    <string name="throwit_empty_body">Chạm vào một trong những món đồ của bạn ở trên, hoặc dùng ảnh, và chúng tôi sẽ cho biết có đáng giữ lại không.</string>
+    <string name="throwit_uses">Nó vẫn có thể thành gì</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Chưa có gì ở đây</string>
+    <string name="empty_no_projects_body">Thêm vài món và chỗ này sẽ nhanh đầy.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Đã chọn</string>
+    <string name="privacy_policy_body">Use What You Have không thu thập gì cả.\n\nKhông tài khoản, không đăng nhập, không phân tích. Ứng dụng thậm chí không có quyền INTERNET, nên dù muốn cũng không thể gửi bất cứ thứ gì đi đâu.\n\nMọi thứ bạn thêm vào — đồ đạc, ảnh, tác phẩm, thử thách và cài đặt của bạn — chỉ nằm trên thiết bị này, trong bộ nhớ riêng của ứng dụng. Nó được loại khỏi cả sao lưu đám mây lẫn chuyển dữ liệu giữa các máy.\n\nMáy ảnh: tùy chọn. Ảnh bạn chụp nằm trong bộ nhớ riêng của ứng dụng và không bao giờ được tải lên. Việc nhận diện diễn ra hoàn toàn trên thiết bị của bạn, bằng mô hình nằm sẵn trong ứng dụng.\n\nThông báo: tùy chọn. Ý tưởng trong ngày được chọn ngay trên thiết bị từ các dự án đi kèm ứng dụng.\n\nChỉ khi chính bạn chạm vào một liên kết hoặc nút chia sẻ thì mới có thứ gì rời khỏi ứng dụng, và khi đó nó được giao cho ứng dụng bạn chọn.\n\nTrong phần cài đặt bạn có thể xuất mọi thứ ra tệp JSON, hoặc xóa sạch. Gỡ ứng dụng cũng xóa sạch mọi thứ.</string>
+    <string name="licenses_body">Ứng dụng này được xây trên phần mềm nguồn mở, tất cả đều theo giấy phép thoáng.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose và Material 3\n• Google ML Kit — Object Detection và Image Labeling (mô hình đi kèm)\n• Kotlin và thư viện chuẩn Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, của Rasmus Andersson\n• Manrope, của Mikhail Sharanda\n\nKhông có thư viện, phông chữ, biểu tượng hay hình minh họa trả phí nào được dùng ở bất cứ đâu trong ứng dụng này. Mọi biểu tượng đều được vẽ dạng vector trong ứng dụng; mọi hình minh họa đều được tạo bằng mã.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Tác phẩm của tôi</string>
+    <string name="creations_delete">Xóa</string>
+    <string name="creations_delete_title">Xóa tác phẩm này?</string>
+    <string name="creations_delete_body">“%1$s” và tiến trình của nó sẽ bị gỡ. Dự án vẫn còn trong mục Khám phá.</string>
+    <string name="creations_in_progress">Đang làm</string>
+    <string name="creations_completed">Đã xong</string>
+    <string name="creations_empty_title">Chưa làm gì cả</string>
+    <string name="creations_empty_body">Hãy bắt đầu từ thứ nhỏ.</string>
+    <string name="favorites_title">Yêu thích</string>
+    <string name="favorites_empty_title">Chưa lưu gì cả</string>
+    <string name="favorites_empty_body">Chạm vào dấu trang ở bất kỳ dự án nào và nó sẽ nằm ở đây.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d ngày liên tiếp 🔥</string>
+    <string name="challenges_streak_sub">Cứ thế nhé, bạn đang làm rất tốt</string>
+    <string name="challenges_history">Lịch sử chuỗi ngày</string>
+    <string name="challenges_day_of">Ngày %1$d trên %2$d</string>
+    <string name="challenges_on_fire">Bạn đang bùng nổ 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">Còn %1$d ngày nữa để nhận huy hiệu nhà vô địch %2$d ngày</string>
+    <string name="challenges_unlock_done">Bạn đã nhận huy hiệu nhà vô địch %1$d ngày</string>
+    <string name="cd_challenges_trophy">Một chiếc cúp vàng</string>
+    <string name="challenges_stat_avoided">Lần mua đã tránh</string>
+    <string name="challenges_stat_kept">Tiền tiết kiệm</string>
+    <string name="challenges_stat_waste">Rác đã tránh</string>
+    <string name="challenges_seven_day">Chuỗi 7 ngày của bạn</string>
+    <string name="challenges_legend_done">Hoàn thành</string>
+    <string name="challenges_legend_missed">Bỏ lỡ</string>
+    <string name="cd_week_done">%1$s, hoàn thành</string>
+    <string name="cd_week_today">%1$s, hôm nay</string>
+    <string name="cd_week_missed">%1$s, bỏ lỡ</string>
+    <string name="cd_week_upcoming">%1$s, sắp tới</string>
+    <string name="challenges_completed">Xong</string>
+    <string name="challenges_missed">Bỏ lỡ</string>
+    <string name="challenges_title">Thử thách</string>
+    <string name="challenges_state_active">Đang chạy</string>
+    <string name="challenges_state_new">Mới</string>
+    <string name="challenges_state_done">Xong</string>
+    <string name="challenges_tasks">%1$d / %2$d việc</string>
+    <plurals name="challenges_days">
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <string name="challenges_achievements">Thành tích</string>
+    <string name="challenges_unlocked">Đã mở</string>
+    <string name="challenges_locked">Đang khóa</string>
+    <string name="challenges_daily_tip">Mẹo hôm nay</string>
+    <string name="challenges_daily_tip_body">Những việc nhỏ hôm nay làm ngày mai tốt hơn.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">Đã cứu %1$d món</string>
+    <string name="impact_since">khỏi thùng rác từ %1$s</string>
+    <string name="impact_stat_reused">Đã tái sử dụng</string>
+    <string name="impact_stat_completed">Dự án hoàn tất</string>
+    <string name="impact_stat_money">Tiền tiết kiệm</string>
+    <string name="impact_stat_waste">Rác đã tránh</string>
+    <string name="impact_last_six">Sáu tháng gần đây</string>
+    <string name="impact_by_material">Theo vật liệu</string>
+    <string name="impact_footnote">Ước tính dựa trên các dự án bạn đã lưu. Không có gì được tải lên.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Không tài khoản · Hoàn toàn ngoại tuyến</string>
+    <string name="profile_maker_since">Làm đồ từ %1$s</string>
+    <string name="profile_reminders_off">Lời nhắc đang tắt</string>
+    <string name="profile_reminders_off_body">Bạn sẽ không nhận được lời nhắc nào</string>
+    <string name="profile_turn_on">Bật</string>
+    <string name="profile_stat_made">Đã làm</string>
+    <string name="profile_stat_made_sub">dự án đã tạo</string>
+    <string name="profile_stat_saved">Đã lưu</string>
+    <string name="profile_stat_saved_sub">ý tưởng đã lưu</string>
+    <string name="profile_stat_streak">Chuỗi ngày</string>
+    <string name="profile_stat_streak_sub">giữ nhịp nhé</string>
+    <string name="settings_preferences">Tùy chỉnh</string>
+    <string name="settings_theme">Giao diện</string>
+    <string name="settings_theme_light">Sáng</string>
+    <string name="settings_theme_dark">Tối</string>
+    <string name="settings_theme_system">Hệ thống</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="language_welcome">Chào mừng bạn!</string>
+    <string name="language_subtitle">Chọn ngôn ngữ của bạn và bắt đầu làm được nhiều hơn từ những gì đã có.</string>
+    <string name="language_default">Mặc định</string>
+    <string name="language_continue">Tiếp tục</string>
+    <string name="cd_language_hero">Một giỏ đồ gia dụng bên cạnh quả địa cầu, kèm lời chào bằng nhiều thứ tiếng</string>
+    <string name="settings_units">Đơn vị</string>
+    <string name="settings_currency">Tiền tệ</string>
+    <string name="settings_reminders">Lời nhắc</string>
+    <string name="settings_daily_idea">Ý tưởng mỗi ngày</string>
+    <string name="settings_reminder_on">Bật, %1$s</string>
+    <string name="settings_reminder_off">Tắt</string>
+    <string name="settings_reminder_blocked">Bị chặn</string>
+    <string name="settings_my_data">Dữ liệu của tôi</string>
+    <string name="settings_export">Xuất dữ liệu của tôi</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Không ghi được tệp xuất.</string>
+    <string name="complete_share_text">Tôi làm %1$s chỉ từ đồ của mình — không cần vật liệu mới.</string>
+    <string name="settings_clear_items">Xóa đồ của tôi</string>
+    <string name="settings_reset">Đặt lại tất cả</string>
+    <string name="settings_about">Về ứng dụng</string>
+    <string name="settings_privacy">Chính sách quyền riêng tư</string>
+    <string name="settings_licenses">Giấy phép nguồn mở</string>
+    <string name="settings_version">Phiên bản</string>
+    <string name="settings_privacy_statement">Ứng dụng này chạy hoàn toàn ngoại tuyến. Không tài khoản, không theo dõi, không thu thập dữ liệu. Mọi thứ ở lại trên thiết bị này.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Gây bất ngờ cho tôi ✨</string>
+    <string name="surprise_subtitle">Chúng tôi sẽ chọn thứ gì đó sáng tạo từ đồ của bạn</string>
+    <string name="surprise_how">Cách hoạt động</string>
+    <string name="surprise_heading">Đây là bất ngờ của bạn</string>
+    <string name="surprise_sub">Chúng tôi tìm được một ý tưởng hay từ những gì bạn đã có.</string>
+    <string name="surprise_great_match">Rất hợp</string>
+    <string name="surprise_eco">Tốt cho nhà bạn và cho hành tinh</string>
+    <string name="surprise_saves">Tiết kiệm %1$s</string>
+    <string name="surprise_needs">Bạn có thể làm từ</string>
+    <string name="surprise_why">Tại sao lại là cái này?</string>
+    <string name="surprise_why_body">Bạn đã có sẵn những món này và chúng rất hợp nhau.</string>
+    <string name="surprise_shuffle">Chọn lại</string>
+    <string name="surprise_open">Mở dự án</string>
+    <string name="surprise_footer">100%% bất ngờ. 100%% từ đồ của bạn.</string>
+    <string name="whatif_title">Nếu như</string>
+    <string name="whatif_subtitle">Thử những kết hợp vui và tìm ý tưởng mới</string>
+    <string name="whatif_prompt_lead">Nếu tôi</string>
+    <string name="whatif_prompt_combine">kết hợp</string>
+    <string name="whatif_prompt_and">với</string>
+    <string name="whatif_lets_see">Xem chúng ta làm được gì nào</string>
+    <string name="whatif_your_items">Đồ của bạn</string>
+    <string name="whatif_scenarios">Thử các tình huống khác</string>
+    <string name="whatif_ideas">Bạn có thể làm gì</string>
+    <string name="whatif_wild">Ý tưởng táo bạo</string>
+    <string name="whatif_feasibility">Mức khả thi</string>
+    <string name="whatif_why_works">Vì sao cách này được</string>
+    <string name="whatif_more">Thêm ý tưởng</string>
+    <string name="oneobject_title">Một món, nhiều vòng đời</string>
+    <string name="oneobject_subtitle">Khám phá một món đồ có thể hữu ích lại theo bao nhiêu cách.</string>
+    <string name="oneobject_selected">Món đã chọn</string>
+    <string name="oneobject_lives">Tìm được %1$d vòng đời</string>
+    <string name="oneobject_another_title">Bạn có ý tưởng khác?</string>
+    <string name="oneobject_another_body">Bạn có thể tự nghĩ ra ý tưởng riêng với món này.</string>
+    <string name="throwit_title">Trước khi vứt đi</string>
+    <plurals name="throwit_dont">
+        <item quantity="other">Đừng vứt — %1$d công dụng</item>
+    </plurals>
+    <string name="throwit_recycle">Tái chế cho đúng cách</string>
+    <string name="throwit_recycle_body">Không ý tưởng nào ở đây dùng đến nó. Hãy bỏ vào đúng thùng và thử thứ khác ở trên.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Thêm ảnh món đồ của bạn?</string>
+    <string name="dialog_camera_body">Ảnh nằm lại trên thiết bị của bạn. Chúng tôi không tải gì lên.</string>
+    <string name="dialog_camera_allow">Bật máy ảnh</string>
+    <string name="dialog_camera_skip">Bỏ qua</string>
+    <string name="dialog_camera_blocked">Bạn cũng có thể thêm đồ mà không cần ảnh.</string>
+    <string name="dialog_open_settings">Mở cài đặt</string>
+    <string name="dialog_how_title">Cách hoạt động</string>
+    <string name="dialog_how_body">Chúng tôi đọc danh sách đồ của bạn, chấm điểm từng dự án theo phần bạn đã có sẵn, rồi chọn một trong những kết quả tốt nhất. Không internet, không tài khoản — toàn bộ danh sách nằm trong ứng dụng.</string>
+    <string name="dialog_got_it">Đã hiểu</string>
+    <string name="dialog_exit_title">Đi ngay sao?</string>
+    <string name="dialog_exit_body">Bạn còn %1$d ý tưởng dang dở đang chờ.</string>
+    <string name="dialog_stay">Ở lại</string>
+    <string name="dialog_exit">Thoát</string>
+    <string name="dialog_leave_guide_title">Rời hướng dẫn này?</string>
+    <string name="dialog_leave_guide_body">Tiến trình của bạn đã được lưu.</string>
+    <string name="dialog_keep_making">Làm tiếp</string>
+    <string name="dialog_leave">Rời đi</string>
+    <string name="dialog_keep_everything">Giữ tất cả</string>
+    <string name="dialog_type_to_confirm">Nhập “%1$s” để xác nhận</string>
+    <string name="dialog_clear_items_title">Xóa đồ của tôi?</string>
+    <string name="dialog_clear_items_body">Thao tác này xóa mọi món đồ và mọi lần quét. Tác phẩm và thử thách của bạn vẫn còn.</string>
+    <string name="dialog_reset_title">Đặt lại tất cả?</string>
+    <string name="dialog_reset_body">Thao tác này xóa mọi món đồ, tác phẩm, thử thách và cài đặt trên thiết bị này. Không thể hoàn tác.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Dễ</string>
+    <string name="difficulty_medium">Vừa</string>
+    <string name="difficulty_hard">Khó</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">phút</string>
+    <string name="unit_hours">giờ</string>
+    <string name="units_metric">Hệ mét</string>
+    <string name="units_imperial">Hệ Anh</string>
+
+    <!-- Generic -->
+    <string name="action_back">Quay lại</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_search">Tìm</string>
+    <string name="action_sort">Sắp xếp</string>
+    <string name="action_filter">Lọc</string>
+    <string name="action_share">Chia sẻ</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_bookmark">Dấu trang</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="profile_rename">Đổi tên của bạn</string>
+    <string name="profile_rename_body">Chỉ dùng để chào. Nằm lại trên thiết bị này.</string>
+    <string name="profile_rename_placeholder">Tên của bạn</string>
+    <string name="action_favorite_add">Thêm vào yêu thích</string>
+    <string name="action_favorite_remove">Bỏ khỏi yêu thích</string>
+    <string name="action_scan">Quét</string>
+    <string name="action_add">Thêm</string>
+    <string name="action_remove">Bỏ</string>
+    <string name="action_more">Tùy chọn khác</string>
+    <string name="action_increase">Tăng</string>
+    <string name="action_decrease">Giảm</string>
+    <string name="error_generic_title">Đã có lỗi xảy ra</string>
+    <string name="share_app">Chia sẻ ứng dụng</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, đã chọn, %2$d trên %3$d</string>
+    <string name="cd_not_selected">%1$s, chưa chọn</string>
+    <string name="cd_splash_shelf">Một chiếc kệ có cây, lọ thủy tinh, sách và vải gấp</string>
+    <string name="cd_onb_1">Lọ thủy tinh đầy vải cuộn bên cạnh chậu cây</string>
+    <string name="cd_onb_2">Một thùng gỗ có cây, chăn gấp, dây và một chiếc lọ</string>
+    <string name="cd_onb_3">Bàn làm việc có đèn, cây, lọ đựng đèn nháy và bảng ghi chú</string>
+    <string name="cd_notif_box">Chiếc hộp có cây, lọ, vải bò gấp và chậu đất, dán nhãn “Đồ của tôi”</string>
+    <string name="cd_home_basket">Một giỏ đựng vật liệu thủ công</string>
+    <string name="cd_scan_photo">Ảnh vừa chụp</string>
+    <plurals name="cd_home_streak">
+        <item quantity="other">Chuỗi %1$d ngày. Mở khóa thử thách.</item>
+    </plurals>
+
+</resources>

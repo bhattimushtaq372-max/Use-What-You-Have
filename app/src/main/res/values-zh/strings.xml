@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Chinese (Simplified). Chinese has one plural form, so the plurals carry only "other" —
+  that is the complete set for this locale, not an omission.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">小小举动，大大改变。</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">你拥有的比你想的多</string>
+    <string name="onb_1_body">瓶子、罐子、纸箱、旧衣服——这些是原材料，不是垃圾。</string>
+    <string name="onb_2_title">把手边的东西组合起来，创造新用途</string>
+    <string name="onb_2_body">发掘有创意的方法，重新利用你已经拥有的东西。</string>
+    <string name="onb_3_title">记录、进步、产生影响</string>
+    <string name="onb_3_body">查看进度、接受挑战，每天都改变一点点。</string>
+    <string name="onb_skip">跳过</string>
+    <string name="onb_next">下一步</string>
+    <string name="onb_start">开始动手</string>
+    <string name="onb_page_indicator">第 %1$d 页，共 %2$d 页</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">要来点提醒吗？</string>
+    <string name="notif_title_highlight">提醒</string>
+    <string name="notif_body">我们每天会发一条创意点子。没有垃圾信息，无需账号，也没有任何数据离开你的手机。</string>
+    <string name="notif_benefit_daily">每天一条创意点子</string>
+    <string name="notif_benefit_challenge">挑战日提醒</string>
+    <string name="notif_benefit_projects">为你的物品推荐新项目</string>
+    <string name="notif_allow">开启通知</string>
+    <string name="notif_allow_pre33">开启提醒</string>
+    <string name="notif_not_now">暂时不要</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">首页</string>
+    <string name="combine_tab">组合</string>
+    <string name="profile_tab">我的</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">早上好，%1$s 👋</string>
+    <string name="home_greeting_afternoon">下午好，%1$s 👋</string>
+    <string name="home_greeting_evening">晚上好，%1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="other">你有 %1$d 样东西可以用</item>
+    </plurals>
+    <string name="home_streak_unit">天连续</string>
+    <string name="home_hero_title">今天我能做点什么？</string>
+    <string name="home_hero_body">挑选你的东西，获得真正可行的点子</string>
+    <string name="home_hero_cta">组合我的东西</string>
+    <string name="home_badge_ideas">聪明点子</string>
+    <string name="home_badge_save">省钱</string>
+    <string name="home_badge_love">珍惜所有</string>
+    <string name="home_badge_ideas_sub">有创意又实用</string>
+    <string name="home_badge_save_sub">用你已有的东西</string>
+    <string name="home_badge_love_sub">可持续又有意义</string>
+    <string name="home_pairs_title">两样东西，一个点子</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">快捷模式</string>
+    <string name="home_mode_surprise">给我个惊喜</string>
+    <string name="home_mode_surprise_sub">我来帮你选</string>
+    <string name="home_mode_zero_buy">零购买模式</string>
+    <string name="home_mode_zero_buy_sub">用现有的东西做</string>
+    <string name="home_mode_one_object">一物多用</string>
+    <string name="home_mode_one_object_sub">发现更多用法</string>
+    <string name="home_mode_what_if">如果……会怎样？</string>
+    <string name="home_mode_what_if_sub">试试意想不到的组合</string>
+    <string name="home_add_item">添加物品</string>
+    <string name="home_add_item_sub">相机、相册或手动输入</string>
+    <string name="home_throw_title">扔掉之前</string>
+    <string name="home_throw_body">在它进垃圾桶之前，先看一眼。</string>
+    <string name="home_throw_cta">检查一件东西</string>
+    <string name="scan_body_single">画面里只留一件物品。我们只在有把握时才会保留它。</string>
+    <string name="scan_missed_matches">来自你的清单</string>
+    <string name="home_throw_slot">杂物箱</string>
+    <string name="home_throw_browse">或从文件中选择</string>
+    <string name="throwit_photo_reading">正在读取你的照片……</string>
+    <string name="throwit_photo_unknown">我们没能认出来。请从下面你的物品中选择。</string>
+    <string name="cd_throwit_photo">你选择的照片</string>
+    <string name="home_todays_idea">今日点子</string>
+    <string name="home_badge_todays_idea">今日点子</string>
+    <string name="home_badge_zero_buy">零购买</string>
+    <string name="home_badge_saved">省下 %1$s</string>
+    <string name="home_badge_active">进行中</string>
+    <plurals name="home_item_count">
+        <item quantity="other">%1$d 件</item>
+    </plurals>
+    <string name="home_make_this">做这个</string>
+    <string name="home_made_from">用你的东西做的</string>
+    <string name="home_see_all">查看全部</string>
+    <string name="home_continue">继续</string>
+    <string name="home_join">参加</string>
+    <string name="home_stat_items_saved">被救下的物品</string>
+    <string name="home_stat_items_saved_sub">免于丢弃</string>
+    <string name="home_stat_projects">完成的项目</string>
+    <string name="home_stat_projects_sub">你亲手做的</string>
+    <string name="home_stat_money">省下的钱</string>
+    <string name="home_stat_money_sub">迄今为止</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">我的东西</string>
+    <string name="stuff_subtitle">你已经拥有的一切</string>
+    <string name="stuff_your_items">你的东西</string>
+    <string name="stuff_sort_by">排序</string>
+    <string name="stuff_sort_recent">最近添加</string>
+    <string name="stuff_sort_most">数量最多</string>
+    <string name="stuff_sort_alpha">按字母顺序</string>
+    <string name="stuff_stat_items">物品</string>
+    <string name="stuff_stat_items_sub">共计</string>
+    <string name="stuff_stat_categories">分类</string>
+    <string name="stuff_stat_categories_sub">已整理</string>
+    <string name="stuff_stat_projects">项目</string>
+    <string name="stuff_stat_projects_sub">你可以做</string>
+    <string name="stuff_stat_waste">垃圾</string>
+    <string name="stuff_stat_waste_sub">可以避免</string>
+    <string name="stuff_add_more">再添点东西</string>
+    <string name="stuff_add_more_body">添加的东西越多，得到的创意点子就越多。</string>
+    <string name="stuff_add_item">添加物品</string>
+    <string name="stuff_empty_title">这里还什么都没有</string>
+    <string name="stuff_empty_body">把你已经有的加进来：罐子、纸箱、旧衬衫。没有任何内容会离开你的手机。</string>
+    <string name="stuff_item_count">%1$d 件</string>
+    <string name="stuff_item_count_one">1 件</string>
+
+    <!-- Categories -->
+    <string name="cat_all">全部</string>
+    <string name="cat_containers">容器</string>
+    <string name="cat_fabric">布料</string>
+    <string name="cat_paper_card">纸与纸板</string>
+    <string name="cat_plastic">塑料</string>
+    <string name="cat_glass">玻璃</string>
+    <string name="cat_wood">木头</string>
+    <string name="cat_misc">其他</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">添加物品</string>
+    <string name="add_search">在列表中搜索</string>
+    <string name="add_quantity">数量</string>
+    <string name="add_photo">添加照片</string>
+    <string name="add_photo_attached">照片已添加</string>
+    <string name="add_photo_failed">无法为照片准备存放位置。</string>
+    <string name="add_photo_no_camera">此设备上没有相机应用。</string>
+    <string name="add_pick_first">请先从列表中选一项</string>
+    <string name="add_kind_title">它像什么？</string>
+    <string name="add_kind_hint">选择最接近的物品，创意才能用上它。可选。</string>
+    <string name="stuff_needs_kind">点按设置类别</string>
+    <string name="room_all">整个家</string>
+    <string name="room_kitchen">厨房</string>
+    <string name="room_living">客厅</string>
+    <string name="room_bedroom">卧室</string>
+    <string name="room_bathroom">浴室</string>
+    <string name="room_utility">杂物间</string>
+    <string name="room_outdoor">户外</string>
+    <string name="add_cta">加入我的东西</string>
+
+    <!-- Combine -->
+    <string name="combine_title">组合我的东西</string>
+    <string name="combine_subtitle">从你的东西里选 2 到 5 件</string>
+    <string name="combine_reset">重置</string>
+    <string name="combine_hero_title">选 2 到 5 件东西</string>
+    <string name="combine_hero_body">我们来告诉你它们能变成什么</string>
+    <string name="combine_search">在你的东西里搜索</string>
+    <string name="combine_search_placeholder">在你的东西里搜索</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">已选物品（%1$d）</string>
+    <string name="combine_select_hint">至少选 2 件</string>
+    <string name="combine_cta">组合</string>
+    <string name="combine_cta_count">组合（%1$d）</string>
+    <string name="combine_cta_sub">寻找点子</string>
+    <string name="combine_mixing">正在组合你的东西……</string>
+    <string name="combine_load_1">正在筛查 400 多个点子</string>
+    <string name="combine_load_2">与你拥有的东西比对</string>
+    <string name="combine_load_3">按材料评分</string>
+    <string name="combine_load_4">按工作量排序</string>
+    <string name="combine_results">结果</string>
+    <string name="combine_result_count">你可以做 %1$d 样东西</string>
+    <string name="combine_result_count_one">你可以做 1 样东西</string>
+    <string name="combine_filter_all">全部</string>
+    <string name="combine_filter_easy">简单</string>
+    <string name="combine_filter_quick">30 分钟以内</string>
+    <string name="combine_filter_zero_buy">免费</string>
+    <string name="combine_filter_low_budget">低预算</string>
+    <string name="combine_filter_home">居家收纳</string>
+    <string name="combine_filter_garden">花园</string>
+    <string name="combine_filter_complete">不需要再买什么</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="other">用上全部 %1$d 件</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">还差 1 件</string>
+    <string name="combine_saves">大约省下 %1$s</string>
+    <string name="combine_empty_title">这个组合没能做出像样的东西</string>
+    <string name="combine_almost_title">就差一样</string>
+    <string name="combine_almost_body">这个组合还做不成完整的东西，但这些只差一件。</string>
+    <string name="combine_empty_body">去掉一件，或在下面换一样。办法总是有的。</string>
+    <string name="combine_needs_kind_title">先说说，这些是什么？</string>
+    <string name="combine_needs_kind_body">%1$s 还没说它像什么，所以还没有创意能用上。说明一下就能开始匹配了。</string>
+    <string name="combine_needs_kind_cta">设置它们是什么</string>
+    <string name="combine_change_items">更换物品</string>
+    <string name="combine_surprise">给我个惊喜</string>
+
+    <!-- Scan -->
+    <string name="scan_title">扫描你的东西</string>
+    <string name="scan_on_device">在本机进行</string>
+    <string name="scan_body">对准架子、抽屉或一堆东西。我们会说出认得的物品，而且没有任何内容离开你的手机。</string>
+    <string name="scan_results_title">扫描结果</string>
+    <string name="scan_rescan">重新扫描</string>
+    <string name="scan_capture_failed">无法拍摄该照片，请重试。</string>
+    <string name="scan_commit_failed">无法保存。什么都没有添加，请重试。</string>
+    <plurals name="scan_found">
+        <item quantity="other">我们找到了 %1$d 件东西</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="other">%1$d 件已识别并选中。%2$d 件需要命名——请在下面确认或重命名。</item>
+    </plurals>
+    <string name="scan_detected">在这张照片中检测到</string>
+    <string name="scan_confidence">把握 %1$d%%</string>
+    <string name="scan_needs_name">需要命名</string>
+    <string name="scan_in_your_items">已在你的东西里</string>
+    <string name="scan_confirm_rename">确认或重命名</string>
+    <string name="scan_missed_title">有遗漏吗？</string>
+    <string name="scan_missed_body">输入它的名字，或单独拍一张——我们会加进这次扫描里。</string>
+    <string name="scan_missed_hint">例如：饼干盒</string>
+    <string name="scan_shoot_alone">单独拍摄</string>
+    <string name="scan_best_match">本次扫描的最佳匹配</string>
+    <plurals name="scan_commit">
+        <item quantity="other">把 %1$d 件东西加入我的东西</item>
+    </plurals>
+    <string name="scan_watch_video">观看本次扫描的视频</string>
+    <string name="scan_watch_video_sub">看看我们是怎么认出这些东西的</string>
+    <string name="scan_privacy">你的数据是私密的，只留在这台设备上。</string>
+    <string name="scan_nothing_title">我们什么都没认出来</string>
+    <string name="scan_nothing_body">试试光线亮一点，或者一次拍一件。用名字添加随时都可以。</string>
+    <string name="scan_add_by_name">按名称添加</string>
+    <string name="scan_pick_from_gallery">从相册选择</string>
+    <string name="scan_photo_unreadable">无法读取这张照片。</string>
+    <string name="scan_no_camera_banner">你也可以按名称添加物品。</string>
+    <string name="scan_low_light">有点暗——光线亮些会更好。</string>
+    <string name="scan_no_link_app">这台设备上没有应用可以打开链接。</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">用时</string>
+    <string name="project_effort">难度</string>
+    <string name="project_cost">花费</string>
+    <string name="project_free">免费</string>
+    <string name="project_what_you_need">需要准备</string>
+    <string name="project_you_have_this">这个你有</string>
+    <string name="project_you_have_all">你已备齐</string>
+    <string name="project_also_needs">还需要：%1$s</string>
+    <string name="project_optional">可选</string>
+    <string name="project_substitutes">可替代</string>
+    <string name="project_steps">步骤</string>
+    <string name="project_see_all_steps">查看全部 %1$d 个步骤</string>
+    <string name="project_start">开始动手</string>
+    <string name="guide_step_of">第 %1$d 步，共 %2$d 步</string>
+    <string name="guide_step">第 %1$d 步</string>
+    <string name="guide_done">这一步完成</string>
+    <string name="guide_back">上一步</string>
+    <string name="guide_next">下一步</string>
+    <string name="guide_finish">完成</string>
+
+    <!-- Completion -->
+    <string name="complete_title">你做到了</string>
+    <string name="complete_body">%1$s 完成了。省下 %2$s，还有 %3$s 免于变成垃圾。</string>
+    <string name="complete_stat_project">项目</string>
+    <string name="complete_stat_items">被救下的物品</string>
+    <string name="complete_stat_xp">经验值</string>
+    <string name="complete_save">保存到我的作品</string>
+    <string name="complete_share">分享</string>
+    <string name="complete_home">回到首页</string>
+
+    <!-- Discover -->
+    <string name="discover_title">发现</string>
+    <string name="discover_subtitle">找到点子和项目，把你已有的东西用到最好。</string>
+    <string name="discover_search">在 400 多个项目中搜索</string>
+    <string name="discover_browse">浏览</string>
+    <string name="discover_collections">合集</string>
+    <string name="discover_view_all">查看全部</string>
+    <string name="discover_project_count">%1$d 个项目</string>
+    <string name="discover_cat_storage">收纳与整理</string>
+    <string name="discover_cat_garden">花园与植物</string>
+    <string name="discover_cat_kids">孩子与假期</string>
+    <string name="discover_cat_lighting">照明</string>
+    <string name="discover_cat_gifts">礼物</string>
+    <string name="discover_cat_repair">修好，别买新的</string>
+    <string name="discover_empty_title">没有找到内容</string>
+    <string name="discover_empty_body">换个词试试，或浏览下面的分类。</string>
+    <string name="discover_all">全部项目</string>
+    <string name="discover_popular">热门项目</string>
+    <string name="discover_zero_buy">零购买模式</string>
+    <string name="discover_quick">5 分钟点子</string>
+    <string name="discover_results">%1$d 条结果</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">代替 %1$s</string>
+    <string name="project_tip">小贴士</string>
+    <string name="project_you_need_count">%1$d / %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">退出教程</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">零购买模式</string>
+    <string name="zero_buy_subtitle">大家平时会买的东西——以及你可以自己动手做的替代品。</string>
+    <string name="zero_buy_toggle_on">Combine 只推荐不花钱的项目。</string>
+    <string name="zero_buy_toggle_off">开启后 Combine 只保留不花钱的项目。</string>
+    <string name="zero_buy_turn_off">关闭</string>
+    <string name="zero_buy_make_instead">自己做，别买</string>
+    <string name="zero_buy_avoided">你已经少买了 %1$d 次</string>
+    <string name="oneobject_pick">挑一件东西</string>
+    <string name="oneobject_pick_body">挑一件你的东西，我们把它所有的再利用方式都列出来。</string>
+    <string name="throwit_pick_body">选出你正打算扔掉的东西。</string>
+    <string name="throwit_empty_title">还没有选择</string>
+    <string name="throwit_empty_body">点一下上面你的某样东西，或使用照片，我们会告诉你它是否值得留下。</string>
+    <string name="throwit_uses">它还能变成什么</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">这里还什么都没有</string>
+    <string name="empty_no_projects_body">添几件东西，这里很快就会满起来。</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">已选择</string>
+    <string name="privacy_policy_body">Use What You Have 不收集任何信息。\n\n没有账号，无需登录，没有分析统计。这个应用连 INTERNET 权限都没有，就算想发送也发不出去。\n\n你添加的一切——你的物品、照片、作品、挑战和设置——都只留在这台设备上，存在应用的私有空间里。它同时被排除在云备份和设备间迁移之外。\n\n相机：可选。你拍的照片留在应用的私有空间，从不上传。物品识别完全在你的设备上完成，用的是应用自带的模型。\n\n通知：可选。每日点子是在你的设备上，从应用自带的项目中挑选出来的。\n\n只有当你自己点击链接或分享按钮时，内容才会离开应用，并交给你选择的那个应用。\n\n你可以在设置中把所有内容导出为 JSON 文件，也可以全部删除。卸载应用同样会清除全部内容。</string>
+    <string name="licenses_body">本应用基于开源软件构建，全部采用宽松许可证。\n\nApache License 2.0：\n• AndroidX（Core、AppCompat、Activity、Lifecycle、Navigation、Room、DataStore、WorkManager、CameraX）\n• Jetpack Compose 与 Material 3\n• Google ML Kit — Object Detection 与 Image Labeling（内置模型）\n• Kotlin 及 Kotlin 标准库\n• kotlinx.coroutines、kotlinx.serialization、kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0：\n• Coil\n\nSIL Open Font License 1.1：\n• Inter，作者 Rasmus Andersson\n• Manrope，作者 Mikhail Sharanda\n\n本应用任何地方都没有使用付费的库、字体、图标或插图。每个图标都在应用内以矢量绘制；每张插图都由代码生成。</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">我的作品</string>
+    <string name="creations_delete">删除</string>
+    <string name="creations_delete_title">删除这件作品？</string>
+    <string name="creations_delete_body">“%1$s”及其进度会被移除。项目本身仍会保留在“发现”里。</string>
+    <string name="creations_in_progress">进行中</string>
+    <string name="creations_completed">已完成</string>
+    <string name="creations_empty_title">还没做过什么</string>
+    <string name="creations_empty_body">从小东西开始吧。</string>
+    <string name="favorites_title">收藏</string>
+    <string name="favorites_empty_title">还没有收藏</string>
+    <string name="favorites_empty_body">在任意项目上点一下书签，它就会留在这里。</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">连续 %1$d 天 🔥</string>
+    <string name="challenges_streak_sub">保持下去，你做得很棒</string>
+    <string name="challenges_history">连续记录</string>
+    <string name="challenges_day_of">第 %1$d 天，共 %2$d 天</string>
+    <string name="challenges_on_fire">你势头正猛 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">再坚持 %1$d 天就能拿到 %2$d 天冠军徽章</string>
+    <string name="challenges_unlock_done">你已获得 %1$d 天冠军徽章</string>
+    <string name="cd_challenges_trophy">一座金色奖杯</string>
+    <string name="challenges_stat_avoided">少买的次数</string>
+    <string name="challenges_stat_kept">省下的钱</string>
+    <string name="challenges_stat_waste">避免的垃圾</string>
+    <string name="challenges_seven_day">你的 7 天记录</string>
+    <string name="challenges_legend_done">已完成</string>
+    <string name="challenges_legend_missed">错过</string>
+    <string name="cd_week_done">%1$s，已完成</string>
+    <string name="cd_week_today">%1$s，今天</string>
+    <string name="cd_week_missed">%1$s，错过</string>
+    <string name="cd_week_upcoming">%1$s，尚未到来</string>
+    <string name="challenges_completed">已完成</string>
+    <string name="challenges_missed">错过</string>
+    <string name="challenges_title">挑战</string>
+    <string name="challenges_state_active">进行中</string>
+    <string name="challenges_state_new">新的</string>
+    <string name="challenges_state_done">已完成</string>
+    <string name="challenges_tasks">%1$d / %2$d 项任务</string>
+    <plurals name="challenges_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <string name="challenges_achievements">成就</string>
+    <string name="challenges_unlocked">已解锁</string>
+    <string name="challenges_locked">未解锁</string>
+    <string name="challenges_daily_tip">今日提示</string>
+    <string name="challenges_daily_tip_body">今天的小举动，让明天更好一点。</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">已救下 %1$d 件东西</string>
+    <string name="impact_since">自 %1$s 起免于丢弃</string>
+    <string name="impact_stat_reused">已再利用</string>
+    <string name="impact_stat_completed">完成的项目</string>
+    <string name="impact_stat_money">省下的钱</string>
+    <string name="impact_stat_waste">避免的垃圾</string>
+    <string name="impact_last_six">最近六个月</string>
+    <string name="impact_by_material">按材料</string>
+    <string name="impact_footnote">根据你保存的项目估算。不会上传任何内容。</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">无账号 · 完全离线</string>
+    <string name="profile_maker_since">自 %1$s 起动手</string>
+    <string name="profile_reminders_off">提醒已关闭</string>
+    <string name="profile_reminders_off_body">你不会收到任何提醒</string>
+    <string name="profile_turn_on">开启</string>
+    <string name="profile_stat_made">已完成</string>
+    <string name="profile_stat_made_sub">做出的项目</string>
+    <string name="profile_stat_saved">已收藏</string>
+    <string name="profile_stat_saved_sub">收藏的点子</string>
+    <string name="profile_stat_streak">连续</string>
+    <string name="profile_stat_streak_sub">继续保持</string>
+    <string name="settings_preferences">偏好设置</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_language">语言</string>
+    <string name="language_welcome">欢迎！</string>
+    <string name="language_subtitle">选择你的语言，用已有的东西创造更多。</string>
+    <string name="language_default">默认</string>
+    <string name="language_continue">继续</string>
+    <string name="cd_language_hero">地球仪旁一篮家居物品，配有多种语言的问候语</string>
+    <string name="settings_units">单位</string>
+    <string name="settings_currency">货币</string>
+    <string name="settings_reminders">提醒</string>
+    <string name="settings_daily_idea">每日点子</string>
+    <string name="settings_reminder_on">已开启，%1$s</string>
+    <string name="settings_reminder_off">已关闭</string>
+    <string name="settings_reminder_blocked">已被阻止</string>
+    <string name="settings_my_data">我的数据</string>
+    <string name="settings_export">导出我的数据</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">无法写入导出文件。</string>
+    <string name="complete_share_text">我只用自己的东西做了 %1$s——没添置任何新材料。</string>
+    <string name="settings_clear_items">清空我的东西</string>
+    <string name="settings_reset">重置全部</string>
+    <string name="settings_about">关于应用</string>
+    <string name="settings_privacy">隐私政策</string>
+    <string name="settings_licenses">开源许可</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_privacy_statement">本应用完全离线运行。无账号、无追踪、不收集数据。一切都留在这台设备上。</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">给我个惊喜 ✨</string>
+    <string name="surprise_subtitle">我们会从你的东西里挑点有创意的</string>
+    <string name="surprise_how">运作方式</string>
+    <string name="surprise_heading">这就是你的惊喜</string>
+    <string name="surprise_sub">我们从你现有的东西里找到了一个好点子。</string>
+    <string name="surprise_great_match">非常契合</string>
+    <string name="surprise_eco">对你的家和地球都好</string>
+    <string name="surprise_saves">省下 %1$s</string>
+    <string name="surprise_needs">你可以用这些做</string>
+    <string name="surprise_why">为什么是这个？</string>
+    <string name="surprise_why_body">这些东西你都有，而且彼此很搭。</string>
+    <string name="surprise_shuffle">再挑一个</string>
+    <string name="surprise_open">打开项目</string>
+    <string name="surprise_footer">100%% 惊喜，100%% 来自你的东西。</string>
+    <string name="whatif_title">如果……会怎样</string>
+    <string name="whatif_subtitle">试试有趣的组合，找到新点子</string>
+    <string name="whatif_prompt_lead">如果我把</string>
+    <string name="whatif_prompt_combine">组合</string>
+    <string name="whatif_prompt_and">和</string>
+    <string name="whatif_lets_see">看看我们能做出什么</string>
+    <string name="whatif_your_items">你的东西</string>
+    <string name="whatif_scenarios">试试其他情境</string>
+    <string name="whatif_ideas">你能做的东西</string>
+    <string name="whatif_wild">大胆的点子</string>
+    <string name="whatif_feasibility">可行度</string>
+    <string name="whatif_why_works">为什么行得通</string>
+    <string name="whatif_more">更多点子</string>
+    <string name="oneobject_title">一物多用</string>
+    <string name="oneobject_subtitle">看看一件东西能有多少种再次派上用场的方式。</string>
+    <string name="oneobject_selected">已选物品</string>
+    <string name="oneobject_lives">找到 %1$d 种用法</string>
+    <string name="oneobject_another_title">还有别的想法？</string>
+    <string name="oneobject_another_body">你也可以用这件东西想出自己的点子。</string>
+    <string name="throwit_title">扔掉之前</string>
+    <plurals name="throwit_dont">
+        <item quantity="other">先别扔——有 %1$d 种用法</item>
+    </plurals>
+    <string name="throwit_recycle">按正确方式回收</string>
+    <string name="throwit_recycle_body">这里没有创意用得上它。请投入正确的回收箱，然后在上方试试别的东西。</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">要为你的物品加张照片吗？</string>
+    <string name="dialog_camera_body">照片只留在你的设备上。我们不上传任何内容。</string>
+    <string name="dialog_camera_allow">开启相机</string>
+    <string name="dialog_camera_skip">跳过</string>
+    <string name="dialog_camera_blocked">不加照片也可以添加物品。</string>
+    <string name="dialog_open_settings">打开设置</string>
+    <string name="dialog_how_title">运作方式</string>
+    <string name="dialog_how_body">我们读取你的物品清单，按你已有的比例给每个项目打分，再从最靠前的匹配中选一个。不联网、不需要账号——整份清单都在应用里。</string>
+    <string name="dialog_got_it">知道了</string>
+    <string name="dialog_exit_title">这就走了？</string>
+    <string name="dialog_exit_body">你还有 %1$d 个没做完的点子在等着。</string>
+    <string name="dialog_stay">留下</string>
+    <string name="dialog_exit">退出</string>
+    <string name="dialog_leave_guide_title">要退出这个教程吗？</string>
+    <string name="dialog_leave_guide_body">你的进度已保存。</string>
+    <string name="dialog_keep_making">继续做</string>
+    <string name="dialog_leave">退出</string>
+    <string name="dialog_keep_everything">全部保留</string>
+    <string name="dialog_type_to_confirm">输入“%1$s”以确认</string>
+    <string name="dialog_clear_items_title">清空我的东西？</string>
+    <string name="dialog_clear_items_body">这会删除所有物品和扫描记录。你的作品和挑战会保留。</string>
+    <string name="dialog_reset_title">重置全部？</string>
+    <string name="dialog_reset_body">这会删除这台设备上的所有物品、作品、挑战和设置，且无法撤销。</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">较难</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">分钟</string>
+    <string name="unit_hours">小时</string>
+    <string name="units_metric">公制</string>
+    <string name="units_imperial">英制</string>
+
+    <!-- Generic -->
+    <string name="action_back">返回</string>
+    <string name="action_close">关闭</string>
+    <string name="action_search">搜索</string>
+    <string name="action_sort">排序</string>
+    <string name="action_filter">筛选</string>
+    <string name="action_share">分享</string>
+    <string name="action_delete">删除</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_retry">重试</string>
+    <string name="action_bookmark">书签</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="profile_rename">修改你的名字</string>
+    <string name="profile_rename_body">只用于打招呼。只留在这台设备上。</string>
+    <string name="profile_rename_placeholder">你的名字</string>
+    <string name="action_favorite_add">加入收藏</string>
+    <string name="action_favorite_remove">取消收藏</string>
+    <string name="action_scan">扫描</string>
+    <string name="action_add">添加</string>
+    <string name="action_remove">移除</string>
+    <string name="action_more">更多选项</string>
+    <string name="action_increase">增加</string>
+    <string name="action_decrease">减少</string>
+    <string name="error_generic_title">出了点问题</string>
+    <string name="share_app">分享应用</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s，已选中，第 %2$d 项，共 %3$d 项</string>
+    <string name="cd_not_selected">%1$s，未选中</string>
+    <string name="cd_splash_shelf">一个架子，上面有植物、玻璃罐、书和叠好的布</string>
+    <string name="cd_onb_1">装满卷起布料的玻璃罐，旁边是一盆植物</string>
+    <string name="cd_onb_2">一个木箱，里面有植物、叠好的毯子、麻绳和一个罐子</string>
+    <string name="cd_onb_3">书桌上有台灯、植物、装着小彩灯的罐子和一块留言板</string>
+    <string name="cd_notif_box">一个箱子，里面有植物、罐子、叠好的牛仔布和陶罐，标着“我的东西”</string>
+    <string name="cd_home_basket">一篮手工材料</string>
+    <string name="cd_scan_photo">刚拍下的照片</string>
+    <plurals name="cd_home_streak">
+        <item quantity="other">连续 %1$d 天。解锁挑战。</item>
+    </plurals>
+
+</resources>

@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Urdu — complete. RTL: with Arabic, this locale is what proves `supportsRtl` end to end.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">چھوٹے قدم۔ بڑا اثر۔</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">آپ کے پاس اندازے سے زیادہ ہے</string>
+    <string name="onb_1_body">بوتلیں، مرتبان، ڈبے، پرانے کپڑے — یہ کچرا نہیں، خام مال ہیں۔</string>
+    <string name="onb_2_title">اپنی چیزیں ملائیں، نئے استعمال بنائیں</string>
+    <string name="onb_2_body">جو پہلے سے موجود ہے اسے دوبارہ کام میں لانے کے تخلیقی طریقے دیکھیں۔</string>
+    <string name="onb_3_title">حساب رکھیں۔ بہتر ہوں۔ اثر ڈالیں۔</string>
+    <string name="onb_3_body">اپنی پیش رفت دیکھیں، چیلنج لیں، اور ہر دن کچھ فرق ڈالیں۔</string>
+    <string name="onb_skip">چھوڑیں</string>
+    <string name="onb_next">اگلا</string>
+    <string name="onb_start">بنانا شروع کریں</string>
+    <string name="onb_page_indicator">صفحہ %1$d از %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">ایک یاد دہانی چاہیے؟</string>
+    <string name="notif_title_highlight">یاد دہانی</string>
+    <string name="notif_body">ہم دن میں ایک بار ایک تخلیقی مشورہ بھیجیں گے۔ کوئی اسپام نہیں، کوئی اکاؤنٹ نہیں، کوئی ڈیٹا آپ کے فون سے باہر نہیں جاتا۔</string>
+    <string name="notif_benefit_daily">روزانہ ایک تخلیقی خیال</string>
+    <string name="notif_benefit_challenge">چیلنج کے دن کی یاد دہانی</string>
+    <string name="notif_benefit_projects">آپ کی چیزوں کے لیے نئے پروجیکٹ</string>
+    <string name="notif_allow">اطلاعات چالو کریں</string>
+    <string name="notif_allow_pre33">یاد دہانیاں چالو کریں</string>
+    <string name="notif_not_now">ابھی نہیں</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">ہوم</string>
+    <string name="combine_tab">ملائیں</string>
+    <string name="profile_tab">پروفائل</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">صبح بخیر، %1$s 👋</string>
+    <string name="home_greeting_afternoon">السلام علیکم، %1$s 👋</string>
+    <string name="home_greeting_evening">شام بخیر، %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">آپ کے پاس %1$d چیز تیار ہے</item>
+        <item quantity="other">آپ کے پاس %1$d چیزیں تیار ہیں</item>
+    </plurals>
+    <string name="home_streak_unit">دن کا تسلسل</string>
+    <string name="home_hero_title">آج میں کیا بنا سکتا ہوں؟</string>
+    <string name="home_hero_body">اپنی چیزیں چنیں، اصل مشورے پائیں</string>
+    <string name="home_hero_cta">میری چیزیں ملائیں</string>
+    <string name="home_badge_ideas">بہترین آئیڈیاز</string>
+    <string name="home_badge_save">پیسے بچائیں</string>
+    <string name="home_badge_love">جو ہے اسی سے پیار</string>
+    <string name="home_badge_ideas_sub">تخلیقی اور کارآمد</string>
+    <string name="home_badge_save_sub">جو پہلے سے ہے وہی استعمال کریں</string>
+    <string name="home_badge_love_sub">پائیدار اور بامعنی</string>
+    <string name="home_pairs_title">دو چیزیں، ایک آئیڈیا</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">فوری موڈ</string>
+    <string name="home_mode_surprise">کچھ بھی دکھائیں</string>
+    <string name="home_mode_surprise_sub">میں آپ کے لیے چن دوں گا</string>
+    <string name="home_mode_zero_buy">زیرو بائے موڈ</string>
+    <string name="home_mode_zero_buy_sub">جو پہلے سے ہے اسی سے بنائیں</string>
+    <string name="home_mode_one_object">ایک چیز، کئی استعمال</string>
+    <string name="home_mode_one_object_sub">مزید استعمال دیکھیں</string>
+    <string name="home_mode_what_if">اگر ایسا ہو تو؟</string>
+    <string name="home_mode_what_if_sub">کوئی انوکھا جوڑ آزمائیں</string>
+    <string name="home_add_item">چیز شامل کریں</string>
+    <string name="home_add_item_sub">کیمرا، گیلری یا خود لکھیں</string>
+    <string name="home_throw_title">پھینکنے سے پہلے</string>
+    <string name="home_throw_body">کوڑے میں ڈالنے سے پہلے ایک بار دیکھ لیں۔</string>
+    <string name="home_throw_cta">ایک چیز جانچیں</string>
+    <string name="scan_body_single">فریم میں صرف ایک چیز رکھیں۔ یقین ہونے پر ہی ہم اسے رکھیں گے۔</string>
+    <string name="scan_missed_matches">آپ کی فہرست سے</string>
+    <string name="home_throw_slot">چیزوں کا ڈبہ</string>
+    <string name="home_throw_browse">یا فائل چنیں</string>
+    <string name="throwit_photo_reading">آپ کی تصویر پڑھی جا رہی ہے…</string>
+    <string name="throwit_photo_unknown">ہم اسے پہچان نہیں سکے۔ نیچے اپنی چیزوں میں سے چنیں۔</string>
+    <string name="cd_throwit_photo">آپ کی چنی ہوئی تصویر</string>
+    <string name="home_todays_idea">آج کا خیال</string>
+    <string name="home_badge_todays_idea">آج کا خیال</string>
+    <string name="home_badge_zero_buy">بغیر خریدے</string>
+    <string name="home_badge_saved">%1$s بچے</string>
+    <string name="home_badge_active">فعال</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d چیز</item>
+        <item quantity="other">%1$d چیزیں</item>
+    </plurals>
+    <string name="home_make_this">یہ بنائیں</string>
+    <string name="home_made_from">آپ کی چیزوں سے بنا</string>
+    <string name="home_see_all">سب دیکھیں</string>
+    <string name="home_continue">جاری رکھیں</string>
+    <string name="home_join">شامل ہوں</string>
+    <string name="home_stat_items_saved">بچائی چیزیں</string>
+    <string name="home_stat_items_saved_sub">ضائع ہونے سے</string>
+    <string name="home_stat_projects">بنے پروجیکٹ</string>
+    <string name="home_stat_projects_sub">آپ نے بنائے</string>
+    <string name="home_stat_money">بچی رقم</string>
+    <string name="home_stat_money_sub">اب تک</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">میری چیزیں</string>
+    <string name="stuff_subtitle">وہ سب جو آپ کے پاس پہلے سے ہے</string>
+    <string name="stuff_your_items">آپ کی چیزیں</string>
+    <string name="stuff_sort_by">ترتیب</string>
+    <string name="stuff_sort_recent">حال ہی میں شامل</string>
+    <string name="stuff_sort_most">سب سے زیادہ</string>
+    <string name="stuff_sort_alpha">الف سے ی</string>
+    <string name="stuff_stat_items">چیزیں</string>
+    <string name="stuff_stat_items_sub">کل</string>
+    <string name="stuff_stat_categories">اقسام</string>
+    <string name="stuff_stat_categories_sub">منظم</string>
+    <string name="stuff_stat_projects">پروجیکٹ</string>
+    <string name="stuff_stat_projects_sub">آپ بنا سکتے ہیں</string>
+    <string name="stuff_stat_waste">کچرا</string>
+    <string name="stuff_stat_waste_sub">بچایا جا سکتا ہے</string>
+    <string name="stuff_add_more">مزید چیزیں شامل کریں</string>
+    <string name="stuff_add_more_body">جتنی زیادہ چیزیں شامل کریں گے، اتنے ہی زیادہ تخلیقی مشورے ملیں گے۔</string>
+    <string name="stuff_add_item">چیز شامل کریں</string>
+    <string name="stuff_empty_title">ابھی یہاں کچھ نہیں</string>
+    <string name="stuff_empty_body">جو آپ کے پاس پہلے سے ہے وہ شامل کریں — مرتبان، ڈبے، پرانی قمیضیں۔ کچھ بھی آپ کے فون سے باہر نہیں جاتا۔</string>
+    <string name="stuff_item_count">%1$d چیزیں</string>
+    <string name="stuff_item_count_one">1 چیز</string>
+
+    <!-- Categories -->
+    <string name="cat_all">سب</string>
+    <string name="cat_containers">ڈبے</string>
+    <string name="cat_fabric">کپڑا</string>
+    <string name="cat_paper_card">کاغذ اور کارڈ</string>
+    <string name="cat_plastic">پلاسٹک</string>
+    <string name="cat_glass">شیشہ</string>
+    <string name="cat_wood">لکڑی</string>
+    <string name="cat_misc">متفرق</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">چیز شامل کریں</string>
+    <string name="add_search">فہرست میں تلاش کریں</string>
+    <string name="add_quantity">تعداد</string>
+    <string name="add_photo">تصویر شامل کریں</string>
+    <string name="add_photo_attached">تصویر شامل ہو گئی</string>
+    <string name="add_photo_failed">تصویر کے لیے جگہ نہیں بن سکی۔</string>
+    <string name="add_photo_no_camera">اس ڈیوائس پر کیمرا ایپ نہیں ہے۔</string>
+    <string name="add_pick_first">پہلے فہرست میں سے کچھ چنیں</string>
+    <string name="add_kind_title">یہ کس چیز جیسی ہے؟</string>
+    <string name="add_kind_hint">قریب ترین چیز چنیں تاکہ آئیڈیاز میں استعمال ہو سکے۔ اختیاری۔</string>
+    <string name="stuff_needs_kind">قسم مقرر کرنے کے لیے ٹیپ کریں</string>
+    <string name="room_all">پورا گھر</string>
+    <string name="room_kitchen">باورچی خانہ</string>
+    <string name="room_living">کمرۂ نشست</string>
+    <string name="room_bedroom">سونے کا کمرہ</string>
+    <string name="room_bathroom">غسل خانہ</string>
+    <string name="room_utility">اسٹور</string>
+    <string name="room_outdoor">باہر</string>
+    <string name="add_cta">میری چیزوں میں شامل کریں</string>
+
+    <!-- Combine -->
+    <string name="combine_title">میری چیزیں ملائیں</string>
+    <string name="combine_subtitle">اپنی چیزوں میں سے 2–5 چنیں</string>
+    <string name="combine_reset">ری سیٹ</string>
+    <string name="combine_hero_title">2–5 چیزیں چنیں</string>
+    <string name="combine_hero_body">ہم دکھائیں گے کہ وہ کیا بن سکتی ہیں</string>
+    <string name="combine_search">اپنی چیزیں تلاش کریں</string>
+    <string name="combine_search_placeholder">اپنی چیزیں تلاش کریں</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">چنی ہوئی چیزیں (%1$d)</string>
+    <string name="combine_select_hint">کم از کم 2 چیزیں چنیں</string>
+    <string name="combine_cta">ملائیں</string>
+    <string name="combine_cta_count">ملائیں (%1$d)</string>
+    <string name="combine_cta_sub">خیالات تلاش کریں</string>
+    <string name="combine_mixing">آپ کی چیزیں ملائی جا رہی ہیں…</string>
+    <string name="combine_load_1">400+ خیالات جانچے جا رہے ہیں</string>
+    <string name="combine_load_2">جو آپ کے پاس ہے اس سے میل</string>
+    <string name="combine_load_3">مواد کے حساب سے اندازہ</string>
+    <string name="combine_load_4">محنت کے حساب سے ترتیب</string>
+    <string name="combine_results">نتائج</string>
+    <string name="combine_result_count">آپ %1$d چیزیں بنا سکتے ہیں</string>
+    <string name="combine_result_count_one">آپ 1 چیز بنا سکتے ہیں</string>
+    <string name="combine_filter_all">سب</string>
+    <string name="combine_filter_easy">آسان</string>
+    <string name="combine_filter_quick">30 منٹ سے کم</string>
+    <string name="combine_filter_zero_buy">مفت</string>
+    <string name="combine_filter_low_budget">کم بجٹ</string>
+    <string name="combine_filter_home">گھر اور اسٹوریج</string>
+    <string name="combine_filter_garden">باغ</string>
+    <string name="combine_filter_complete">کچھ اور درکار نہیں</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">آپ کی %1$d چیز کا استعمال</item>
+        <item quantity="other">تمام %1$d چیزوں کا استعمال</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">1 اور چیز درکار</string>
+    <string name="combine_saves">تقریباً %1$s بچتے ہیں</string>
+    <string name="combine_empty_title">اس جوڑ سے کچھ ٹھوس نہیں بنا</string>
+    <string name="combine_almost_title">تقریباً — ایک چیز کم</string>
+    <string name="combine_almost_body">اس مکس سے مکمل کچھ نہیں بنتا، لیکن یہ صرف ایک چیز دور ہیں۔</string>
+    <string name="combine_empty_body">کوئی ایک چیز ہٹائیں، یا نیچے سے کچھ بدلیں۔ راستہ ہمیشہ ہوتا ہے۔</string>
+    <string name="combine_needs_kind_title">پہلے بتائیں یہ کیا ہیں؟</string>
+    <string name="combine_needs_kind_body">%1$s نے نہیں بتایا کہ وہ کس چیز جیسی ہیں، اس لیے کوئی آئیڈیا انہیں استعمال نہیں کر سکتا۔ بتا دیں تو یہ میچ ہونے لگیں گی۔</string>
+    <string name="combine_needs_kind_cta">بتائیں یہ کیا ہیں</string>
+    <string name="combine_change_items">چیزیں بدلیں</string>
+    <string name="combine_surprise">کچھ بھی دکھائیں</string>
+
+    <!-- Scan -->
+    <string name="scan_title">اپنی چیزیں اسکین کریں</string>
+    <string name="scan_on_device">ڈیوائس پر</string>
+    <string name="scan_body">کسی شیلف، دراز یا ڈھیر کی طرف کریں۔ جو پہچان میں آئے گا ہم اس کا نام بتائیں گے — کچھ بھی آپ کے فون سے باہر نہیں جاتا۔</string>
+    <string name="scan_results_title">اسکین کے نتائج</string>
+    <string name="scan_rescan">دوبارہ اسکین</string>
+    <string name="scan_capture_failed">تصویر نہیں لی جا سکی۔ دوبارہ کوشش کریں۔</string>
+    <string name="scan_commit_failed">انہیں محفوظ نہیں کیا جا سکا۔ کچھ شامل نہیں ہوا — دوبارہ کوشش کریں۔</string>
+    <plurals name="scan_found">
+        <item quantity="one">ہمیں %1$d چیز ملی</item>
+        <item quantity="other">ہمیں %1$d چیزیں ملیں</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d پہچانی اور چن لی گئیں۔ %2$d کو نام درکار ہے — نیچے تصدیق کریں یا نام بدلیں۔</item>
+        <item quantity="other">%1$d پہچانی اور چن لی گئیں۔ %2$d کو نام درکار ہیں — نیچے تصدیق کریں یا نام بدلیں۔</item>
+    </plurals>
+    <string name="scan_detected">اس تصویر میں ملیں</string>
+    <string name="scan_confidence">%1$d%% یقین</string>
+    <string name="scan_needs_name">نام درکار ہے</string>
+    <string name="scan_in_your_items">آپ کی چیزوں میں</string>
+    <string name="scan_confirm_rename">تصدیق کریں یا نام بدلیں</string>
+    <string name="scan_missed_title">کچھ رہ گیا؟</string>
+    <string name="scan_missed_body">اس کا نام لکھیں یا اسے اکیلے شوٹ کریں — ہم اسے اسی اسکین میں شامل کر دیں گے۔</string>
+    <string name="scan_missed_hint">جیسے بسکٹ کا ڈبہ</string>
+    <string name="scan_shoot_alone">اسے اکیلے شوٹ کریں</string>
+    <string name="scan_best_match">اس اسکین کا بہترین میل</string>
+    <plurals name="scan_commit">
+        <item quantity="one">%1$d چیز میری چیزوں میں شامل کریں</item>
+        <item quantity="other">%1$d چیزیں میری چیزوں میں شامل کریں</item>
+    </plurals>
+    <string name="scan_watch_video">اس اسکین کے لیے ویڈیو دیکھیں</string>
+    <string name="scan_watch_video_sub">جانیں ہم نے یہ چیزیں کیسے پہچانیں</string>
+    <string name="scan_privacy">آپ کا ڈیٹا نجی ہے اور اسی ڈیوائس پر رہتا ہے۔</string>
+    <string name="scan_nothing_title">ہم کچھ پہچان نہیں سکے</string>
+    <string name="scan_nothing_body">تھوڑی اور روشنی لیں، یا ایک وقت میں ایک چیز۔ نام سے شامل کرنا ہمیشہ ممکن ہے۔</string>
+    <string name="scan_add_by_name">نام سے شامل کریں</string>
+    <string name="scan_pick_from_gallery">گیلری سے چنیں</string>
+    <string name="scan_photo_unreadable">یہ تصویر پڑھی نہیں جا سکی۔</string>
+    <string name="scan_no_camera_banner">آپ چیزیں نام سے بھی شامل کر سکتے ہیں۔</string>
+    <string name="scan_low_light">تھوڑا اندھیرا ہے — روشنی سے مدد ملے گی۔</string>
+    <string name="scan_no_link_app">اس ڈیوائس پر کوئی ایپ لنک نہیں کھول سکتی۔</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">وقت</string>
+    <string name="project_effort">محنت</string>
+    <string name="project_cost">لاگت</string>
+    <string name="project_free">مفت</string>
+    <string name="project_what_you_need">کیا درکار ہے</string>
+    <string name="project_you_have_this">یہ آپ کے پاس ہے</string>
+    <string name="project_you_have_all">آپ کے پاس سب کچھ ہے</string>
+    <string name="project_also_needs">مزید چاہیے: %1$s</string>
+    <string name="project_optional">اختیاری</string>
+    <string name="project_substitutes">متبادل</string>
+    <string name="project_steps">مراحل</string>
+    <string name="project_see_all_steps">تمام %1$d مراحل دیکھیں</string>
+    <string name="project_start">بنانا شروع کریں</string>
+    <string name="guide_step_of">مرحلہ %1$d از %2$d</string>
+    <string name="guide_step">مرحلہ %1$d</string>
+    <string name="guide_done">یہ مرحلہ مکمل</string>
+    <string name="guide_back">پیچھے</string>
+    <string name="guide_next">اگلا</string>
+    <string name="guide_finish">مکمل کریں</string>
+
+    <!-- Completion -->
+    <string name="complete_title">آپ نے بنا لیا</string>
+    <string name="complete_body">%1$s مکمل ہو گیا۔ یہ %2$s کی بچت ہے اور %3$s کوڑے سے باہر۔</string>
+    <string name="complete_stat_project">پروجیکٹ</string>
+    <string name="complete_stat_items">بچائی چیزیں</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">میری تخلیقات میں محفوظ کریں</string>
+    <string name="complete_share">شیئر کریں</string>
+    <string name="complete_home">ہوم پر واپس</string>
+
+    <!-- Discover -->
+    <string name="discover_title">دریافت کریں</string>
+    <string name="discover_subtitle">جو آپ کے پاس ہے اس کا بہترین استعمال کرنے کے خیالات اور پروجیکٹ پائیں۔</string>
+    <string name="discover_search">400+ پروجیکٹ تلاش کریں</string>
+    <string name="discover_browse">براؤز کریں</string>
+    <string name="discover_collections">مجموعے</string>
+    <string name="discover_view_all">سب دیکھیں</string>
+    <string name="discover_project_count">%1$d پروجیکٹ</string>
+    <string name="discover_cat_storage">رکھنے اور ترتیب دینے کے لیے</string>
+    <string name="discover_cat_garden">باغ اور پودے</string>
+    <string name="discover_cat_kids">بچے اور چھٹی</string>
+    <string name="discover_cat_lighting">روشنی</string>
+    <string name="discover_cat_gifts">تحفے</string>
+    <string name="discover_cat_repair">خریدنے کے بجائے ٹھیک کریں</string>
+    <string name="discover_empty_title">کچھ نہیں ملا</string>
+    <string name="discover_empty_body">کوئی اور لفظ آزمائیں، یا نیچے کوئی قسم دیکھیں۔</string>
+    <string name="discover_all">تمام پروجیکٹ</string>
+    <string name="discover_popular">مقبول پروجیکٹ</string>
+    <string name="discover_zero_buy">زیرو بائے موڈ</string>
+    <string name="discover_quick">5 منٹ میں بننے والے</string>
+    <string name="discover_results">%1$d نتائج</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">%1$s کے بجائے</string>
+    <string name="project_tip">مشورہ</string>
+    <string name="project_you_need_count">%2$d میں سے %1$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">گائیڈ چھوڑیں</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">زیرو بائے موڈ</string>
+    <string name="zero_buy_subtitle">جو چیزیں لوگ عام طور پر خریدتے ہیں — اور ان کی جگہ آپ کیا بنا سکتے ہیں۔</string>
+    <string name="zero_buy_toggle_on">Combine صرف وہ پروجیکٹ تجویز کرتا ہے جن پر خرچ نہیں آتا۔</string>
+    <string name="zero_buy_toggle_off">آن کریں تاکہ Combine میں صرف مفت پروجیکٹ رہیں۔</string>
+    <string name="zero_buy_turn_off">بند کریں</string>
+    <string name="zero_buy_make_instead">اس کی جگہ بنائیں</string>
+    <string name="zero_buy_avoided">آپ نے %1$d خریداریاں ٹال دیں</string>
+    <string name="oneobject_pick">ایک چیز چنیں</string>
+    <string name="oneobject_pick_body">اپنی کوئی چیز چنیں اور ہم اسے دوبارہ استعمال کرنے کا ہر طریقہ دکھائیں گے۔</string>
+    <string name="throwit_pick_body">وہ چیز چنیں جسے آپ پھینکنے والے تھے۔</string>
+    <string name="throwit_empty_title">ابھی کچھ نہیں چنا</string>
+    <string name="throwit_empty_body">اوپر اپنی کسی چیز پر ٹیپ کریں، یا تصویر استعمال کریں — ہم بتائیں گے کہ اسے رکھنا فائدہ مند ہے یا نہیں۔</string>
+    <string name="throwit_uses">یہ اب بھی کیا بن سکتی ہے</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">ابھی یہاں کچھ نہیں</string>
+    <string name="empty_no_projects_body">کچھ اور چیزیں شامل کریں اور یہ جلد بھر جائے گا۔</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">منتخب</string>
+    <string name="privacy_policy_body">Use What You Have کچھ بھی جمع نہیں کرتا۔\n\nکوئی اکاؤنٹ نہیں، کوئی سائن اِن نہیں، کوئی اینالیٹکس نہیں۔ ایپ کے پاس INTERNET اجازت ہے ہی نہیں، اس لیے وہ چاہ کر بھی کچھ کہیں نہیں بھیج سکتی۔\n\nآپ جو کچھ شامل کرتے ہیں — آپ کی چیزیں، آپ کی تصویریں، آپ کی بنائی ہوئی تخلیقات، آپ کے چیلنج اور آپ کی سیٹنگز — سب صرف اسی ڈیوائس پر، اس ایپ کی نجی اسٹوریج میں رہتا ہے۔ یہ کلاؤڈ بیک اپ اور ڈیوائس سے ڈیوائس منتقلی دونوں سے باہر رکھا گیا ہے۔\n\nکیمرا: اختیاری۔ آپ کی لی ہوئی تصویریں ایپ کی نجی اسٹوریج میں رہتی ہیں اور کبھی اپ لوڈ نہیں ہوتیں۔ چیزوں کی پہچان مکمل طور پر آپ کے ڈیوائس پر، ایپ کے اندر موجود ماڈل سے ہوتی ہے۔\n\nاطلاعات: اختیاری۔ روزانہ کا خیال آپ کے ڈیوائس پر ہی، ایپ میں موجود پروجیکٹوں میں سے چنا جاتا ہے۔\n\nایپ سے کچھ باہر صرف اس وقت جاتا ہے جب آپ خود کوئی لنک یا شیئر بٹن دباتے ہیں، اور وہ آپ کی چنی ہوئی ایپ کے حوالے کر دیا جاتا ہے۔\n\nآپ سیٹنگز سے سب کچھ JSON فائل میں برآمد کر سکتے ہیں، یا پورا مٹا سکتے ہیں۔ ایپ اَن انسٹال کرنے پر بھی سب کچھ مٹ جاتا ہے۔</string>
+    <string name="licenses_body">یہ ایپ اوپن سورس سافٹ ویئر پر بنی ہے، سب فراخدلانہ لائسنسوں کے تحت۔\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose اور Material 3\n• Google ML Kit — Object Detection اور Image Labeling (بنڈل شدہ ماڈل)\n• Kotlin اور Kotlin معیاری لائبریری\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter، از Rasmus Andersson\n• Manrope، از Mikhail Sharanda\n\nاس ایپ میں کہیں بھی کوئی ادائیگی والی لائبریری، فونٹ، آئیکن یا تصویر استعمال نہیں ہوئی۔ ہر آئیکن ایپ میں ویکٹر کے طور پر بنا ہے؛ ہر تصویر کوڈ میں بنی ہے۔</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">میری تخلیقات</string>
+    <string name="creations_delete">حذف کریں</string>
+    <string name="creations_delete_title">یہ تخلیق حذف کریں؟</string>
+    <string name="creations_delete_body">“%1$s” اور اس کی پیش رفت ہٹا دی جائے گی۔ پروجیکٹ خود دریافت میں رہے گا۔</string>
+    <string name="creations_in_progress">جاری</string>
+    <string name="creations_completed">مکمل</string>
+    <string name="creations_empty_title">ابھی کچھ نہیں بنا</string>
+    <string name="creations_empty_body">کسی چھوٹی چیز سے شروع کریں۔</string>
+    <string name="favorites_title">پسندیدہ</string>
+    <string name="favorites_empty_title">ابھی کچھ محفوظ نہیں</string>
+    <string name="favorites_empty_body">کسی بھی پروجیکٹ پر بک مارک دبائیں اور وہ یہاں رہے گا۔</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d دن کا تسلسل 🔥</string>
+    <string name="challenges_streak_sub">لگے رہیں، آپ بہت اچھا کر رہے ہیں</string>
+    <string name="challenges_history">تسلسل کی تاریخ</string>
+    <string name="challenges_day_of">دن %1$d از %2$d</string>
+    <string name="challenges_on_fire">آپ چھائے ہوئے ہیں 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%2$d دن کا چیمپیئن بیج پانے کے لیے %1$d دن اور</string>
+    <string name="challenges_unlock_done">آپ نے %1$d دن کا چیمپیئن بیج پا لیا</string>
+    <string name="cd_challenges_trophy">ایک سنہری ٹرافی</string>
+    <string name="challenges_stat_avoided">ٹالی گئی خریداری</string>
+    <string name="challenges_stat_kept">بچی رقم</string>
+    <string name="challenges_stat_waste">ٹالا گیا کچرا</string>
+    <string name="challenges_seven_day">آپ کے 7 دن کا تسلسل</string>
+    <string name="challenges_legend_done">مکمل</string>
+    <string name="challenges_legend_missed">چھوٹ گیا</string>
+    <string name="cd_week_done">%1$s، مکمل</string>
+    <string name="cd_week_today">%1$s، آج</string>
+    <string name="cd_week_missed">%1$s، چھوٹ گیا</string>
+    <string name="cd_week_upcoming">%1$s، ابھی باقی</string>
+    <string name="challenges_completed">مکمل</string>
+    <string name="challenges_missed">چھوٹ گیا</string>
+    <string name="challenges_title">چیلنجز</string>
+    <string name="challenges_state_active">فعال</string>
+    <string name="challenges_state_new">نیا</string>
+    <string name="challenges_state_done">مکمل</string>
+    <string name="challenges_tasks">%1$d / %2$d کام</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d دن</item>
+        <item quantity="other">%1$d دن</item>
+    </plurals>
+    <string name="challenges_achievements">کامیابیاں</string>
+    <string name="challenges_unlocked">کھل گیا</string>
+    <string name="challenges_locked">بند</string>
+    <string name="challenges_daily_tip">آج کا مشورہ</string>
+    <string name="challenges_daily_tip_body">آج کے چھوٹے قدم کل کو بہتر بناتے ہیں۔</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d چیزیں بچائیں</string>
+    <string name="impact_since">%1$s سے کوڑے میں جانے سے</string>
+    <string name="impact_stat_reused">دوبارہ استعمال</string>
+    <string name="impact_stat_completed">مکمل پروجیکٹ</string>
+    <string name="impact_stat_money">بچی رقم</string>
+    <string name="impact_stat_waste">ٹالا گیا کچرا</string>
+    <string name="impact_last_six">پچھلے چھ مہینے</string>
+    <string name="impact_by_material">مواد کے حساب سے</string>
+    <string name="impact_footnote">آپ کے محفوظ پروجیکٹوں پر مبنی اندازے۔ کچھ بھی اپ لوڈ نہیں ہوتا۔</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">کوئی اکاؤنٹ نہیں · مکمل آف لائن</string>
+    <string name="profile_maker_since">%1$s سے میکر</string>
+    <string name="profile_reminders_off">یاد دہانیاں بند ہیں</string>
+    <string name="profile_reminders_off_body">آپ کو کوئی یاد دہانی نہیں ملے گی</string>
+    <string name="profile_turn_on">چالو کریں</string>
+    <string name="profile_stat_made">بنائے</string>
+    <string name="profile_stat_made_sub">بنائے گئے پروجیکٹ</string>
+    <string name="profile_stat_saved">محفوظ</string>
+    <string name="profile_stat_saved_sub">محفوظ خیالات</string>
+    <string name="profile_stat_streak">تسلسل</string>
+    <string name="profile_stat_streak_sub">جاری رکھیں</string>
+    <string name="settings_preferences">ترجیحات</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="settings_theme_light">ہلکی</string>
+    <string name="settings_theme_dark">گہری</string>
+    <string name="settings_theme_system">سسٹم</string>
+    <string name="settings_language">زبان</string>
+    <string name="language_welcome">خوش آمدید!</string>
+    <string name="language_subtitle">اپنی زبان چنیں اور جو کچھ آپ کے پاس پہلے سے ہے اسی سے نیا بنانا شروع کریں۔</string>
+    <string name="language_default">طے شدہ</string>
+    <string name="language_continue">آگے بڑھیں</string>
+    <string name="cd_language_hero">ایک گلوب کے پاس گھریلو چیزوں کی ٹوکری، کئی زبانوں میں سلام کے ساتھ</string>
+    <string name="settings_units">اکائیاں</string>
+    <string name="settings_currency">کرنسی</string>
+    <string name="settings_reminders">یاد دہانیاں</string>
+    <string name="settings_daily_idea">روزانہ کا خیال</string>
+    <string name="settings_reminder_on">چالو، %1$s</string>
+    <string name="settings_reminder_off">بند</string>
+    <string name="settings_reminder_blocked">روکا گیا</string>
+    <string name="settings_my_data">میرا ڈیٹا</string>
+    <string name="settings_export">میرا ڈیٹا برآمد کریں</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">برآمد فائل نہیں لکھی جا سکی۔</string>
+    <string name="complete_share_text">میں نے اپنی ہی چیزوں سے %1$s بنایا — کوئی نیا مواد نہیں۔</string>
+    <string name="settings_clear_items">میری چیزیں ہٹائیں</string>
+    <string name="settings_reset">سب کچھ ری سیٹ کریں</string>
+    <string name="settings_about">ایپ کے بارے میں</string>
+    <string name="settings_privacy">پرائیویسی پالیسی</string>
+    <string name="settings_licenses">اوپن سورس لائسنس</string>
+    <string name="settings_version">ورژن</string>
+    <string name="settings_privacy_statement">یہ ایپ مکمل طور پر آف لائن چلتی ہے۔ کوئی اکاؤنٹ نہیں، کوئی ٹریکنگ نہیں، کوئی ڈیٹا جمع نہیں۔ سب کچھ اسی ڈیوائس پر رہتا ہے۔</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">کچھ بھی دکھائیں ✨</string>
+    <string name="surprise_subtitle">آپ کی چیزوں میں سے ہم کچھ تخلیقی چن لیں گے</string>
+    <string name="surprise_how">یہ کیسے کام کرتا ہے</string>
+    <string name="surprise_heading">یہ رہا آپ کا سرپرائز</string>
+    <string name="surprise_sub">ہمیں آپ کی موجودہ چیزوں سے ایک بہترین خیال ملا۔</string>
+    <string name="surprise_great_match">بہترین میل</string>
+    <string name="surprise_eco">آپ کے گھر اور زمین دونوں کے لیے اچھا</string>
+    <string name="surprise_saves">%1$s بچتے ہیں</string>
+    <string name="surprise_needs">اسے آپ ان سے بنا سکتے ہیں</string>
+    <string name="surprise_why">یہی کیوں؟</string>
+    <string name="surprise_why_body">یہ چیزیں آپ کے پاس ہیں اور آپس میں بہترین چلتی ہیں۔</string>
+    <string name="surprise_shuffle">دوبارہ چنیں</string>
+    <string name="surprise_open">پروجیکٹ کھولیں</string>
+    <string name="surprise_footer">100%% سرپرائز۔ 100%% آپ کی چیزوں سے۔</string>
+    <string name="whatif_title">اگر ایسا ہو تو</string>
+    <string name="whatif_subtitle">مزیدار جوڑ آزمائیں اور نئے خیالات پائیں</string>
+    <string name="whatif_prompt_lead">اگر میں</string>
+    <string name="whatif_prompt_combine">ملاؤں</string>
+    <string name="whatif_prompt_and">اور</string>
+    <string name="whatif_lets_see">دیکھتے ہیں ہم کیا بنا سکتے ہیں</string>
+    <string name="whatif_your_items">آپ کی چیزیں</string>
+    <string name="whatif_scenarios">مختلف صورتیں آزمائیں</string>
+    <string name="whatif_ideas">جو آپ بنا سکتے ہیں</string>
+    <string name="whatif_wild">انوکھا خیال</string>
+    <string name="whatif_feasibility">کتنا ممکن</string>
+    <string name="whatif_why_works">یہ کیوں چلے گا</string>
+    <string name="whatif_more">مزید خیالات دکھائیں</string>
+    <string name="oneobject_title">ایک چیز، کئی استعمال</string>
+    <string name="oneobject_subtitle">جانیں ایک ہی چیز کتنے طریقوں سے دوبارہ کام آ سکتی ہے۔</string>
+    <string name="oneobject_selected">منتخب چیز</string>
+    <string name="oneobject_lives">%1$d استعمال ملے</string>
+    <string name="oneobject_another_title">کوئی اور خیال ہے؟</string>
+    <string name="oneobject_another_body">آپ اس چیز سے اپنا خیال بنا سکتے ہیں۔</string>
+    <string name="throwit_title">پھینکنے سے پہلے</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">مت پھینکیں — %1$d استعمال</item>
+        <item quantity="other">مت پھینکیں — %1$d استعمالات</item>
+    </plurals>
+    <string name="throwit_recycle">اسے صحیح طریقے سے ری سائیکل کریں</string>
+    <string name="throwit_recycle_body">یہاں کوئی پروجیکٹ اسے استعمال نہیں کرتا۔ اسے درست ڈبے میں ڈالیں، اور اوپر سے کوئی اور چیز آزمائیں۔</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">اپنی چیز کی تصویر شامل کریں؟</string>
+    <string name="dialog_camera_body">تصویریں آپ کے ڈیوائس پر ہی رہتی ہیں۔ ہم کچھ بھی اپ لوڈ نہیں کرتے۔</string>
+    <string name="dialog_camera_allow">کیمرا چالو کریں</string>
+    <string name="dialog_camera_skip">چھوڑیں</string>
+    <string name="dialog_camera_blocked">آپ بغیر تصویر کے بھی چیزیں شامل کر سکتے ہیں۔</string>
+    <string name="dialog_open_settings">سیٹنگز کھولیں</string>
+    <string name="dialog_how_title">یہ کیسے کام کرتا ہے</string>
+    <string name="dialog_how_body">ہم آپ کی چیزوں کی فہرست پڑھتے ہیں، ہر پروجیکٹ کو اس بنیاد پر نمبر دیتے ہیں کہ اس کا کتنا حصہ آپ کے پاس پہلے سے ہے، پھر سب سے اوپر والے میلوں میں سے ایک چن لیتے ہیں۔ نہ انٹرنیٹ، نہ اکاؤنٹ — پوری فہرست ایپ کے اندر ہی ہے۔</string>
+    <string name="dialog_got_it">سمجھ گیا</string>
+    <string name="dialog_exit_title">ابھی جا رہے ہیں؟</string>
+    <string name="dialog_exit_body">آپ کے %1$d ادھورے خیالات انتظار کر رہے ہیں۔</string>
+    <string name="dialog_stay">رکیں</string>
+    <string name="dialog_exit">باہر نکلیں</string>
+    <string name="dialog_leave_guide_title">یہ گائیڈ چھوڑیں؟</string>
+    <string name="dialog_leave_guide_body">آپ کی پیش رفت محفوظ ہے۔</string>
+    <string name="dialog_keep_making">بناتے رہیں</string>
+    <string name="dialog_leave">چھوڑیں</string>
+    <string name="dialog_keep_everything">سب رہنے دیں</string>
+    <string name="dialog_type_to_confirm">تصدیق کے لیے “%1$s” لکھیں</string>
+    <string name="dialog_clear_items_title">میری چیزیں ہٹائیں؟</string>
+    <string name="dialog_clear_items_body">اس سے ہر چیز اور اسکین ہٹ جائے گا۔ آپ کی تخلیقات اور چیلنج باقی رہیں گے۔</string>
+    <string name="dialog_reset_title">سب کچھ ری سیٹ کریں؟</string>
+    <string name="dialog_reset_body">اس سے اس ڈیوائس کی ہر چیز، تخلیق، چیلنج اور سیٹنگ مٹ جائے گی۔ اسے واپس نہیں لایا جا سکتا۔</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">آسان</string>
+    <string name="difficulty_medium">درمیانہ</string>
+    <string name="difficulty_hard">مشکل</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">منٹ</string>
+    <string name="unit_hours">گھنٹے</string>
+    <string name="units_metric">میٹرک</string>
+    <string name="units_imperial">امپیریل</string>
+
+    <!-- Generic -->
+    <string name="action_back">واپس</string>
+    <string name="action_close">بند کریں</string>
+    <string name="action_search">تلاش</string>
+    <string name="action_sort">ترتیب</string>
+    <string name="action_filter">چھانٹیں</string>
+    <string name="action_share">شیئر کریں</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_edit">تبدیل کریں</string>
+    <string name="action_retry">دوبارہ کوشش کریں</string>
+    <string name="action_bookmark">بک مارک</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="profile_rename">اپنا نام بدلیں</string>
+    <string name="profile_rename_body">صرف سلام کے لیے۔ یہ اسی ڈیوائس پر رہتا ہے۔</string>
+    <string name="profile_rename_placeholder">آپ کا نام</string>
+    <string name="action_favorite_add">پسندیدہ میں شامل کریں</string>
+    <string name="action_favorite_remove">پسندیدہ سے ہٹائیں</string>
+    <string name="action_scan">اسکین</string>
+    <string name="action_add">شامل کریں</string>
+    <string name="action_remove">ہٹائیں</string>
+    <string name="action_more">مزید اختیارات</string>
+    <string name="action_increase">بڑھائیں</string>
+    <string name="action_decrease">کم کریں</string>
+    <string name="error_generic_title">کچھ غلط ہو گیا</string>
+    <string name="share_app">ایپ شیئر کریں</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s، منتخب، %3$d میں سے %2$d</string>
+    <string name="cd_not_selected">%1$s، منتخب نہیں</string>
+    <string name="cd_splash_shelf">ایک شیلف جس پر پودا، شیشے کا مرتبان، کتابیں اور تہہ کیا کپڑا ہے</string>
+    <string name="cd_onb_1">لپٹے کپڑے سے بھرا شیشے کا مرتبان، پاس میں گملے والا پودا</string>
+    <string name="cd_onb_2">ایک کریٹ جس میں پودا، تہہ کیا کمبل، سُتلی اور ایک مرتبان ہے</string>
+    <string name="cd_onb_3">ایک میز جس پر لیمپ، پودا، جھالر روشنیوں والا مرتبان اور میمو بورڈ ہے</string>
+    <string name="cd_notif_box">ایک ڈبہ جس میں پودا، مرتبان، تہہ کی ڈینم اور ایک مٹکا ہے، جس پر “میری چیزیں” لکھا ہے</string>
+    <string name="cd_home_basket">دستکاری کے سامان کی ایک ٹوکری</string>
+    <string name="cd_scan_photo">ابھی لی گئی تصویر</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">%1$d دن کا تسلسل۔ چیلنج کھولتا ہے۔</item>
+        <item quantity="other">%1$d دن کا تسلسل۔ چیلنج کھولتا ہے۔</item>
+    </plurals>
+
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Pre-API-31 counterpart of data_extraction_rules.xml. android:allowBackup is already
+  false; these exclusions are belt and braces so the Room database, the DataStore
+  preferences and the scan photos can never be swept into a cloud backup.
+-->
+<full-backup-content>
+    <exclude
+        domain="database"
+        path="." />
+    <exclude
+        domain="sharedpref"
+        path="." />
+    <exclude
+        domain="file"
+        path="." />
+    <exclude
+        domain="external"
+        path="." />
+</full-backup-content>

@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Hebrew. RTL. The folder is `values-iw`, not `values-he`: Android canonicalises Hebrew to
+  its legacy code, and `values-he` would never resolve.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">צעדים קטנים. השפעה גדולה.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">יש לך יותר ממה שנדמה לך</string>
+    <string name="onb_1_body">בקבוקים, צנצנות, קופסאות, בגדים ישנים — חומר גלם, לא זבל.</string>
+    <string name="onb_2_title">שלבו את הדברים שלכם וצרו שימושים חדשים</string>
+    <string name="onb_2_body">גלו דרכים יצירתיות לעשות שימוש חוזר במה שכבר יש לכם.</string>
+    <string name="onb_3_title">עקבו. השתפרו. תעשו שינוי.</string>
+    <string name="onb_3_body">ראו את ההתקדמות שלכם, קבלו אתגרים, ושנו משהו כל יום.</string>
+    <string name="onb_skip">דילוג</string>
+    <string name="onb_next">הבא</string>
+    <string name="onb_start">מתחילים ליצור</string>
+    <string name="onb_page_indicator">עמוד %1$d מתוך %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">רוצים תזכורת?</string>
+    <string name="notif_title_highlight">תזכורת</string>
+    <string name="notif_body">נשלח רעיון יצירתי אחד ביום. בלי ספאם, בלי חשבון, ובלי שום נתון שיוצא מהטלפון.</string>
+    <string name="notif_benefit_daily">רעיון יצירתי כל יום</string>
+    <string name="notif_benefit_challenge">תזכורת ביום האתגר</string>
+    <string name="notif_benefit_projects">פרויקטים חדשים לדברים שלכם</string>
+    <string name="notif_allow">הפעלת התראות</string>
+    <string name="notif_allow_pre33">הפעלת תזכורות</string>
+    <string name="notif_not_now">לא עכשיו</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">בית</string>
+    <string name="combine_tab">שילוב</string>
+    <string name="profile_tab">פרופיל</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">בוקר טוב, %1$s 👋</string>
+    <string name="home_greeting_afternoon">צהריים טובים, %1$s 👋</string>
+    <string name="home_greeting_evening">ערב טוב, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">יש לכם פריט אחד מוכן לשימוש</item>
+        <item quantity="two">יש לכם שני פריטים מוכנים לשימוש</item>
+        <item quantity="many">יש לכם %1$d פריטים מוכנים לשימוש</item>
+        <item quantity="other">יש לכם %1$d פריטים מוכנים לשימוש</item>
+    </plurals>
+    <string name="home_streak_unit">ימים ברצף</string>
+    <string name="home_hero_title">מה אפשר ליצור היום?</string>
+    <string name="home_hero_body">בחרו את הדברים שלכם וקבלו רעיונות אמיתיים</string>
+    <string name="home_hero_cta">שלב את הדברים שלי</string>
+    <string name="home_badge_ideas">רעיונות חכמים</string>
+    <string name="home_badge_save">לחסוך כסף</string>
+    <string name="home_badge_love">לאהוב את מה שיש</string>
+    <string name="home_badge_ideas_sub">יצירתי ומעשי</string>
+    <string name="home_badge_save_sub">השתמשו במה שכבר יש</string>
+    <string name="home_badge_love_sub">בר-קיימא ומשמעותי</string>
+    <string name="home_pairs_title">שני דברים, רעיון אחד</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">מצבים מהירים</string>
+    <string name="home_mode_surprise">תפתיעו אותי</string>
+    <string name="home_mode_surprise_sub">אני אבחר בשבילכם</string>
+    <string name="home_mode_zero_buy">מצב בלי קניות</string>
+    <string name="home_mode_zero_buy_sub">תיצרו ממה שכבר יש</string>
+    <string name="home_mode_one_object">חפץ אחד, המון חיים</string>
+    <string name="home_mode_one_object_sub">גלו שימושים נוספים</string>
+    <string name="home_mode_what_if">מה אם?</string>
+    <string name="home_mode_what_if_sub">נסו שילוב לא צפוי</string>
+    <string name="home_add_item">הוספת פריט</string>
+    <string name="home_add_item_sub">מצלמה, גלריה או הקלדה</string>
+    <string name="home_throw_title">לפני שזורקים</string>
+    <string name="home_throw_body">בדקו דבר אחד לפני שהוא מגיע לפח.</string>
+    <string name="home_throw_cta">בדיקת פריט</string>
+    <string name="scan_body_single">השאירו חפץ אחד בלבד בפריים. נשמור אותו רק אם נהיה בטוחים.</string>
+    <string name="scan_missed_matches">מהרשימה שלך</string>
+    <string name="home_throw_slot">קופסת הדברים</string>
+    <string name="home_throw_browse">או בחירה מהקבצים</string>
+    <string name="throwit_photo_reading">קוראים את התמונה שלך…</string>
+    <string name="throwit_photo_unknown">לא הצלחנו לזהות. בחרו מהדברים שלכם למטה.</string>
+    <string name="cd_throwit_photo">התמונה שבחרת</string>
+    <string name="home_todays_idea">הרעיון של היום</string>
+    <string name="home_badge_todays_idea">הרעיון של היום</string>
+    <string name="home_badge_zero_buy">בלי קניות</string>
+    <string name="home_badge_saved">חוסך %1$s</string>
+    <string name="home_badge_active">פעיל</string>
+    <plurals name="home_item_count">
+        <item quantity="one">פריט אחד</item>
+        <item quantity="two">%1$d פריטים</item>
+        <item quantity="many">%1$d פריטים</item>
+        <item quantity="other">%1$d פריטים</item>
+    </plurals>
+    <string name="home_make_this">ליצור את זה</string>
+    <string name="home_made_from">עשוי מהדברים שלך</string>
+    <string name="home_see_all">הצגת הכול</string>
+    <string name="home_continue">להמשיך</string>
+    <string name="home_join">להצטרף</string>
+    <string name="home_stat_items_saved">פריטים שניצלו</string>
+    <string name="home_stat_items_saved_sub">מהפח</string>
+    <string name="home_stat_projects">פרויקטים שנעשו</string>
+    <string name="home_stat_projects_sub">בידיים שלך</string>
+    <string name="home_stat_money">כסף שנחסך</string>
+    <string name="home_stat_money_sub">עד עכשיו</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">הדברים שלי</string>
+    <string name="stuff_subtitle">כל מה שכבר יש לך</string>
+    <string name="stuff_your_items">הדברים שלך</string>
+    <string name="stuff_sort_by">מיון</string>
+    <string name="stuff_sort_recent">נוספו לאחרונה</string>
+    <string name="stuff_sort_most">הכי הרבה</string>
+    <string name="stuff_sort_alpha">מא\' עד ת\'</string>
+    <string name="stuff_stat_items">פריטים</string>
+    <string name="stuff_stat_items_sub">בסך הכול</string>
+    <string name="stuff_stat_categories">קטגוריות</string>
+    <string name="stuff_stat_categories_sub">מסודרות</string>
+    <string name="stuff_stat_projects">פרויקטים</string>
+    <string name="stuff_stat_projects_sub">אפשר ליצור</string>
+    <string name="stuff_stat_waste">פסולת</string>
+    <string name="stuff_stat_waste_sub">שאפשר למנוע</string>
+    <string name="stuff_add_more">הוסיפו עוד דברים</string>
+    <string name="stuff_add_more_body">ככל שתוסיפו יותר דברים, כך תקבלו יותר רעיונות יצירתיים.</string>
+    <string name="stuff_add_item">הוספת פריט</string>
+    <string name="stuff_empty_title">עדיין אין כאן כלום</string>
+    <string name="stuff_empty_body">הוסיפו את מה שכבר יש לכם: צנצנות, קופסאות, חולצות ישנות. שום דבר לא יוצא מהטלפון.</string>
+    <string name="stuff_item_count">%1$d פריטים</string>
+    <string name="stuff_item_count_one">פריט אחד</string>
+
+    <!-- Categories -->
+    <string name="cat_all">הכול</string>
+    <string name="cat_containers">מכלים</string>
+    <string name="cat_fabric">בד</string>
+    <string name="cat_paper_card">נייר וקרטון</string>
+    <string name="cat_plastic">פלסטיק</string>
+    <string name="cat_glass">זכוכית</string>
+    <string name="cat_wood">עץ</string>
+    <string name="cat_misc">שונות</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">הוספת פריט</string>
+    <string name="add_search">חיפוש ברשימה</string>
+    <string name="add_quantity">כמות</string>
+    <string name="add_photo">הוספת תמונה</string>
+    <string name="add_photo_attached">התמונה נוספה</string>
+    <string name="add_photo_failed">לא הצלחנו להכין מקום לתמונה.</string>
+    <string name="add_photo_no_camera">אין אפליקציית מצלמה במכשיר הזה.</string>
+    <string name="add_pick_first">בחרו קודם משהו מהרשימה</string>
+    <string name="add_kind_title">למה זה דומה?</string>
+    <string name="add_kind_hint">בחרו את הדבר הכי קרוב כדי שרעיונות יוכלו להשתמש בו. אופציונלי.</string>
+    <string name="stuff_needs_kind">הקישו כדי לקבוע סוג</string>
+    <string name="room_all">כל הבית</string>
+    <string name="room_kitchen">מטבח</string>
+    <string name="room_living">סלון</string>
+    <string name="room_bedroom">חדר שינה</string>
+    <string name="room_bathroom">אמבטיה</string>
+    <string name="room_utility">חדר שירות</string>
+    <string name="room_outdoor">בחוץ</string>
+    <string name="add_cta">הוספה לדברים שלי</string>
+
+    <!-- Combine -->
+    <string name="combine_title">שילוב הדברים שלי</string>
+    <string name="combine_subtitle">בחרו 2 עד 5 מהדברים שלכם</string>
+    <string name="combine_reset">איפוס</string>
+    <string name="combine_hero_title">בחרו 2 עד 5 פריטים</string>
+    <string name="combine_hero_body">נראה לכם למה הם יכולים להפוך</string>
+    <string name="combine_search">חיפוש בדברים שלך</string>
+    <string name="combine_search_placeholder">חיפוש בדברים שלך</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">פריטים שנבחרו (%1$d)</string>
+    <string name="combine_select_hint">בחרו לפחות 2 פריטים</string>
+    <string name="combine_cta">שילוב</string>
+    <string name="combine_cta_count">שילוב (%1$d)</string>
+    <string name="combine_cta_sub">מציאת רעיונות</string>
+    <string name="combine_mixing">מערבבים את הדברים שלך…</string>
+    <string name="combine_load_1">בודקים יותר מ־400 רעיונות</string>
+    <string name="combine_load_2">מצליבים עם מה שיש לך</string>
+    <string name="combine_load_3">מדרגים לפי חומר</string>
+    <string name="combine_load_4">ממיינים לפי מאמץ</string>
+    <string name="combine_results">תוצאות</string>
+    <string name="combine_result_count">אפשר ליצור %1$d דברים</string>
+    <string name="combine_result_count_one">אפשר ליצור דבר אחד</string>
+    <string name="combine_filter_all">הכול</string>
+    <string name="combine_filter_easy">קל</string>
+    <string name="combine_filter_quick">פחות מ־30 דקות</string>
+    <string name="combine_filter_zero_buy">חינם</string>
+    <string name="combine_filter_low_budget">תקציב נמוך</string>
+    <string name="combine_filter_home">בית ואחסון</string>
+    <string name="combine_filter_garden">גינה</string>
+    <string name="combine_filter_complete">לא צריך שום דבר נוסף</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">משתמש בפריט שלכם</item>
+        <item quantity="two">משתמש בשני הפריטים שלכם</item>
+        <item quantity="many">משתמש בכל %1$d הפריטים</item>
+        <item quantity="other">משתמש בכל %1$d הפריטים</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">חסר עוד פריט אחד</string>
+    <string name="combine_saves">חוסך בערך %1$s</string>
+    <string name="combine_empty_title">מהשילוב הזה לא יצא משהו יציב</string>
+    <string name="combine_almost_title">כמעט — חסר דבר אחד</string>
+    <string name="combine_almost_body">אי אפשר להשלים כלום מהשילוב הזה, אבל לאלה חסר פריט אחד.</string>
+    <string name="combine_empty_body">הורידו פריט אחד, או החליפו משהו למטה. תמיד יש דרך.</string>
+    <string name="combine_needs_kind_title">קודם כול, מה אלה?</string>
+    <string name="combine_needs_kind_body">%1$s לא ציינו למה הם דומים, ולכן אף רעיון לא יכול להשתמש בהם. ציינו והם יתחילו להתאים.</string>
+    <string name="combine_needs_kind_cta">הגדירו מה אלה</string>
+    <string name="combine_change_items">החלפת פריטים</string>
+    <string name="combine_surprise">תפתיעו אותי</string>
+
+    <!-- Scan -->
+    <string name="scan_title">סריקת הדברים שלך</string>
+    <string name="scan_on_device">על המכשיר</string>
+    <string name="scan_body">כוונו למדף, למגירה או לערימה. ניתן שם למה שנזהה, ושום דבר לא יוצא מהטלפון.</string>
+    <string name="scan_results_title">תוצאות הסריקה</string>
+    <string name="scan_rescan">סריקה מחדש</string>
+    <string name="scan_capture_failed">לא הצלחנו לצלם. נסו שוב.</string>
+    <string name="scan_commit_failed">לא הצלחנו לשמור. שום דבר לא נוסף — נסו שוב.</string>
+    <plurals name="scan_found">
+        <item quantity="one">מצאנו פריט אחד</item>
+        <item quantity="two">מצאנו שני פריטים</item>
+        <item quantity="many">מצאנו %1$d פריטים</item>
+        <item quantity="other">מצאנו %1$d פריטים</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d זוהו ונבחרו. %2$d זקוק לשם — אשרו או שנו שם למטה.</item>
+        <item quantity="two">%1$d זוהו ונבחרו. %2$d זקוקים לשם — אשרו או שנו שם למטה.</item>
+        <item quantity="many">%1$d זוהו ונבחרו. %2$d זקוקים לשם — אשרו או שנו שם למטה.</item>
+        <item quantity="other">%1$d זוהו ונבחרו. %2$d זקוקים לשם — אשרו או שנו שם למטה.</item>
+    </plurals>
+    <string name="scan_detected">זוהה בתמונה הזו</string>
+    <string name="scan_confidence">ביטחון %1$d%%</string>
+    <string name="scan_needs_name">צריך שם</string>
+    <string name="scan_in_your_items">בדברים שלך</string>
+    <string name="scan_confirm_rename">אישור או שינוי שם</string>
+    <string name="scan_missed_title">פספסנו משהו?</string>
+    <string name="scan_missed_body">הקלידו את השם או צלמו אותו לבד — נוסיף אותו לאותה סריקה.</string>
+    <string name="scan_missed_hint">למשל: קופסת ביסקוויטים</string>
+    <string name="scan_shoot_alone">לצלם אותו לבד</string>
+    <string name="scan_best_match">ההתאמה הטובה ביותר בסריקה הזו</string>
+    <plurals name="scan_commit">
+        <item quantity="one">הוספת פריט אחד לדברים שלי</item>
+        <item quantity="two">הוספת שני פריטים לדברים שלי</item>
+        <item quantity="many">הוספת %1$d פריטים לדברים שלי</item>
+        <item quantity="other">הוספת %1$d פריטים לדברים שלי</item>
+    </plurals>
+    <string name="scan_watch_video">צפייה בסרטון לסריקה הזו</string>
+    <string name="scan_watch_video_sub">גלו איך זיהינו את הפריטים האלה</string>
+    <string name="scan_privacy">הנתונים שלך פרטיים ונשארים במכשיר הזה.</string>
+    <string name="scan_nothing_title">לא זיהינו כלום</string>
+    <string name="scan_nothing_body">נסו יותר אור, או פריט אחד בכל פעם. תמיד אפשר להוסיף לפי שם.</string>
+    <string name="scan_add_by_name">הוספה לפי שם</string>
+    <string name="scan_pick_from_gallery">בחירה מהגלריה</string>
+    <string name="scan_photo_unreadable">לא הצלחנו לקרוא את התמונה.</string>
+    <string name="scan_no_camera_banner">אפשר להוסיף פריטים גם לפי שם.</string>
+    <string name="scan_low_light">קצת חשוך — יותר אור יעזור.</string>
+    <string name="scan_no_link_app">אין במכשיר הזה אפליקציה שיכולה לפתוח קישורים.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">זמן</string>
+    <string name="project_effort">מאמץ</string>
+    <string name="project_cost">עלות</string>
+    <string name="project_free">חינם</string>
+    <string name="project_what_you_need">מה צריך</string>
+    <string name="project_you_have_this">את זה כבר יש לך</string>
+    <string name="project_you_have_all">יש לכם הכול</string>
+    <string name="project_also_needs">צריך גם: %1$s</string>
+    <string name="project_optional">אופציונלי</string>
+    <string name="project_substitutes">תחליפים</string>
+    <string name="project_steps">שלבים</string>
+    <string name="project_see_all_steps">הצגת כל %1$d השלבים</string>
+    <string name="project_start">מתחילים ליצור</string>
+    <string name="guide_step_of">שלב %1$d מתוך %2$d</string>
+    <string name="guide_step">שלב %1$d</string>
+    <string name="guide_done">השלב הושלם</string>
+    <string name="guide_back">חזרה</string>
+    <string name="guide_next">הבא</string>
+    <string name="guide_finish">סיום</string>
+
+    <!-- Completion -->
+    <string name="complete_title">הצלחת</string>
+    <string name="complete_body">%1$s מוכן. זה %2$s שנחסכו ו־%3$s שלא הגיעו לפח.</string>
+    <string name="complete_stat_project">פרויקט</string>
+    <string name="complete_stat_items">פריטים שניצלו</string>
+    <string name="complete_stat_xp">נק\' ניסיון</string>
+    <string name="complete_save">שמירה ביצירות שלי</string>
+    <string name="complete_share">שיתוף</string>
+    <string name="complete_home">חזרה לבית</string>
+
+    <!-- Discover -->
+    <string name="discover_title">גילוי</string>
+    <string name="discover_subtitle">מצאו רעיונות ופרויקטים כדי להפיק את המרב ממה שכבר יש לכם.</string>
+    <string name="discover_search">חיפוש ביותר מ־400 פרויקטים</string>
+    <string name="discover_browse">עיון</string>
+    <string name="discover_collections">אוספים</string>
+    <string name="discover_view_all">הצגת הכול</string>
+    <string name="discover_project_count">%1$d פרויקטים</string>
+    <string name="discover_cat_storage">אחסון וסדר</string>
+    <string name="discover_cat_garden">גינה וצמחים</string>
+    <string name="discover_cat_kids">ילדים וחופש</string>
+    <string name="discover_cat_lighting">תאורה</string>
+    <string name="discover_cat_gifts">מתנות</string>
+    <string name="discover_cat_repair">לתקן במקום לקנות</string>
+    <string name="discover_empty_title">לא נמצא כלום</string>
+    <string name="discover_empty_body">נסו מילה אחרת, או עיינו בקטגוריה למטה.</string>
+    <string name="discover_all">כל הפרויקטים</string>
+    <string name="discover_popular">פרויקטים פופולריים</string>
+    <string name="discover_zero_buy">מצב בלי קניות</string>
+    <string name="discover_quick">רעיונות ל־5 דקות</string>
+    <string name="discover_results">%1$d תוצאות</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">במקום %1$s</string>
+    <string name="project_tip">טיפ</string>
+    <string name="project_you_need_count">%1$d מתוך %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">יציאה מהמדריך</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">מצב בלי קניות</string>
+    <string name="zero_buy_subtitle">דברים שאנשים בדרך כלל קונים — ומה אפשר ליצור במקומם.</string>
+    <string name="zero_buy_toggle_on">Combine מציע רק פרויקטים שלא עולים כלום.</string>
+    <string name="zero_buy_toggle_off">הפעילו כדי להשאיר ב-Combine רק פרויקטים ללא עלות.</string>
+    <string name="zero_buy_turn_off">כיבוי</string>
+    <string name="zero_buy_make_instead">ליצור במקום לקנות</string>
+    <string name="zero_buy_avoided">חסכת %1$d קניות</string>
+    <string name="oneobject_pick">בחרו חפץ</string>
+    <string name="oneobject_pick_body">בחרו משהו משלכם ונראה לכם כל דרך לעשות בו שימוש חוזר.</string>
+    <string name="throwit_pick_body">בחרו את מה שעמדתם לזרוק.</string>
+    <string name="throwit_empty_title">עדיין לא נבחר כלום</string>
+    <string name="throwit_empty_body">הקישו על אחד הפריטים למעלה, או השתמשו בתמונה, ונגיד לכם אם כדאי לשמור אותו.</string>
+    <string name="throwit_uses">למה זה עדיין יכול להפוך</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">עדיין אין כאן כלום</string>
+    <string name="empty_no_projects_body">הוסיפו כמה דברים וזה יתמלא מהר.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">נבחרה</string>
+    <string name="privacy_policy_body">‏Use What You Have לא אוסף שום דבר.\n\nבלי חשבון, בלי התחברות, בלי אנליטיקה. לאפליקציה אין אפילו הרשאת INTERNET, ולכן היא לא יכולה לשלוח שום דבר לשום מקום גם אם תרצה.\n\nכל מה שאתם מוסיפים — הפריטים שלכם, התמונות, היצירות, האתגרים וההגדרות — נשאר רק במכשיר הזה, באחסון הפרטי של האפליקציה. זה מוחרג גם מגיבוי בענן וגם מהעברה בין מכשירים.\n\nמצלמה: אופציונלי. התמונות שאתם מצלמים נשארות באחסון הפרטי של האפליקציה ולעולם לא מועלות. הזיהוי מתבצע כולו במכשיר שלכם, עם מודל שמובנה באפליקציה.\n\nהתראות: אופציונלי. הרעיון היומי נבחר במכשיר שלכם מתוך הפרויקטים שמגיעים עם האפליקציה.\n\nמשהו יוצא מהאפליקציה רק כשאתם עצמכם לוחצים על קישור או על כפתור השיתוף, ואז הוא נמסר לאפליקציה שתבחרו.\n\nבהגדרות אפשר לייצא הכול לקובץ JSON, או למחוק הכול. גם הסרת האפליקציה מוחקת הכול.</string>
+    <string name="licenses_body">האפליקציה בנויה על תוכנת קוד פתוח, הכול ברישיונות מתירניים.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose ו־Material 3\n• Google ML Kit — Object Detection ו־Image Labeling (מודלים מובנים)\n• Kotlin וספריית התקן של Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, מאת Rasmus Andersson\n• Manrope, מאת Mikhail Sharanda\n\nבשום מקום באפליקציה לא נעשה שימוש בספרייה, גופן, אייקון או איור בתשלום. כל אייקון מצויר כווקטור בתוך האפליקציה; כל איור נוצר בקוד.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">היצירות שלי</string>
+    <string name="creations_delete">מחיקה</string>
+    <string name="creations_delete_title">למחוק את היצירה הזו?</string>
+    <string name="creations_delete_body">‏„%1$s” וההתקדמות שלה יימחקו. הפרויקט עצמו יישאר בגילוי.</string>
+    <string name="creations_in_progress">בתהליך</string>
+    <string name="creations_completed">הושלם</string>
+    <string name="creations_empty_title">עדיין לא יצרת כלום</string>
+    <string name="creations_empty_body">התחילו ממשהו קטן.</string>
+    <string name="favorites_title">מועדפים</string>
+    <string name="favorites_empty_title">עדיין לא שמרת כלום</string>
+    <string name="favorites_empty_body">הקישו על הסימנייה בכל פרויקט והוא יישאר כאן.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d ימים ברצף 🔥</string>
+    <string name="challenges_streak_sub">תמשיכו כך, אתם מצוינים</string>
+    <string name="challenges_history">היסטוריית רצף</string>
+    <string name="challenges_day_of">יום %1$d מתוך %2$d</string>
+    <string name="challenges_on_fire">אתם בוערים 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">עוד %1$d ימים לתג אלוף %2$d הימים</string>
+    <string name="challenges_unlock_done">קיבלת את תג אלוף %1$d הימים</string>
+    <string name="cd_challenges_trophy">גביע זהב</string>
+    <string name="challenges_stat_avoided">קניות שנחסכו</string>
+    <string name="challenges_stat_kept">כסף שנחסך</string>
+    <string name="challenges_stat_waste">פסולת שנמנעה</string>
+    <string name="challenges_seven_day">הרצף שלך ב־7 ימים</string>
+    <string name="challenges_legend_done">הושלם</string>
+    <string name="challenges_legend_missed">הוחמץ</string>
+    <string name="cd_week_done">%1$s, הושלם</string>
+    <string name="cd_week_today">%1$s, היום</string>
+    <string name="cd_week_missed">%1$s, הוחמץ</string>
+    <string name="cd_week_upcoming">%1$s, עוד לפנינו</string>
+    <string name="challenges_completed">הושלם</string>
+    <string name="challenges_missed">הוחמץ</string>
+    <string name="challenges_title">אתגרים</string>
+    <string name="challenges_state_active">פעיל</string>
+    <string name="challenges_state_new">חדש</string>
+    <string name="challenges_state_done">הושלם</string>
+    <string name="challenges_tasks">%1$d / %2$d משימות</string>
+    <plurals name="challenges_days">
+        <item quantity="one">יום אחד</item>
+        <item quantity="two">יומיים</item>
+        <item quantity="many">%1$d ימים</item>
+        <item quantity="other">%1$d ימים</item>
+    </plurals>
+    <string name="challenges_achievements">הישגים</string>
+    <string name="challenges_unlocked">נפתח</string>
+    <string name="challenges_locked">נעול</string>
+    <string name="challenges_daily_tip">הטיפ של היום</string>
+    <string name="challenges_daily_tip_body">הצעדים הקטנים של היום עושים מחר טוב יותר.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d פריטים ניצלו</string>
+    <string name="impact_since">מהפח מאז %1$s</string>
+    <string name="impact_stat_reused">בשימוש חוזר</string>
+    <string name="impact_stat_completed">פרויקטים שהושלמו</string>
+    <string name="impact_stat_money">כסף שנחסך</string>
+    <string name="impact_stat_waste">פסולת שנמנעה</string>
+    <string name="impact_last_six">ששת החודשים האחרונים</string>
+    <string name="impact_by_material">לפי חומר</string>
+    <string name="impact_footnote">הערכות על סמך הפרויקטים ששמרת. שום דבר לא מועלה.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">בלי חשבון · אופליין לגמרי</string>
+    <string name="profile_maker_since">יוצר מאז %1$s</string>
+    <string name="profile_reminders_off">התזכורות כבויות</string>
+    <string name="profile_reminders_off_body">לא תקבלו תזכורות</string>
+    <string name="profile_turn_on">להפעיל</string>
+    <string name="profile_stat_made">נוצרו</string>
+    <string name="profile_stat_made_sub">פרויקטים שנוצרו</string>
+    <string name="profile_stat_saved">נשמרו</string>
+    <string name="profile_stat_saved_sub">רעיונות שנשמרו</string>
+    <string name="profile_stat_streak">רצף</string>
+    <string name="profile_stat_streak_sub">תמשיכו כך</string>
+    <string name="settings_preferences">העדפות</string>
+    <string name="settings_theme">ערכת נושא</string>
+    <string name="settings_theme_light">בהיר</string>
+    <string name="settings_theme_dark">כהה</string>
+    <string name="settings_theme_system">לפי המערכת</string>
+    <string name="settings_language">שפה</string>
+    <string name="language_welcome">ברוכים הבאים!</string>
+    <string name="language_subtitle">בחרו שפה והתחילו ליצור יותר ממה שכבר יש לכם.</string>
+    <string name="language_default">ברירת מחדל</string>
+    <string name="language_continue">להמשיך</string>
+    <string name="cd_language_hero">סל של חפצי בית ליד גלובוס, עם ברכות בכמה שפות</string>
+    <string name="settings_units">יחידות</string>
+    <string name="settings_currency">מטבע</string>
+    <string name="settings_reminders">תזכורות</string>
+    <string name="settings_daily_idea">רעיון יומי</string>
+    <string name="settings_reminder_on">מופעל, %1$s</string>
+    <string name="settings_reminder_off">כבוי</string>
+    <string name="settings_reminder_blocked">חסום</string>
+    <string name="settings_my_data">הנתונים שלי</string>
+    <string name="settings_export">ייצוא הנתונים שלי</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">לא הצלחנו לכתוב את קובץ הייצוא.</string>
+    <string name="complete_share_text">יצרתי %1$s רק מהדברים שלי — בלי חומרים חדשים.</string>
+    <string name="settings_clear_items">מחיקת הדברים שלי</string>
+    <string name="settings_reset">איפוס הכול</string>
+    <string name="settings_about">על האפליקציה</string>
+    <string name="settings_privacy">מדיניות פרטיות</string>
+    <string name="settings_licenses">רישיונות קוד פתוח</string>
+    <string name="settings_version">גרסה</string>
+    <string name="settings_privacy_statement">האפליקציה הזו פועלת אופליין לגמרי. בלי חשבון, בלי מעקב, בלי איסוף נתונים. הכול נשאר במכשיר הזה.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">תפתיעו אותי ✨</string>
+    <string name="surprise_subtitle">נבחר משהו יצירתי מתוך הדברים שלך</string>
+    <string name="surprise_how">איך זה עובד</string>
+    <string name="surprise_heading">הנה ההפתעה שלך</string>
+    <string name="surprise_sub">מצאנו רעיון טוב מתוך מה שכבר יש לך.</string>
+    <string name="surprise_great_match">התאמה מצוינת</string>
+    <string name="surprise_eco">טוב לבית שלך ולכדור הארץ</string>
+    <string name="surprise_saves">חוסך %1$s</string>
+    <string name="surprise_needs">אפשר ליצור את זה מ־</string>
+    <string name="surprise_why">למה דווקא זה?</string>
+    <string name="surprise_why_body">הדברים האלה כבר אצלך והם משתלבים מצוין.</string>
+    <string name="surprise_shuffle">לבחור שוב</string>
+    <string name="surprise_open">פתיחת הפרויקט</string>
+    <string name="surprise_footer">100%% הפתעה. 100%% מהדברים שלך.</string>
+    <string name="whatif_title">מה אם</string>
+    <string name="whatif_subtitle">נסו שילובים משעשעים וגלו רעיונות חדשים</string>
+    <string name="whatif_prompt_lead">מה אם</string>
+    <string name="whatif_prompt_combine">אשלב</string>
+    <string name="whatif_prompt_and">עם</string>
+    <string name="whatif_lets_see">בואו נראה מה אפשר ליצור</string>
+    <string name="whatif_your_items">הדברים שלך</string>
+    <string name="whatif_scenarios">נסו תרחישים אחרים</string>
+    <string name="whatif_ideas">מה אפשר ליצור</string>
+    <string name="whatif_wild">רעיון נועז</string>
+    <string name="whatif_feasibility">היתכנות</string>
+    <string name="whatif_why_works">למה זה עובד</string>
+    <string name="whatif_more">עוד רעיונות</string>
+    <string name="oneobject_title">חפץ אחד, המון חיים</string>
+    <string name="oneobject_subtitle">גלו בכמה דרכים חפץ אחד יכול לשוב ולשמש.</string>
+    <string name="oneobject_selected">החפץ שנבחר</string>
+    <string name="oneobject_lives">נמצאו %1$d חיים</string>
+    <string name="oneobject_another_title">יש לכם רעיון אחר?</string>
+    <string name="oneobject_another_body">אפשר להמציא רעיון משלכם עם החפץ הזה.</string>
+    <string name="throwit_title">לפני שזורקים</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">אל תזרקו — שימוש אחד</item>
+        <item quantity="two">אל תזרקו — שני שימושים</item>
+        <item quantity="many">אל תזרקו — %1$d שימושים</item>
+        <item quantity="other">אל תזרקו — %1$d שימושים</item>
+    </plurals>
+    <string name="throwit_recycle">למחזר נכון</string>
+    <string name="throwit_recycle_body">אף פרויקט כאן לא משתמש בזה. השליכו לפח הנכון ונסו משהו אחר למעלה.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">להוסיף תמונה של הפריט?</string>
+    <string name="dialog_camera_body">התמונות נשארות במכשיר שלך. אנחנו לא מעלים כלום.</string>
+    <string name="dialog_camera_allow">הפעלת המצלמה</string>
+    <string name="dialog_camera_skip">דילוג</string>
+    <string name="dialog_camera_blocked">אפשר להוסיף פריטים גם בלי תמונה.</string>
+    <string name="dialog_open_settings">פתיחת ההגדרות</string>
+    <string name="dialog_how_title">איך זה עובד</string>
+    <string name="dialog_how_body">אנחנו קוראים את רשימת הפריטים שלך, נותנים לכל פרויקט ניקוד לפי כמה ממנו כבר יש לך, ואז בוחרים אחד מהמובילים. בלי אינטרנט ובלי חשבון — כל הרשימה נמצאת בתוך האפליקציה.</string>
+    <string name="dialog_got_it">הבנתי</string>
+    <string name="dialog_exit_title">כבר עוזבים?</string>
+    <string name="dialog_exit_body">מחכים לך %1$d רעיונות לא גמורים.</string>
+    <string name="dialog_stay">להישאר</string>
+    <string name="dialog_exit">לצאת</string>
+    <string name="dialog_leave_guide_title">לצאת מהמדריך הזה?</string>
+    <string name="dialog_leave_guide_body">ההתקדמות שלך נשמרה.</string>
+    <string name="dialog_keep_making">להמשיך ליצור</string>
+    <string name="dialog_leave">לעזוב</string>
+    <string name="dialog_keep_everything">להשאיר הכול</string>
+    <string name="dialog_type_to_confirm">הקלידו “%1$s” כדי לאשר</string>
+    <string name="dialog_clear_items_title">למחוק את הדברים שלי?</string>
+    <string name="dialog_clear_items_body">זה ימחק כל פריט וכל סריקה. היצירות והאתגרים שלך יישארו.</string>
+    <string name="dialog_reset_title">לאפס הכול?</string>
+    <string name="dialog_reset_body">זה ימחק כל פריט, יצירה, אתגר והגדרה במכשיר הזה. אי אפשר לבטל.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">קל</string>
+    <string name="difficulty_medium">בינוני</string>
+    <string name="difficulty_hard">קשה</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">דק\'</string>
+    <string name="unit_hours">שע\'</string>
+    <string name="units_metric">מטרי</string>
+    <string name="units_imperial">אימפריאלי</string>
+
+    <!-- Generic -->
+    <string name="action_back">חזרה</string>
+    <string name="action_close">סגירה</string>
+    <string name="action_search">חיפוש</string>
+    <string name="action_sort">מיון</string>
+    <string name="action_filter">סינון</string>
+    <string name="action_share">שיתוף</string>
+    <string name="action_delete">מחיקה</string>
+    <string name="action_edit">עריכה</string>
+    <string name="action_retry">ניסיון חוזר</string>
+    <string name="action_bookmark">סימנייה</string>
+    <string name="action_save">שמירה</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="profile_rename">שינוי השם שלך</string>
+    <string name="profile_rename_body">רק לברכה. נשאר במכשיר הזה.</string>
+    <string name="profile_rename_placeholder">השם שלך</string>
+    <string name="action_favorite_add">הוספה למועדפים</string>
+    <string name="action_favorite_remove">הסרה מהמועדפים</string>
+    <string name="action_scan">סריקה</string>
+    <string name="action_add">הוספה</string>
+    <string name="action_remove">הסרה</string>
+    <string name="action_more">אפשרויות נוספות</string>
+    <string name="action_increase">הגדלה</string>
+    <string name="action_decrease">הקטנה</string>
+    <string name="error_generic_title">משהו השתבש</string>
+    <string name="share_app">שיתוף האפליקציה</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, נבחר, %2$d מתוך %3$d</string>
+    <string name="cd_not_selected">%1$s, לא נבחר</string>
+    <string name="cd_splash_shelf">מדף עם צמח, צנצנת זכוכית, ספרים ובד מקופל</string>
+    <string name="cd_onb_1">צנצנת זכוכית מלאה בבד מגולגל לצד צמח בעציץ</string>
+    <string name="cd_onb_2">ארגז עם צמח, שמיכה מקופלת, חוט וצנצנת</string>
+    <string name="cd_onb_3">שולחן עם מנורה, צמח, צנצנת עם שרשרת אורות ולוח פתקים</string>
+    <string name="cd_notif_box">קופסה עם צמח, צנצנת, ג\'ינס מקופל וכד חרס, שכתוב עליה „הדברים שלי”</string>
+    <string name="cd_home_basket">סל של חומרי יצירה</string>
+    <string name="cd_scan_photo">התמונה שצולמה זה עתה</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">רצף של יום אחד. פותח את האתגרים.</item>
+        <item quantity="two">רצף של %1$d ימים. פותח את האתגרים.</item>
+        <item quantity="many">רצף של %1$d ימים. פותח את האתגרים.</item>
+        <item quantity="other">רצף של %1$d ימים. פותח את האתגרים.</item>
+    </plurals>
+
+</resources>

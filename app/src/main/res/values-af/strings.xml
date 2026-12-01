@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Afrikaans.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Klein stappe. Groot impak.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Jy het meer as wat jy dink</string>
+    <string name="onb_1_body">Bottels, flesse, dose, ou klere — grondstof, nie afval nie.</string>
+    <string name="onb_2_title">Kombineer jou goed, skep nuwe gebruike</string>
+    <string name="onb_2_body">Ontdek kreatiewe maniere om te hergebruik wat jy reeds het.</string>
+    <string name="onb_3_title">Hou tred. Word beter. Maak \'n verskil.</string>
+    <string name="onb_3_body">Sien jou vordering, aanvaar uitdagings en verander elke dag iets.</string>
+    <string name="onb_skip">Slaan oor</string>
+    <string name="onb_next">Volgende</string>
+    <string name="onb_start">Begin maak</string>
+    <string name="onb_page_indicator">Bladsy %1$d van %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Wil jy \'n herinnering hê?</string>
+    <string name="notif_title_highlight">herinnering</string>
+    <string name="notif_body">Ons stuur een kreatiewe idee per dag. Geen gemorspos, geen rekening, en geen data verlaat jou foon nie.</string>
+    <string name="notif_benefit_daily">\'n Kreatiewe idee elke dag</string>
+    <string name="notif_benefit_challenge">Herinnering op uitdagingsdae</string>
+    <string name="notif_benefit_projects">Nuwe projekte vir jou goed</string>
+    <string name="notif_allow">Skakel kennisgewings aan</string>
+    <string name="notif_allow_pre33">Skakel herinnerings aan</string>
+    <string name="notif_not_now">Nie nou nie</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Tuis</string>
+    <string name="combine_tab">Kombineer</string>
+    <string name="profile_tab">Profiel</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Goeiemôre, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Goeiemiddag, %1$s 👋</string>
+    <string name="home_greeting_evening">Goeienaand, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">Jy het %1$d item gereed</item>
+        <item quantity="other">Jy het %1$d items gereed</item>
+    </plurals>
+    <string name="home_streak_unit">dae agtereen</string>
+    <string name="home_hero_title">Wat kan ek vandag maak?</string>
+    <string name="home_hero_body">Kies jou goed, kry regte idees</string>
+    <string name="home_hero_cta">Kombineer my goed</string>
+    <string name="home_badge_ideas">Slim idees</string>
+    <string name="home_badge_save">Spaar geld</string>
+    <string name="home_badge_love">Hou van wat jy het</string>
+    <string name="home_badge_ideas_sub">Kreatief en prakties</string>
+    <string name="home_badge_save_sub">Gebruik wat jy reeds het</string>
+    <string name="home_badge_love_sub">Volhoubaar en betekenisvol</string>
+    <string name="home_pairs_title">Twee dinge, een idee</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Vinnige modusse</string>
+    <string name="home_mode_surprise">Verras my</string>
+    <string name="home_mode_surprise_sub">Ek kies vir jou</string>
+    <string name="home_mode_zero_buy">Nul-koop-modus</string>
+    <string name="home_mode_zero_buy_sub">Maak dit met wat jy het</string>
+    <string name="home_mode_one_object">Een ding, baie lewens</string>
+    <string name="home_mode_one_object_sub">Ontdek meer gebruike</string>
+    <string name="home_mode_what_if">Wat as?</string>
+    <string name="home_mode_what_if_sub">Probeer \'n onverwagte mengsel</string>
+    <string name="home_add_item">Voeg iets by</string>
+    <string name="home_add_item_sub">Kamera, galery of tik self in</string>
+    <string name="home_throw_title">Voor jy dit weggooi</string>
+    <string name="home_throw_body">Kyk na een ding voordat dit in die asblik beland.</string>
+    <string name="home_throw_cta">Gaan iets na</string>
+    <string name="scan_body_single">Los net een voorwerp in die raam. Ons hou dit net as ons seker is.</string>
+    <string name="scan_missed_matches">Uit jou lys</string>
+    <string name="home_throw_slot">Goedkis</string>
+    <string name="home_throw_browse">Of blaai deur lêers</string>
+    <string name="throwit_photo_reading">Ons lees jou foto…</string>
+    <string name="throwit_photo_unknown">Ons kon dit nie herken nie. Kies hieronder uit jou goed.</string>
+    <string name="cd_throwit_photo">Die foto wat jy gekies het</string>
+    <string name="home_todays_idea">Vandag se idee</string>
+    <string name="home_badge_todays_idea">Vandag se idee</string>
+    <string name="home_badge_zero_buy">Nul koop</string>
+    <string name="home_badge_saved">Bespaar %1$s</string>
+    <string name="home_badge_active">Aktief</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d ding</item>
+        <item quantity="other">%1$d dinge</item>
+    </plurals>
+    <string name="home_make_this">Maak dit</string>
+    <string name="home_made_from">Gemaak van jou goed</string>
+    <string name="home_see_all">Sien alles</string>
+    <string name="home_continue">Gaan voort</string>
+    <string name="home_join">Sluit aan</string>
+    <string name="home_stat_items_saved">Goed gered</string>
+    <string name="home_stat_items_saved_sub">uit die asblik</string>
+    <string name="home_stat_projects">Projekte gemaak</string>
+    <string name="home_stat_projects_sub">deur jou</string>
+    <string name="home_stat_money">Geld bespaar</string>
+    <string name="home_stat_money_sub">tot dusver</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">My goed</string>
+    <string name="stuff_subtitle">Alles wat jy reeds het</string>
+    <string name="stuff_your_items">Jou goed</string>
+    <string name="stuff_sort_by">Sorteer</string>
+    <string name="stuff_sort_recent">Onlangs bygevoeg</string>
+    <string name="stuff_sort_most">Meeste</string>
+    <string name="stuff_sort_alpha">A tot Z</string>
+    <string name="stuff_stat_items">Goed</string>
+    <string name="stuff_stat_items_sub">altesaam</string>
+    <string name="stuff_stat_categories">Kategorieë</string>
+    <string name="stuff_stat_categories_sub">gesorteer</string>
+    <string name="stuff_stat_projects">Projekte</string>
+    <string name="stuff_stat_projects_sub">wat jy kan maak</string>
+    <string name="stuff_stat_waste">Afval</string>
+    <string name="stuff_stat_waste_sub">vermybaar</string>
+    <string name="stuff_add_more">Voeg meer goed by</string>
+    <string name="stuff_add_more_body">Hoe meer goed jy byvoeg, hoe meer kreatiewe idees kry jy.</string>
+    <string name="stuff_add_item">Voeg iets by</string>
+    <string name="stuff_empty_title">Nog niks hier nie</string>
+    <string name="stuff_empty_body">Voeg by wat jy reeds het: flesse, dose, ou hemde. Niks verlaat jou foon nie.</string>
+    <string name="stuff_item_count">%1$d dinge</string>
+    <string name="stuff_item_count_one">1 ding</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Alles</string>
+    <string name="cat_containers">Houers</string>
+    <string name="cat_fabric">Materiaal</string>
+    <string name="cat_paper_card">Papier en karton</string>
+    <string name="cat_plastic">Plastiek</string>
+    <string name="cat_glass">Glas</string>
+    <string name="cat_wood">Hout</string>
+    <string name="cat_misc">Ander</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Voeg iets by</string>
+    <string name="add_search">Soek in die lys</string>
+    <string name="add_quantity">Hoeveelheid</string>
+    <string name="add_photo">Voeg foto by</string>
+    <string name="add_photo_attached">Foto bygevoeg</string>
+    <string name="add_photo_failed">Kon nie plek vir die foto voorberei nie.</string>
+    <string name="add_photo_no_camera">Daar is geen kamera-app op hierdie toestel nie.</string>
+    <string name="add_pick_first">Kies eers iets uit die lys</string>
+    <string name="add_kind_title">Waarop lyk dit?</string>
+    <string name="add_kind_hint">Kies die naaste ding sodat idees dit kan gebruik. Opsioneel.</string>
+    <string name="stuff_needs_kind">Tik om soort te stel</string>
+    <string name="room_all">Hele huis</string>
+    <string name="room_kitchen">Kombuis</string>
+    <string name="room_living">Sitkamer</string>
+    <string name="room_bedroom">Slaapkamer</string>
+    <string name="room_bathroom">Badkamer</string>
+    <string name="room_utility">Waskamer</string>
+    <string name="room_outdoor">Buite</string>
+    <string name="add_cta">Voeg by my goed</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Kombineer my goed</string>
+    <string name="combine_subtitle">Kies 2 tot 5 van jou goed</string>
+    <string name="combine_reset">Stel terug</string>
+    <string name="combine_hero_title">Kies 2 tot 5 goed</string>
+    <string name="combine_hero_body">Ons wys wat hulle kan word</string>
+    <string name="combine_search">Soek in jou goed</string>
+    <string name="combine_search_placeholder">Soek in jou goed</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Gekose goed (%1$d)</string>
+    <string name="combine_select_hint">Kies ten minste 2 goed</string>
+    <string name="combine_cta">Kombineer</string>
+    <string name="combine_cta_count">Kombineer (%1$d)</string>
+    <string name="combine_cta_sub">Vind idees</string>
+    <string name="combine_mixing">Ons meng jou goed…</string>
+    <string name="combine_load_1">Meer as 400 idees word nagegaan</string>
+    <string name="combine_load_2">Vergelyk met wat jy het</string>
+    <string name="combine_load_3">Punte volgens materiaal</string>
+    <string name="combine_load_4">Sorteer volgens moeite</string>
+    <string name="combine_results">Resultate</string>
+    <string name="combine_result_count">Jy kan %1$d dinge maak</string>
+    <string name="combine_result_count_one">Jy kan 1 ding maak</string>
+    <string name="combine_filter_all">Alles</string>
+    <string name="combine_filter_easy">Maklik</string>
+    <string name="combine_filter_quick">Onder 30 min</string>
+    <string name="combine_filter_zero_buy">Gratis</string>
+    <string name="combine_filter_low_budget">Klein begroting</string>
+    <string name="combine_filter_home">Huis en berging</string>
+    <string name="combine_filter_garden">Tuin</string>
+    <string name="combine_filter_complete">Niks anders nodig nie</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">Gebruik jou %1$d ding</item>
+        <item quantity="other">Gebruik al %1$d goed</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Nog 1 ding nodig</string>
+    <string name="combine_saves">Bespaar ongeveer %1$s</string>
+    <string name="combine_empty_title">Uit hierdie mengsel het niks stewigs gekom nie</string>
+    <string name="combine_almost_title">Amper — een ding kort</string>
+    <string name="combine_almost_body">Niks is heeltemal hiervan te maak nie, maar hierdie is een item weg.</string>
+    <string name="combine_empty_body">Haal een ding uit, of ruil iets hieronder om. Daar is altyd \'n pad.</string>
+    <string name="combine_needs_kind_title">Eers: wat is dit?</string>
+    <string name="combine_needs_kind_body">%1$s het nie gesê waarop dit lyk nie, so geen idee kan dit gebruik nie. Sê vir ons en hulle begin pas.</string>
+    <string name="combine_needs_kind_cta">Stel wat dit is</string>
+    <string name="combine_change_items">Verander goed</string>
+    <string name="combine_surprise">Verras my</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Skandeer jou goed</string>
+    <string name="scan_on_device">Op die toestel</string>
+    <string name="scan_body">Rig op \'n rak, \'n laai of \'n hoop. Ons benoem wat ons herken, en niks verlaat jou foon nie.</string>
+    <string name="scan_results_title">Skanderingsresultate</string>
+    <string name="scan_rescan">Skandeer weer</string>
+    <string name="scan_capture_failed">Kon nie daardie foto neem nie. Probeer weer.</string>
+    <string name="scan_commit_failed">Kon dit nie stoor nie. Niks is bygevoeg nie — probeer weer.</string>
+    <plurals name="scan_found">
+        <item quantity="one">Ons het %1$d ding gevind</item>
+        <item quantity="other">Ons het %1$d goed gevind</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d herken en gekies. %2$d het \'n naam nodig — bevestig of hernoem dit hieronder.</item>
+        <item quantity="other">%1$d herken en gekies. %2$d het name nodig — bevestig of hernoem hulle hieronder.</item>
+    </plurals>
+    <string name="scan_detected">Op hierdie foto gevind</string>
+    <string name="scan_confidence">%1$d%% seker</string>
+    <string name="scan_needs_name">Naam nodig</string>
+    <string name="scan_in_your_items">In jou goed</string>
+    <string name="scan_confirm_rename">Bevestig of hernoem</string>
+    <string name="scan_missed_title">Het ons iets gemis?</string>
+    <string name="scan_missed_body">Tik die naam in of neem dit alleen af — ons voeg dit by hierdie selfde skandering.</string>
+    <string name="scan_missed_hint">bv. koekieblik</string>
+    <string name="scan_shoot_alone">Neem dit alleen af</string>
+    <string name="scan_best_match">Beste pasmaat van hierdie skandering</string>
+    <plurals name="scan_commit">
+        <item quantity="one">Voeg %1$d ding by my goed</item>
+        <item quantity="other">Voeg %1$d goed by my goed</item>
+    </plurals>
+    <string name="scan_watch_video">Kyk \'n video vir hierdie skandering</string>
+    <string name="scan_watch_video_sub">Sien hoe ons hierdie goed herken het</string>
+    <string name="scan_privacy">Jou data is privaat en bly op hierdie toestel.</string>
+    <string name="scan_nothing_title">Ons het niks herken nie</string>
+    <string name="scan_nothing_body">Probeer meer lig, of een voorwerp op \'n slag. Op naam byvoeg werk altyd.</string>
+    <string name="scan_add_by_name">Voeg op naam by</string>
+    <string name="scan_pick_from_gallery">Kies uit galery</string>
+    <string name="scan_photo_unreadable">Daardie foto kon nie gelees word nie.</string>
+    <string name="scan_no_camera_banner">Jy kan goed ook op naam byvoeg.</string>
+    <string name="scan_low_light">Dis \'n bietjie donker — meer lig sal help.</string>
+    <string name="scan_no_link_app">Geen app op hierdie toestel kan skakels oopmaak nie.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Tyd</string>
+    <string name="project_effort">Moeite</string>
+    <string name="project_cost">Koste</string>
+    <string name="project_free">Gratis</string>
+    <string name="project_what_you_need">Wat jy nodig het</string>
+    <string name="project_you_have_this">Dit het jy</string>
+    <string name="project_you_have_all">Jy het alles</string>
+    <string name="project_also_needs">Benodig ook: %1$s</string>
+    <string name="project_optional">Opsioneel</string>
+    <string name="project_substitutes">Plaasvervangers</string>
+    <string name="project_steps">Stappe</string>
+    <string name="project_see_all_steps">Sien al %1$d stappe</string>
+    <string name="project_start">Begin maak</string>
+    <string name="guide_step_of">Stap %1$d van %2$d</string>
+    <string name="guide_step">Stap %1$d</string>
+    <string name="guide_done">Stap klaar</string>
+    <string name="guide_back">Terug</string>
+    <string name="guide_next">Volgende</string>
+    <string name="guide_finish">Voltooi</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Jy het dit gemaak</string>
+    <string name="complete_body">%1$s is klaar. Dis %2$s bespaar en %3$s uit die asblik.</string>
+    <string name="complete_stat_project">Projek</string>
+    <string name="complete_stat_items">Goed gered</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Stoor by my skeppings</string>
+    <string name="complete_share">Deel</string>
+    <string name="complete_home">Terug tuis</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Ontdek</string>
+    <string name="discover_subtitle">Vind idees en projekte om die meeste te maak van wat jy reeds het.</string>
+    <string name="discover_search">Soek in meer as 400 projekte</string>
+    <string name="discover_browse">Blaai</string>
+    <string name="discover_collections">Versamelings</string>
+    <string name="discover_view_all">Sien alles</string>
+    <string name="discover_project_count">%1$d projekte</string>
+    <string name="discover_cat_storage">Bêre en organiseer</string>
+    <string name="discover_cat_garden">Tuin en plante</string>
+    <string name="discover_cat_kids">Kinders en vakansie</string>
+    <string name="discover_cat_lighting">Beligting</string>
+    <string name="discover_cat_gifts">Geskenke</string>
+    <string name="discover_cat_repair">Herstel eerder as koop</string>
+    <string name="discover_empty_title">Niks gevind nie</string>
+    <string name="discover_empty_body">Probeer \'n ander woord, of blaai deur \'n kategorie hieronder.</string>
+    <string name="discover_all">Alle projekte</string>
+    <string name="discover_popular">Gewilde projekte</string>
+    <string name="discover_zero_buy">Nul-koop-modus</string>
+    <string name="discover_quick">Idees van 5 minute</string>
+    <string name="discover_results">%1$d resultate</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">In plaas van %1$s</string>
+    <string name="project_tip">Wenk</string>
+    <string name="project_you_need_count">%1$d van %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Verlaat die gids</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Nul-koop-modus</string>
+    <string name="zero_buy_subtitle">Goed wat mense gewoonlik koop — en wat jy in plaas daarvan kan maak.</string>
+    <string name="zero_buy_toggle_on">Combine stel net projekte voor wat niks kos nie.</string>
+    <string name="zero_buy_toggle_off">Skakel aan om Combine by projekte te hou wat niks kos nie.</string>
+    <string name="zero_buy_turn_off">Skakel af</string>
+    <string name="zero_buy_make_instead">Maak dit eerder</string>
+    <string name="zero_buy_avoided">Jy het %1$d aankope vermy</string>
+    <string name="oneobject_pick">Kies \'n voorwerp</string>
+    <string name="oneobject_pick_body">Kies iets van jou eie en ons wys elke manier om dit te hergebruik.</string>
+    <string name="throwit_pick_body">Kies wat jy op die punt was om weg te gooi.</string>
+    <string name="throwit_empty_title">Nog niks gekies nie</string>
+    <string name="throwit_empty_body">Tik op een van jou dinge hier bo, of gebruik \'n foto, en ons sê of dit die moeite werd is om te hou.</string>
+    <string name="throwit_uses">Wat dit nog kan word</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Nog niks hier nie</string>
+    <string name="empty_no_projects_body">Voeg \'n paar goed by en dit vul vinnig op.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Gekies</string>
+    <string name="privacy_policy_body">Use What You Have versamel niks nie.\n\nGeen rekening, geen aanmelding, geen ontleding nie. Die app het nie eens INTERNET-toestemming nie, dus kon dit niks êrens heen stuur nie, selfs al wou dit.\n\nAlles wat jy byvoeg — jou goed, jou foto\'s, jou skeppings, jou uitdagings en jou instellings — bly net op hierdie toestel, in die app se private berging. Dit is uitgesluit van beide wolkrugsteun en toestel-tot-toestel-oordrag.\n\nKamera: opsioneel. Die foto\'s wat jy neem, bly in die app se private berging en word nooit opgelaai nie. Herkenning gebeur heeltemal op jou toestel, met \'n model wat in die app ingebou is.\n\nKennisgewings: opsioneel. Die idee van die dag word op jou toestel gekies uit die projekte wat saam met die app kom.\n\nIets verlaat die app net wanneer jy self op \'n skakel of die deelknoppie tik, en dan word dit oorhandig aan die app wat jy kies.\n\nJy kan alles in die instellings na \'n JSON-lêer uitvoer, of alles uitvee. Om die app te verwyder, vee ook alles uit.</string>
+    <string name="licenses_body">Hierdie app is op oopbronsagteware gebou, alles onder ruim lisensies.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose en Material 3\n• Google ML Kit — Object Detection en Image Labeling (ingeslote modelle)\n• Kotlin en die Kotlin-standaardbiblioteek\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, deur Rasmus Andersson\n• Manrope, deur Mikhail Sharanda\n\nNêrens in hierdie app word \'n betaalde biblioteek, lettertipe, ikoon of illustrasie gebruik nie. Elke ikoon is as \'n vektor in die app geteken; elke illustrasie word in kode geskep.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">My skeppings</string>
+    <string name="creations_delete">Vee uit</string>
+    <string name="creations_delete_title">Vee hierdie skepping uit?</string>
+    <string name="creations_delete_body">“%1$s” en die vordering daarvan word verwyder. Die projek bly in Ontdek.</string>
+    <string name="creations_in_progress">Aan die gang</string>
+    <string name="creations_completed">Voltooi</string>
+    <string name="creations_empty_title">Nog niks gemaak nie</string>
+    <string name="creations_empty_body">Begin met iets kleins.</string>
+    <string name="favorites_title">Gunstelinge</string>
+    <string name="favorites_empty_title">Nog niks gestoor nie</string>
+    <string name="favorites_empty_body">Tik die boekmerk by enige projek en dit bly hier.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d dae agtereen 🔥</string>
+    <string name="challenges_streak_sub">Hou so aan, jy doen wonderlik</string>
+    <string name="challenges_history">Reeksgeskiedenis</string>
+    <string name="challenges_day_of">Dag %1$d van %2$d</string>
+    <string name="challenges_on_fire">Jy is op dreef 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">Nog %1$d dae tot die kampioenwapen vir %2$d dae</string>
+    <string name="challenges_unlock_done">Jy het die kampioenwapen vir %1$d dae verwerf</string>
+    <string name="cd_challenges_trophy">\'n Goue trofee</string>
+    <string name="challenges_stat_avoided">Aankope vermy</string>
+    <string name="challenges_stat_kept">Geld bespaar</string>
+    <string name="challenges_stat_waste">Afval vermy</string>
+    <string name="challenges_seven_day">Jou reeks oor 7 dae</string>
+    <string name="challenges_legend_done">Voltooi</string>
+    <string name="challenges_legend_missed">Gemis</string>
+    <string name="cd_week_done">%1$s, voltooi</string>
+    <string name="cd_week_today">%1$s, vandag</string>
+    <string name="cd_week_missed">%1$s, gemis</string>
+    <string name="cd_week_upcoming">%1$s, kom nog</string>
+    <string name="challenges_completed">Klaar</string>
+    <string name="challenges_missed">Gemis</string>
+    <string name="challenges_title">Uitdagings</string>
+    <string name="challenges_state_active">Aktief</string>
+    <string name="challenges_state_new">Nuut</string>
+    <string name="challenges_state_done">Klaar</string>
+    <string name="challenges_tasks">%1$d / %2$d take</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dae</item>
+    </plurals>
+    <string name="challenges_achievements">Prestasies</string>
+    <string name="challenges_unlocked">Ontsluit</string>
+    <string name="challenges_locked">Gesluit</string>
+    <string name="challenges_daily_tip">Vandag se wenk</string>
+    <string name="challenges_daily_tip_body">Vandag se klein stappe maak môre beter.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d goed gered</string>
+    <string name="impact_since">uit die asblik sedert %1$s</string>
+    <string name="impact_stat_reused">Hergebruik</string>
+    <string name="impact_stat_completed">Voltooide projekte</string>
+    <string name="impact_stat_money">Geld bespaar</string>
+    <string name="impact_stat_waste">Afval vermy</string>
+    <string name="impact_last_six">Laaste ses maande</string>
+    <string name="impact_by_material">Per materiaal</string>
+    <string name="impact_footnote">Skattings op grond van jou gestoorde projekte. Niks word opgelaai nie.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Geen rekening · Heeltemal vanlyn</string>
+    <string name="profile_maker_since">Maker sedert %1$s</string>
+    <string name="profile_reminders_off">Herinnerings is af</string>
+    <string name="profile_reminders_off_body">Jy sal geen herinnerings kry nie</string>
+    <string name="profile_turn_on">Skakel aan</string>
+    <string name="profile_stat_made">Gemaak</string>
+    <string name="profile_stat_made_sub">projekte geskep</string>
+    <string name="profile_stat_saved">Gestoor</string>
+    <string name="profile_stat_saved_sub">gestoorde idees</string>
+    <string name="profile_stat_streak">Reeks</string>
+    <string name="profile_stat_streak_sub">hou aan</string>
+    <string name="settings_preferences">Voorkeure</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Lig</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_theme_system">Stelsel</string>
+    <string name="settings_language">Taal</string>
+    <string name="language_welcome">Welkom!</string>
+    <string name="language_subtitle">Kies jou taal en begin meer maak van wat jy reeds het.</string>
+    <string name="language_default">Verstek</string>
+    <string name="language_continue">Gaan voort</string>
+    <string name="cd_language_hero">\'n Mandjie huishoudelike goed langs \'n wêreldbol, met groete in verskeie tale</string>
+    <string name="settings_units">Eenhede</string>
+    <string name="settings_currency">Geldeenheid</string>
+    <string name="settings_reminders">Herinnerings</string>
+    <string name="settings_daily_idea">Daaglikse idee</string>
+    <string name="settings_reminder_on">Aan, %1$s</string>
+    <string name="settings_reminder_off">Af</string>
+    <string name="settings_reminder_blocked">Geblokkeer</string>
+    <string name="settings_my_data">My data</string>
+    <string name="settings_export">Voer my data uit</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Die uitvoerlêer kon nie geskryf word nie.</string>
+    <string name="complete_share_text">Ek het %1$s net uit my eie goed gemaak — geen nuwe materiaal nie.</string>
+    <string name="settings_clear_items">Vee my goed uit</string>
+    <string name="settings_reset">Stel alles terug</string>
+    <string name="settings_about">Oor die app</string>
+    <string name="settings_privacy">Privaatheidsbeleid</string>
+    <string name="settings_licenses">Oopbronlisensies</string>
+    <string name="settings_version">Weergawe</string>
+    <string name="settings_privacy_statement">Hierdie app werk heeltemal vanlyn. Geen rekening, geen dophou, geen data-insameling nie. Alles bly op hierdie toestel.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Verras my ✨</string>
+    <string name="surprise_subtitle">Ons kies iets kreatiefs uit jou goed</string>
+    <string name="surprise_how">Hoe dit werk</string>
+    <string name="surprise_heading">Hier is jou verrassing</string>
+    <string name="surprise_sub">Ons het \'n goeie idee gevind uit wat jy reeds het.</string>
+    <string name="surprise_great_match">Uitstekende pasmaat</string>
+    <string name="surprise_eco">Goed vir jou huis en die planeet</string>
+    <string name="surprise_saves">Bespaar %1$s</string>
+    <string name="surprise_needs">Jy kan dit maak van</string>
+    <string name="surprise_why">Hoekom hierdie een?</string>
+    <string name="surprise_why_body">Jy het hierdie goed reeds en hulle pas goed bymekaar.</string>
+    <string name="surprise_shuffle">Kies weer</string>
+    <string name="surprise_open">Maak projek oop</string>
+    <string name="surprise_footer">100%% verrassing. 100%% uit jou goed.</string>
+    <string name="whatif_title">Wat as</string>
+    <string name="whatif_subtitle">Probeer prettige mengsels en kry nuwe idees</string>
+    <string name="whatif_prompt_lead">Wat as ek</string>
+    <string name="whatif_prompt_combine">kombineer</string>
+    <string name="whatif_prompt_and">met</string>
+    <string name="whatif_lets_see">Kom ons kyk wat ons kan maak</string>
+    <string name="whatif_your_items">Jou goed</string>
+    <string name="whatif_scenarios">Probeer ander scenario\'s</string>
+    <string name="whatif_ideas">Wat jy kan maak</string>
+    <string name="whatif_wild">Waaghalsige idee</string>
+    <string name="whatif_feasibility">Haalbaarheid</string>
+    <string name="whatif_why_works">Hoekom dit werk</string>
+    <string name="whatif_more">Meer idees</string>
+    <string name="oneobject_title">Een ding, baie lewens</string>
+    <string name="oneobject_subtitle">Ontdek op hoeveel maniere een enkele ding weer van pas kan kom.</string>
+    <string name="oneobject_selected">Gekose voorwerp</string>
+    <string name="oneobject_lives">%1$d lewens gevind</string>
+    <string name="oneobject_another_title">Het jy \'n ander idee?</string>
+    <string name="oneobject_another_body">Jy kan jou eie idee met hierdie ding uitdink.</string>
+    <string name="throwit_title">Voor jy dit weggooi</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Moenie dit weggooi nie — %1$d gebruik</item>
+        <item quantity="other">Moenie dit weggooi nie — %1$d gebruike</item>
+    </plurals>
+    <string name="throwit_recycle">Herwin dit op die regte manier</string>
+    <string name="throwit_recycle_body">Geen projek hier gebruik hierdie een nie. Gooi dit in die regte bak en probeer iets anders hierbo.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Voeg \'n foto van jou ding by?</string>
+    <string name="dialog_camera_body">Foto\'s bly op jou toestel. Ons laai niks op nie.</string>
+    <string name="dialog_camera_allow">Skakel die kamera aan</string>
+    <string name="dialog_camera_skip">Slaan oor</string>
+    <string name="dialog_camera_blocked">Jy kan goed ook sonder \'n foto byvoeg.</string>
+    <string name="dialog_open_settings">Maak instellings oop</string>
+    <string name="dialog_how_title">Hoe dit werk</string>
+    <string name="dialog_how_body">Ons lees jou lys goed, gee elke projek punte volgens hoeveel daarvan jy reeds het, en kies dan een van die bestes. Sonder internet en sonder rekening — die hele lys is binne die app.</string>
+    <string name="dialog_got_it">Verstaan</string>
+    <string name="dialog_exit_title">Gaan jy al?</string>
+    <string name="dialog_exit_body">%1$d halfgemaakte idees wag nog.</string>
+    <string name="dialog_stay">Bly</string>
+    <string name="dialog_exit">Verlaat</string>
+    <string name="dialog_leave_guide_title">Verlaat hierdie gids?</string>
+    <string name="dialog_leave_guide_body">Jou vordering is gestoor.</string>
+    <string name="dialog_keep_making">Hou aan maak</string>
+    <string name="dialog_leave">Verlaat</string>
+    <string name="dialog_keep_everything">Hou alles</string>
+    <string name="dialog_type_to_confirm">Tik “%1$s” om te bevestig</string>
+    <string name="dialog_clear_items_title">Vee my goed uit?</string>
+    <string name="dialog_clear_items_body">Dit vee elke ding en elke skandering uit. Jou skeppings en uitdagings bly.</string>
+    <string name="dialog_reset_title">Stel alles terug?</string>
+    <string name="dialog_reset_body">Dit vee elke ding, skepping, uitdaging en instelling op hierdie toestel uit. Dit kan nie ongedaan gemaak word nie.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Maklik</string>
+    <string name="difficulty_medium">Middelmatig</string>
+    <string name="difficulty_hard">Moeilik</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">min</string>
+    <string name="unit_hours">u</string>
+    <string name="units_metric">Metriek</string>
+    <string name="units_imperial">Imperiaal</string>
+
+    <!-- Generic -->
+    <string name="action_back">Terug</string>
+    <string name="action_close">Maak toe</string>
+    <string name="action_search">Soek</string>
+    <string name="action_sort">Sorteer</string>
+    <string name="action_filter">Filtreer</string>
+    <string name="action_share">Deel</string>
+    <string name="action_delete">Vee uit</string>
+    <string name="action_edit">Wysig</string>
+    <string name="action_retry">Probeer weer</string>
+    <string name="action_bookmark">Boekmerk</string>
+    <string name="action_save">Stoor</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="profile_rename">Verander jou naam</string>
+    <string name="profile_rename_body">Net vir die groet. Bly op hierdie toestel.</string>
+    <string name="profile_rename_placeholder">Jou naam</string>
+    <string name="action_favorite_add">Voeg by gunstelinge</string>
+    <string name="action_favorite_remove">Verwyder uit gunstelinge</string>
+    <string name="action_scan">Skandeer</string>
+    <string name="action_add">Voeg by</string>
+    <string name="action_remove">Verwyder</string>
+    <string name="action_more">Meer opsies</string>
+    <string name="action_increase">Vermeerder</string>
+    <string name="action_decrease">Verminder</string>
+    <string name="error_generic_title">Iets het verkeerd geloop</string>
+    <string name="share_app">Deel die app</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, gekies, %2$d van %3$d</string>
+    <string name="cd_not_selected">%1$s, nie gekies nie</string>
+    <string name="cd_splash_shelf">\'n Rak met \'n plant, \'n glasfles, boeke en gevoude materiaal</string>
+    <string name="cd_onb_1">\'n Glasfles vol opgerolde materiaal langs \'n potplant</string>
+    <string name="cd_onb_2">\'n Krat met \'n plant, \'n gevoude kombers, tou en \'n fles</string>
+    <string name="cd_onb_3">\'n Lessenaar met \'n lamp, plant, \'n fles met liggies en \'n notabord</string>
+    <string name="cd_notif_box">\'n Boks met \'n plant, \'n fles, gevoude denim en \'n kleipot, gemerk “My goed”</string>
+    <string name="cd_home_basket">\'n Mandjie met handwerkmateriaal</string>
+    <string name="cd_scan_photo">Die foto wat pas geneem is</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">Reeks van %1$d dag. Ontsluit die uitdagings.</item>
+        <item quantity="other">Reeks van %1$d dae. Ontsluit die uitdagings.</item>
+    </plurals>
+
+</resources>

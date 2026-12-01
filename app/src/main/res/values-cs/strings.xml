@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Czech. Plurals carry the one/few/many/other set Czech needs.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Malé kroky. Velký dopad.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Máte víc, než si myslíte</string>
+    <string name="onb_1_body">Lahve, sklenice, krabice, staré oblečení – surovina, ne odpad.</string>
+    <string name="onb_2_title">Kombinujte své věci, vymýšlejte nová využití</string>
+    <string name="onb_2_body">Objevte kreativní způsoby, jak znovu použít to, co už máte.</string>
+    <string name="onb_3_title">Sledujte. Zlepšujte se. Měňte věci.</string>
+    <string name="onb_3_body">Sledujte svůj pokrok, přijímejte výzvy a každý den něco změňte.</string>
+    <string name="onb_skip">Přeskočit</string>
+    <string name="onb_next">Další</string>
+    <string name="onb_start">Začít tvořit</string>
+    <string name="onb_page_indicator">Stránka %1$d z %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Chcete připomínku?</string>
+    <string name="notif_title_highlight">připomínku</string>
+    <string name="notif_body">Pošleme jeden kreativní nápad denně. Žádný spam, žádný účet a žádná data neopustí váš telefon.</string>
+    <string name="notif_benefit_daily">Kreativní nápad každý den</string>
+    <string name="notif_benefit_challenge">Připomínka v den výzvy</string>
+    <string name="notif_benefit_projects">Nové projekty pro vaše věci</string>
+    <string name="notif_allow">Zapnout oznámení</string>
+    <string name="notif_allow_pre33">Zapnout připomínky</string>
+    <string name="notif_not_now">Teď ne</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Domů</string>
+    <string name="combine_tab">Zkombinovat</string>
+    <string name="profile_tab">Profil</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Dobré ráno, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Dobrý den, %1$s 👋</string>
+    <string name="home_greeting_evening">Dobrý večer, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">Máte %1$d věc připravenou k použití</item>
+        <item quantity="few">Máte %1$d věci připravené k použití</item>
+        <item quantity="many">Máte %1$d věci připravených k použití</item>
+        <item quantity="other">Máte %1$d věcí připravených k použití</item>
+    </plurals>
+    <string name="home_streak_unit">dní v řadě</string>
+    <string name="home_hero_title">Co dnes můžu vyrobit?</string>
+    <string name="home_hero_body">Vyberte své věci a dostanete skutečné nápady</string>
+    <string name="home_hero_cta">Zkombinovat mé věci</string>
+    <string name="home_badge_ideas">Chytré nápady</string>
+    <string name="home_badge_save">Ušetřete</string>
+    <string name="home_badge_love">Mějte rádi, co máte</string>
+    <string name="home_badge_ideas_sub">Kreativní a praktické</string>
+    <string name="home_badge_save_sub">Využijte, co už máte</string>
+    <string name="home_badge_love_sub">Udržitelné a smysluplné</string>
+    <string name="home_pairs_title">Dvě věci, jeden nápad</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Rychlé režimy</string>
+    <string name="home_mode_surprise">Překvap mě</string>
+    <string name="home_mode_surprise_sub">Vyberu za vás</string>
+    <string name="home_mode_zero_buy">Režim bez nákupů</string>
+    <string name="home_mode_zero_buy_sub">Vyrobte z toho, co máte</string>
+    <string name="home_mode_one_object">Jedna věc, mnoho životů</string>
+    <string name="home_mode_one_object_sub">Objevte další využití</string>
+    <string name="home_mode_what_if">Co kdyby?</string>
+    <string name="home_mode_what_if_sub">Zkuste nečekanou kombinaci</string>
+    <string name="home_add_item">Přidat věc</string>
+    <string name="home_add_item_sub">Fotoaparát, galerie nebo ručně</string>
+    <string name="home_throw_title">Než to vyhodíte</string>
+    <string name="home_throw_body">Zkontrolujte jednu věc, než skončí v koši.</string>
+    <string name="home_throw_cta">Zkontrolovat věc</string>
+    <string name="scan_body_single">Nechte v záběru jen jeden předmět. Uložíme ho, jen když si budeme jistí.</string>
+    <string name="scan_missed_matches">Z vašeho seznamu</string>
+    <string name="home_throw_slot">Krabice s věcmi</string>
+    <string name="home_throw_browse">Nebo procházet soubory</string>
+    <string name="throwit_photo_reading">Čteme vaši fotku…</string>
+    <string name="throwit_photo_unknown">Nepodařilo se nám to rozpoznat. Vyberte níže ze svých věcí.</string>
+    <string name="cd_throwit_photo">Fotka, kterou jste vybrali</string>
+    <string name="home_todays_idea">Nápad dne</string>
+    <string name="home_badge_todays_idea">Nápad dne</string>
+    <string name="home_badge_zero_buy">Bez nákupů</string>
+    <string name="home_badge_saved">Ušetří %1$s</string>
+    <string name="home_badge_active">Aktivní</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d věc</item>
+        <item quantity="few">%1$d věci</item>
+        <item quantity="many">%1$d věci</item>
+        <item quantity="other">%1$d věcí</item>
+    </plurals>
+    <string name="home_make_this">Vyrobit tohle</string>
+    <string name="home_made_from">Vyrobeno z vašich věcí</string>
+    <string name="home_see_all">Zobrazit vše</string>
+    <string name="home_continue">Pokračovat</string>
+    <string name="home_join">Zapojit se</string>
+    <string name="home_stat_items_saved">Zachráněné věci</string>
+    <string name="home_stat_items_saved_sub">před košem</string>
+    <string name="home_stat_projects">Hotové projekty</string>
+    <string name="home_stat_projects_sub">vaše dílo</string>
+    <string name="home_stat_money">Ušetřené peníze</string>
+    <string name="home_stat_money_sub">zatím</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Mé věci</string>
+    <string name="stuff_subtitle">Všechno, co už máte</string>
+    <string name="stuff_your_items">Vaše věci</string>
+    <string name="stuff_sort_by">Řadit</string>
+    <string name="stuff_sort_recent">Nedávno přidané</string>
+    <string name="stuff_sort_most">Nejvíce kusů</string>
+    <string name="stuff_sort_alpha">Od A do Z</string>
+    <string name="stuff_stat_items">Věci</string>
+    <string name="stuff_stat_items_sub">celkem</string>
+    <string name="stuff_stat_categories">Kategorie</string>
+    <string name="stuff_stat_categories_sub">roztříděno</string>
+    <string name="stuff_stat_projects">Projekty</string>
+    <string name="stuff_stat_projects_sub">můžete vyrobit</string>
+    <string name="stuff_stat_waste">Odpad</string>
+    <string name="stuff_stat_waste_sub">lze se mu vyhnout</string>
+    <string name="stuff_add_more">Přidejte další věci</string>
+    <string name="stuff_add_more_body">Čím víc věcí přidáte, tím víc kreativních nápadů dostanete.</string>
+    <string name="stuff_add_item">Přidat věc</string>
+    <string name="stuff_empty_title">Zatím tu nic není</string>
+    <string name="stuff_empty_body">Přidejte, co už máte: sklenice, krabice, staré trika. Nic neopustí váš telefon.</string>
+    <string name="stuff_item_count">%1$d věcí</string>
+    <string name="stuff_item_count_one">1 věc</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Vše</string>
+    <string name="cat_containers">Nádoby</string>
+    <string name="cat_fabric">Látka</string>
+    <string name="cat_paper_card">Papír a karton</string>
+    <string name="cat_plastic">Plast</string>
+    <string name="cat_glass">Sklo</string>
+    <string name="cat_wood">Dřevo</string>
+    <string name="cat_misc">Různé</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Přidat věc</string>
+    <string name="add_search">Hledat v seznamu</string>
+    <string name="add_quantity">Počet</string>
+    <string name="add_photo">Přidat fotku</string>
+    <string name="add_photo_attached">Fotka přidána</string>
+    <string name="add_photo_failed">Nepodařilo se připravit místo pro fotku.</string>
+    <string name="add_photo_no_camera">V tomto zařízení není aplikace fotoaparátu.</string>
+    <string name="add_pick_first">Nejdřív vyberte něco ze seznamu</string>
+    <string name="add_kind_title">Čemu se to podobá?</string>
+    <string name="add_kind_hint">Vyberte nejbližší věc, aby ji nápady mohly použít. Nepovinné.</string>
+    <string name="stuff_needs_kind">Klepnutím určíte druh</string>
+    <string name="room_all">Celý dům</string>
+    <string name="room_kitchen">Kuchyně</string>
+    <string name="room_living">Obývák</string>
+    <string name="room_bedroom">Ložnice</string>
+    <string name="room_bathroom">Koupelna</string>
+    <string name="room_utility">Technická</string>
+    <string name="room_outdoor">Venku</string>
+    <string name="add_cta">Přidat k mým věcem</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Zkombinovat mé věci</string>
+    <string name="combine_subtitle">Vyberte 2 až 5 svých věcí</string>
+    <string name="combine_reset">Vymazat</string>
+    <string name="combine_hero_title">Vyberte 2 až 5 věcí</string>
+    <string name="combine_hero_body">Ukážeme vám, čím se mohou stát</string>
+    <string name="combine_search">Hledat ve vašich věcech</string>
+    <string name="combine_search_placeholder">Hledat ve vašich věcech</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Vybrané věci (%1$d)</string>
+    <string name="combine_select_hint">Vyberte alespoň 2 věci</string>
+    <string name="combine_cta">Zkombinovat</string>
+    <string name="combine_cta_count">Zkombinovat (%1$d)</string>
+    <string name="combine_cta_sub">Najít nápady</string>
+    <string name="combine_mixing">Míchám vaše věci…</string>
+    <string name="combine_load_1">Procházím přes 400 nápadů</string>
+    <string name="combine_load_2">Porovnávám s tím, co máte</string>
+    <string name="combine_load_3">Hodnotím podle materiálu</string>
+    <string name="combine_load_4">Řadím podle náročnosti</string>
+    <string name="combine_results">Výsledky</string>
+    <string name="combine_result_count">Můžete vyrobit %1$d věcí</string>
+    <string name="combine_result_count_one">Můžete vyrobit 1 věc</string>
+    <string name="combine_filter_all">Vše</string>
+    <string name="combine_filter_easy">Snadné</string>
+    <string name="combine_filter_quick">Do 30 minut</string>
+    <string name="combine_filter_zero_buy">Zdarma</string>
+    <string name="combine_filter_low_budget">Malý rozpočet</string>
+    <string name="combine_filter_home">Domov a úložné</string>
+    <string name="combine_filter_garden">Zahrada</string>
+    <string name="combine_filter_complete">Nic dalšího netřeba</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">Využije tvou %1$d věc</item>
+        <item quantity="few">Využije všechny %1$d věci</item>
+        <item quantity="many">Využije všech %1$d věcí</item>
+        <item quantity="other">Využije všech %1$d věcí</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Chybí ještě 1 věc</string>
+    <string name="combine_saves">Ušetří asi %1$s</string>
+    <string name="combine_empty_title">Z téhle kombinace nic pořádného nevzniklo</string>
+    <string name="combine_almost_title">Skoro — chybí jedna věc</string>
+    <string name="combine_almost_body">Z této směsi nejde nic dokončit, ale těmto chybí jediná věc.</string>
+    <string name="combine_empty_body">Odeberte jednu věc nebo něco níže vyměňte. Cesta se najde vždycky.</string>
+    <string name="combine_needs_kind_title">Nejdřív: co to je?</string>
+    <string name="combine_needs_kind_body">%1$s neuvedly, čemu se podobají, takže je žádný nápad nemůže použít. Řekněte nám to a začnou se hodit.</string>
+    <string name="combine_needs_kind_cta">Nastavit, co to je</string>
+    <string name="combine_change_items">Změnit věci</string>
+    <string name="combine_surprise">Překvap mě</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Naskenujte své věci</string>
+    <string name="scan_on_device">V zařízení</string>
+    <string name="scan_body">Namiřte na polici, zásuvku nebo hromádku. Pojmenujeme, co poznáme, a nic neopustí váš telefon.</string>
+    <string name="scan_results_title">Výsledky skenu</string>
+    <string name="scan_rescan">Skenovat znovu</string>
+    <string name="scan_capture_failed">Fotku se nepodařilo pořídit. Zkuste to znovu.</string>
+    <string name="scan_commit_failed">Nepodařilo se je uložit. Nic se nepřidalo — zkuste to znovu.</string>
+    <plurals name="scan_found">
+        <item quantity="one">Našli jsme %1$d věc</item>
+        <item quantity="few">Našli jsme %1$d věci</item>
+        <item quantity="many">Našli jsme %1$d věci</item>
+        <item quantity="other">Našli jsme %1$d věcí</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d rozpoznáno a vybráno. %2$d potřebuje název – potvrďte nebo přejmenujte níže.</item>
+        <item quantity="few">%1$d rozpoznáno a vybráno. %2$d potřebují název – potvrďte nebo přejmenujte níže.</item>
+        <item quantity="many">%1$d rozpoznáno a vybráno. %2$d potřebuje název – potvrďte nebo přejmenujte níže.</item>
+        <item quantity="other">%1$d rozpoznáno a vybráno. %2$d potřebuje název – potvrďte nebo přejmenujte níže.</item>
+    </plurals>
+    <string name="scan_detected">Nalezeno na této fotce</string>
+    <string name="scan_confidence">%1$d%% jistota</string>
+    <string name="scan_needs_name">Potřebuje název</string>
+    <string name="scan_in_your_items">Ve vašich věcech</string>
+    <string name="scan_confirm_rename">Potvrdit nebo přejmenovat</string>
+    <string name="scan_missed_title">Něco nám uniklo?</string>
+    <string name="scan_missed_body">Napište název nebo to vyfoťte zvlášť – přidáme to do stejného skenu.</string>
+    <string name="scan_missed_hint">např. plechovka od sušenek</string>
+    <string name="scan_shoot_alone">Vyfotit zvlášť</string>
+    <string name="scan_best_match">Nejlepší shoda tohoto skenu</string>
+    <plurals name="scan_commit">
+        <item quantity="one">Přidat %1$d věc k mým věcem</item>
+        <item quantity="few">Přidat %1$d věci k mým věcem</item>
+        <item quantity="many">Přidat %1$d věci k mým věcem</item>
+        <item quantity="other">Přidat %1$d věcí k mým věcem</item>
+    </plurals>
+    <string name="scan_watch_video">Zobrazit video k tomuto skenu</string>
+    <string name="scan_watch_video_sub">Zjistěte, jak jsme tyto věci rozpoznali</string>
+    <string name="scan_privacy">Vaše data jsou soukromá a zůstávají v tomto zařízení.</string>
+    <string name="scan_nothing_title">Nic jsme nerozpoznali</string>
+    <string name="scan_nothing_body">Zkuste víc světla nebo jeden předmět po druhém. Přidat podle názvu jde vždycky.</string>
+    <string name="scan_add_by_name">Přidat podle názvu</string>
+    <string name="scan_pick_from_gallery">Vybrat z galerie</string>
+    <string name="scan_photo_unreadable">Tuto fotku se nepodařilo přečíst.</string>
+    <string name="scan_no_camera_banner">Věci můžete přidávat i podle názvu.</string>
+    <string name="scan_low_light">Je tu trochu tma – víc světla by pomohlo.</string>
+    <string name="scan_no_link_app">Žádná aplikace v tomto zařízení neumí otevřít odkazy.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Čas</string>
+    <string name="project_effort">Náročnost</string>
+    <string name="project_cost">Cena</string>
+    <string name="project_free">Zdarma</string>
+    <string name="project_what_you_need">Co potřebujete</string>
+    <string name="project_you_have_this">Tohle máte</string>
+    <string name="project_you_have_all">Máte všechno</string>
+    <string name="project_also_needs">Potřebuje také: %1$s</string>
+    <string name="project_optional">Volitelné</string>
+    <string name="project_substitutes">Náhrady</string>
+    <string name="project_steps">Kroky</string>
+    <string name="project_see_all_steps">Zobrazit všech %1$d kroků</string>
+    <string name="project_start">Začít tvořit</string>
+    <string name="guide_step_of">Krok %1$d z %2$d</string>
+    <string name="guide_step">Krok %1$d</string>
+    <string name="guide_done">Krok hotov</string>
+    <string name="guide_back">Zpět</string>
+    <string name="guide_next">Další</string>
+    <string name="guide_finish">Dokončit</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Dokázali jste to</string>
+    <string name="complete_body">%1$s je hotové. To je %2$s ušetřeno a %3$s mimo koš.</string>
+    <string name="complete_stat_project">Projekt</string>
+    <string name="complete_stat_items">Zachráněné věci</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Uložit do mých výtvorů</string>
+    <string name="complete_share">Sdílet</string>
+    <string name="complete_home">Zpět domů</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Objevovat</string>
+    <string name="discover_subtitle">Najděte nápady a projekty, jak z toho, co máte, vytěžit co nejvíc.</string>
+    <string name="discover_search">Hledat mezi 400+ projekty</string>
+    <string name="discover_browse">Procházet</string>
+    <string name="discover_collections">Kolekce</string>
+    <string name="discover_view_all">Zobrazit vše</string>
+    <string name="discover_project_count">%1$d projektů</string>
+    <string name="discover_cat_storage">Ukládání a pořádek</string>
+    <string name="discover_cat_garden">Zahrada a rostliny</string>
+    <string name="discover_cat_kids">Děti a prázdniny</string>
+    <string name="discover_cat_lighting">Osvětlení</string>
+    <string name="discover_cat_gifts">Dárky</string>
+    <string name="discover_cat_repair">Opravit místo kupovat</string>
+    <string name="discover_empty_title">Nic nenalezeno</string>
+    <string name="discover_empty_body">Zkuste jiné slovo nebo si projděte kategorii níže.</string>
+    <string name="discover_all">Všechny projekty</string>
+    <string name="discover_popular">Oblíbené projekty</string>
+    <string name="discover_zero_buy">Režim bez nákupů</string>
+    <string name="discover_quick">Nápady na 5 minut</string>
+    <string name="discover_results">%1$d výsledků</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">Místo %1$s</string>
+    <string name="project_tip">Tip</string>
+    <string name="project_you_need_count">%1$d z %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Opustit návod</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Režim bez nákupů</string>
+    <string name="zero_buy_subtitle">Věci, které lidé běžně kupují, a co můžete vyrobit místo nich.</string>
+    <string name="zero_buy_toggle_on">Combine navrhuje jen projekty, které nic nestojí.</string>
+    <string name="zero_buy_toggle_off">Zapněte, aby Combine nabízel jen projekty zdarma.</string>
+    <string name="zero_buy_turn_off">Vypnout</string>
+    <string name="zero_buy_make_instead">Vyrobit místo koupě</string>
+    <string name="zero_buy_avoided">Vyhnuli jste se %1$d nákupům</string>
+    <string name="oneobject_pick">Vyberte předmět</string>
+    <string name="oneobject_pick_body">Vyberte něco svého a ukážeme vám všechny způsoby, jak to znovu použít.</string>
+    <string name="throwit_pick_body">Vyberte to, co jste chtěli vyhodit.</string>
+    <string name="throwit_empty_title">Zatím nic vybráno</string>
+    <string name="throwit_empty_body">Klepněte na některou ze svých věcí nahoře nebo použijte fotku a my řekneme, jestli se vyplatí si ji nechat.</string>
+    <string name="throwit_uses">Čím se to ještě může stát</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Zatím tu nic není</string>
+    <string name="empty_no_projects_body">Přidejte pár věcí a rychle se to zaplní.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Vybráno</string>
+    <string name="privacy_policy_body">Use What You Have nesbírá nic.\n\nŽádný účet, žádné přihlášení, žádná analytika. Aplikace nemá ani oprávnění INTERNET, takže by nic nikam nemohla poslat, ani kdyby chtěla.\n\nVšechno, co přidáte – vaše věci, fotky, výtvory, výzvy i nastavení – zůstává jen v tomto zařízení, v soukromém úložišti aplikace. Je to vyloučeno z cloudové zálohy i z přenosu mezi zařízeními.\n\nFotoaparát: volitelný. Fotky, které pořídíte, zůstávají v soukromém úložišti aplikace a nikdy se neodesílají. Rozpoznávání probíhá celé ve vašem zařízení modelem, který je součástí aplikace.\n\nOznámení: volitelná. Nápad dne se vybírá ve vašem zařízení z projektů, které jsou v aplikaci.\n\nZ aplikace něco odejde jen tehdy, když sami klepnete na odkaz nebo na tlačítko sdílení – a pak se to předá aplikaci, kterou vyberete.\n\nV nastavení můžete vše vyexportovat do souboru JSON nebo vše smazat. Odinstalace aplikace také smaže vše.</string>
+    <string name="licenses_body">Tato aplikace stojí na otevřeném softwaru, vše pod volnými licencemi.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose a Material 3\n• Google ML Kit – Object Detection a Image Labeling (přibalené modely)\n• Kotlin a standardní knihovna Kotlinu\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, autor Rasmus Andersson\n• Manrope, autor Mikhail Sharanda\n\nNikde v této aplikaci se nepoužívá placená knihovna, písmo, ikona ani ilustrace. Každá ikona je nakreslená jako vektor v aplikaci; každá ilustrace vzniká v kódu.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Mé výtvory</string>
+    <string name="creations_delete">Smazat</string>
+    <string name="creations_delete_title">Smazat tento výtvor?</string>
+    <string name="creations_delete_body">„%1$s“ a jeho postup budou odstraněny. Projekt zůstane v sekci Objevovat.</string>
+    <string name="creations_in_progress">Rozpracované</string>
+    <string name="creations_completed">Hotové</string>
+    <string name="creations_empty_title">Zatím nic vyrobeného</string>
+    <string name="creations_empty_body">Začněte něčím malým.</string>
+    <string name="favorites_title">Oblíbené</string>
+    <string name="favorites_empty_title">Zatím nic uloženého</string>
+    <string name="favorites_empty_body">Klepněte u projektu na záložku a zůstane tady.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d dní v řadě 🔥</string>
+    <string name="challenges_streak_sub">Jen tak dál, jde vám to skvěle</string>
+    <string name="challenges_history">Historie série</string>
+    <string name="challenges_day_of">Den %1$d z %2$d</string>
+    <string name="challenges_on_fire">Jste ve formě 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">Ještě %1$d dní do odznaku šampiona za %2$d dní</string>
+    <string name="challenges_unlock_done">Získali jste odznak šampiona za %1$d dní</string>
+    <string name="cd_challenges_trophy">Zlatá trofej</string>
+    <string name="challenges_stat_avoided">Nákupy, kterým jste se vyhnuli</string>
+    <string name="challenges_stat_kept">Ušetřené peníze</string>
+    <string name="challenges_stat_waste">Odpad, kterému jste se vyhnuli</string>
+    <string name="challenges_seven_day">Vaše série za 7 dní</string>
+    <string name="challenges_legend_done">Splněno</string>
+    <string name="challenges_legend_missed">Zmeškáno</string>
+    <string name="cd_week_done">%1$s, splněno</string>
+    <string name="cd_week_today">%1$s, dnes</string>
+    <string name="cd_week_missed">%1$s, zmeškáno</string>
+    <string name="cd_week_upcoming">%1$s, teprve přijde</string>
+    <string name="challenges_completed">Hotovo</string>
+    <string name="challenges_missed">Vynecháno</string>
+    <string name="challenges_title">Výzvy</string>
+    <string name="challenges_state_active">Aktivní</string>
+    <string name="challenges_state_new">Nová</string>
+    <string name="challenges_state_done">Hotovo</string>
+    <string name="challenges_tasks">%1$d / %2$d úkolů</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d den</item>
+        <item quantity="few">%1$d dny</item>
+        <item quantity="many">%1$d dne</item>
+        <item quantity="other">%1$d dní</item>
+    </plurals>
+    <string name="challenges_achievements">Úspěchy</string>
+    <string name="challenges_unlocked">Odemčeno</string>
+    <string name="challenges_locked">Zamčeno</string>
+    <string name="challenges_daily_tip">Tip dne</string>
+    <string name="challenges_daily_tip_body">Malé kroky dneška dělají lepší zítřek.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">Zachráněno věcí: %1$d</string>
+    <string name="impact_since">před košem od %1$s</string>
+    <string name="impact_stat_reused">Znovu použito</string>
+    <string name="impact_stat_completed">Dokončené projekty</string>
+    <string name="impact_stat_money">Ušetřené peníze</string>
+    <string name="impact_stat_waste">Odpad, kterému jste se vyhnuli</string>
+    <string name="impact_last_six">Posledních šest měsíců</string>
+    <string name="impact_by_material">Podle materiálu</string>
+    <string name="impact_footnote">Odhady na základě vašich uložených projektů. Nic se neodesílá.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Bez účtu · Zcela offline</string>
+    <string name="profile_maker_since">Tvoří od %1$s</string>
+    <string name="profile_reminders_off">Připomínky jsou vypnuté</string>
+    <string name="profile_reminders_off_body">Nebudete dostávat žádné připomínky</string>
+    <string name="profile_turn_on">Zapnout</string>
+    <string name="profile_stat_made">Vyrobeno</string>
+    <string name="profile_stat_made_sub">vytvořených projektů</string>
+    <string name="profile_stat_saved">Uloženo</string>
+    <string name="profile_stat_saved_sub">uložených nápadů</string>
+    <string name="profile_stat_streak">Série</string>
+    <string name="profile_stat_streak_sub">vydržte</string>
+    <string name="settings_preferences">Předvolby</string>
+    <string name="settings_theme">Motiv</string>
+    <string name="settings_theme_light">Světlý</string>
+    <string name="settings_theme_dark">Tmavý</string>
+    <string name="settings_theme_system">Systém</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="language_welcome">Vítejte!</string>
+    <string name="language_subtitle">Vyberte si jazyk a začněte tvořit víc z toho, co už máte.</string>
+    <string name="language_default">Výchozí</string>
+    <string name="language_continue">Pokračovat</string>
+    <string name="cd_language_hero">Košík s domácími věcmi vedle globusu, s pozdravy v několika jazycích</string>
+    <string name="settings_units">Jednotky</string>
+    <string name="settings_currency">Měna</string>
+    <string name="settings_reminders">Připomínky</string>
+    <string name="settings_daily_idea">Nápad dne</string>
+    <string name="settings_reminder_on">Zapnuto, %1$s</string>
+    <string name="settings_reminder_off">Vypnuto</string>
+    <string name="settings_reminder_blocked">Blokováno</string>
+    <string name="settings_my_data">Má data</string>
+    <string name="settings_export">Exportovat má data</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Exportní soubor se nepodařilo zapsat.</string>
+    <string name="complete_share_text">Vyrobil jsem %1$s jen ze svých věcí – bez nového materiálu.</string>
+    <string name="settings_clear_items">Smazat mé věci</string>
+    <string name="settings_reset">Vše obnovit</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="settings_privacy">Zásady ochrany soukromí</string>
+    <string name="settings_licenses">Licence otevřeného softwaru</string>
+    <string name="settings_version">Verze</string>
+    <string name="settings_privacy_statement">Tato aplikace běží zcela offline. Žádný účet, žádné sledování, žádný sběr dat. Vše zůstává v tomto zařízení.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Překvap mě ✨</string>
+    <string name="surprise_subtitle">Vybereme z vašich věcí něco kreativního</string>
+    <string name="surprise_how">Jak to funguje</string>
+    <string name="surprise_heading">Tady je vaše překvapení</string>
+    <string name="surprise_sub">Našli jsme skvělý nápad z toho, co už máte.</string>
+    <string name="surprise_great_match">Výborná shoda</string>
+    <string name="surprise_eco">Dobré pro váš domov i pro planetu</string>
+    <string name="surprise_saves">Ušetří %1$s</string>
+    <string name="surprise_needs">Vyrobíte to z</string>
+    <string name="surprise_why">Proč zrovna tohle?</string>
+    <string name="surprise_why_body">Tyhle věci už máte a skvěle se doplňují.</string>
+    <string name="surprise_shuffle">Vybrat znovu</string>
+    <string name="surprise_open">Otevřít projekt</string>
+    <string name="surprise_footer">100%% překvapení. 100%% z vašich věcí.</string>
+    <string name="whatif_title">Co kdyby</string>
+    <string name="whatif_subtitle">Zkoušejte zábavné kombinace a hledejte nové nápady</string>
+    <string name="whatif_prompt_lead">Co kdybych</string>
+    <string name="whatif_prompt_combine">spojil</string>
+    <string name="whatif_prompt_and">a</string>
+    <string name="whatif_lets_see">Uvidíme, co dokážeme vyrobit</string>
+    <string name="whatif_your_items">Vaše věci</string>
+    <string name="whatif_scenarios">Zkuste jiné scénáře</string>
+    <string name="whatif_ideas">Co můžete vyrobit</string>
+    <string name="whatif_wild">Odvážný nápad</string>
+    <string name="whatif_feasibility">Proveditelnost</string>
+    <string name="whatif_why_works">Proč to funguje</string>
+    <string name="whatif_more">Další nápady</string>
+    <string name="oneobject_title">Jedna věc, mnoho životů</string>
+    <string name="oneobject_subtitle">Zjistěte, kolika způsoby se dá jedna věc znovu využít.</string>
+    <string name="oneobject_selected">Vybraný předmět</string>
+    <string name="oneobject_lives">Nalezeno životů: %1$d</string>
+    <string name="oneobject_another_title">Máte jiný nápad?</string>
+    <string name="oneobject_another_body">S touhle věcí si můžete vymyslet i něco vlastního.</string>
+    <string name="throwit_title">Než to vyhodíte</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Nevyhazujte to – %1$d využití</item>
+        <item quantity="few">Nevyhazujte to – %1$d využití</item>
+        <item quantity="many">Nevyhazujte to – %1$d využití</item>
+        <item quantity="other">Nevyhazujte to – %1$d využití</item>
+    </plurals>
+    <string name="throwit_recycle">Vytřiďte to správně</string>
+    <string name="throwit_recycle_body">Žádný nápad tohle nevyužije. Dejte to do správného koše a zkuste nahoře něco jiného.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Přidat fotku vaší věci?</string>
+    <string name="dialog_camera_body">Fotky zůstávají ve vašem zařízení. Nic neodesíláme.</string>
+    <string name="dialog_camera_allow">Zapnout fotoaparát</string>
+    <string name="dialog_camera_skip">Přeskočit</string>
+    <string name="dialog_camera_blocked">Věci můžete přidávat i bez fotky.</string>
+    <string name="dialog_open_settings">Otevřít nastavení</string>
+    <string name="dialog_how_title">Jak to funguje</string>
+    <string name="dialog_how_body">Přečteme váš seznam věcí, obodujeme každý projekt podle toho, kolik z něj už máte, a pak vybereme jeden z nejlepších. Bez internetu a bez účtu – celý seznam je v aplikaci.</string>
+    <string name="dialog_got_it">Rozumím</string>
+    <string name="dialog_exit_title">Už odcházíte?</string>
+    <string name="dialog_exit_body">Čeká na vás %1$d rozdělaných nápadů.</string>
+    <string name="dialog_stay">Zůstat</string>
+    <string name="dialog_exit">Ukončit</string>
+    <string name="dialog_leave_guide_title">Opustit tento návod?</string>
+    <string name="dialog_leave_guide_body">Váš postup je uložený.</string>
+    <string name="dialog_keep_making">Pokračovat v tvorbě</string>
+    <string name="dialog_leave">Odejít</string>
+    <string name="dialog_keep_everything">Vše zachovat</string>
+    <string name="dialog_type_to_confirm">Pro potvrzení napište „%1$s“</string>
+    <string name="dialog_clear_items_title">Smazat mé věci?</string>
+    <string name="dialog_clear_items_body">Tím se smažou všechny věci a skeny. Vaše výtvory a výzvy zůstanou.</string>
+    <string name="dialog_reset_title">Vše obnovit?</string>
+    <string name="dialog_reset_body">Tím se smažou všechny věci, výtvory, výzvy a nastavení v tomto zařízení. Nelze vzít zpět.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Snadné</string>
+    <string name="difficulty_medium">Střední</string>
+    <string name="difficulty_hard">Náročné</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">min</string>
+    <string name="unit_hours">h</string>
+    <string name="units_metric">Metrické</string>
+    <string name="units_imperial">Imperiální</string>
+
+    <!-- Generic -->
+    <string name="action_back">Zpět</string>
+    <string name="action_close">Zavřít</string>
+    <string name="action_search">Hledat</string>
+    <string name="action_sort">Řadit</string>
+    <string name="action_filter">Filtrovat</string>
+    <string name="action_share">Sdílet</string>
+    <string name="action_delete">Smazat</string>
+    <string name="action_edit">Upravit</string>
+    <string name="action_retry">Zkusit znovu</string>
+    <string name="action_bookmark">Záložka</string>
+    <string name="action_save">Uložit</string>
+    <string name="action_cancel">Zrušit</string>
+    <string name="profile_rename">Změňte si jméno</string>
+    <string name="profile_rename_body">Jen kvůli pozdravu. Zůstává v tomto zařízení.</string>
+    <string name="profile_rename_placeholder">Vaše jméno</string>
+    <string name="action_favorite_add">Přidat k oblíbeným</string>
+    <string name="action_favorite_remove">Odebrat z oblíbených</string>
+    <string name="action_scan">Skenovat</string>
+    <string name="action_add">Přidat</string>
+    <string name="action_remove">Odebrat</string>
+    <string name="action_more">Další možnosti</string>
+    <string name="action_increase">Přidat</string>
+    <string name="action_decrease">Ubrat</string>
+    <string name="error_generic_title">Něco se pokazilo</string>
+    <string name="share_app">Sdílet aplikaci</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, vybráno, %2$d z %3$d</string>
+    <string name="cd_not_selected">%1$s, nevybráno</string>
+    <string name="cd_splash_shelf">Police s rostlinou, skleněnou sklenicí, knihami a složenou látkou</string>
+    <string name="cd_onb_1">Skleněná sklenice plná srolované látky vedle rostliny v květináči</string>
+    <string name="cd_onb_2">Bedýnka s rostlinou, složenou dekou, provázkem a sklenicí</string>
+    <string name="cd_onb_3">Stůl s lampou, rostlinou, sklenicí se světýlky a nástěnkou</string>
+    <string name="cd_notif_box">Krabice s rostlinou, sklenicí, složenou džínovinou a hliněným květináčem, s nápisem „Mé věci“</string>
+    <string name="cd_home_basket">Košík s materiálem na tvoření</string>
+    <string name="cd_scan_photo">Právě pořízená fotka</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">Série %1$d den. Odemyká výzvy.</item>
+        <item quantity="few">Série %1$d dny. Odemyká výzvy.</item>
+        <item quantity="many">Série %1$d dne. Odemyká výzvy.</item>
+        <item quantity="other">Série %1$d dní. Odemyká výzvy.</item>
+    </plurals>
+
+</resources>

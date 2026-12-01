@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Optional. Every feature has a full path when this is denied. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Optional, API 33+. Below 33 the settings toggle just writes the preference. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!--
+      This app makes no network calls at all: the catalogue, the projects and the ML Kit
+      recognition model all ship inside the APK. The only outbound action anywhere is a
+      user-tapped ACTION_VIEW / ACTION_SEND through the system chooser.
+
+      We never declare INTERNET ourselves, but ML Kit and Coil declare it in their own
+      manifests and it would otherwise be merged in silently — so it is removed
+      explicitly. `verifyNoInternetPermission` asserts it stayed out.
+    -->
+    <uses-permission
+        android:name="android.permission.INTERNET"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE"
+        tools:node="remove" />
+
+    <!--
+      WorkManager pulls these in for foreground/expedited work and for rescheduling after
+      a reboot. The daily-idea worker is an ordinary PeriodicWorkRequest, so none of them
+      are needed, and PRD §9 rules out foreground services, alarms and boot receivers
+      outright. Losing the boot receiver only means the periodic work reschedules on the
+      next app launch instead of at boot.
+    -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+        tools:node="remove" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:name=".UwyhApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locale_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Uwyh"
+        tools:replace="android:dataExtractionRules,android:fullBackupContent,android:allowBackup">
+
+        <activity
+            android:name=".presentation.MainActivity"
+            android:configChanges="uiMode"
+            android:exported="true"
+            android:theme="@style/Theme.Uwyh"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Shares the exported data file out of cacheDir. Nothing else is exposed. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

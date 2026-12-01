@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Only the window background lives here. Every other colour in the app comes from
+      the Compose token layer (presentation/ui/color/Color.kt) via Theme.kt.
+      Value is the light-theme `bg` token, #F7F5FF.
+    -->
+    <color name="window_background">#FFF7F5FF</color>
+</resources>

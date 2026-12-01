@@ -1,0 +1,144 @@
+[versions]
+agp = "9.2.1"
+kotlin = "2.4.10"
+ksp = "2.3.11"
+
+# AndroidX core / UI
+coreKtx = "1.19.0"
+appcompat = "1.7.1"
+material = "1.14.0"
+activityCompose = "1.13.0"
+composeBom = "2026.06.01"
+composeNavigation = "2.9.8"
+coreSplashscreen = "1.2.0"
+
+# Lifecycle
+lifecycleRuntimeKtx = "2.11.0"
+lifecycleProcess = "2.11.0"
+lifecycleViewmodelCompose = "2.11.0"
+
+# Persistence & background
+room = "2.8.4"
+datastore = "1.2.1"
+work = "2.11.2"
+
+# Camera & on-device recognition
+camerax = "1.6.1"
+mlkitObjectDetection = "17.0.2"
+mlkitImageLabeling = "17.0.9"
+
+# Kotlin ecosystem
+kotlinxCoroutines = "1.11.0"
+kotlinxSerializationJson = "1.11.0"
+kotlinxCollectionsImmutable = "0.5.1"
+
+# DI, images, motion
+koinVer = "4.2.2"
+coil = "3.4.0"
+lottieCompose = "6.7.1"
+
+# Test
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+# androidx.test.ext:junit pulls in core and monitor but not the runner the manifest names,
+# so an instrumented run dies with "Unable to find instrumentation info" until it is added.
+androidxTestRunner = "1.7.0"
+uiautomator = "2.3.0"
+
+# Baseline profile (CODE PRD §11). `profileinstaller` is the runtime half — without it the
+# committed profile is dead weight on API 28-30, where the platform will not pick it up on
+# its own.
+# 1.4.1 rejects this project with "Module `:app` is not a supported android module" — its
+# AGP compatibility table predates AGP 9. 1.5.0-rc01 is the newest published build and the
+# first that recognises it.
+benchmark = "1.5.0-rc01"
+profileinstaller = "1.4.1"
+turbine = "1.2.1"
+
+[libraries]
+# --- AndroidX core / UI ---
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-core-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "coreSplashscreen" }
+
+# --- Compose ---
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "composeNavigation" }
+
+# --- Lifecycle ---
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-lifecycle-process = { group = "androidx.lifecycle", name = "lifecycle-process", version.ref = "lifecycleProcess" }
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycleViewmodelCompose" }
+
+# --- Room (Apache-2.0) ---
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-room-testing = { group = "androidx.room", name = "room-testing", version.ref = "room" }
+
+# --- DataStore (Apache-2.0) ---
+androidx-datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+
+# --- WorkManager (Apache-2.0) ---
+androidx-work-runtime-ktx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "work" }
+
+# --- CameraX (Apache-2.0) ---
+androidx-camera-core = { group = "androidx.camera", name = "camera-core", version.ref = "camerax" }
+androidx-camera-camera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "camerax" }
+androidx-camera-lifecycle = { group = "androidx.camera", name = "camera-lifecycle", version.ref = "camerax" }
+androidx-camera-view = { group = "androidx.camera", name = "camera-view", version.ref = "camerax" }
+
+# --- ML Kit, BUNDLED models: fully on-device, no key, no network (Apache-2.0) ---
+# object-detection finds and tracks bounding boxes, but its bundled classifier only knows
+# five coarse categories (Home good, Fashion good, Food, Place, Plant) and its localizer
+# label map contains the single label "Entity". Naming a jar takes image-labeling, whose
+# bundled model carries ~400 labels — that is what label_map.json is written against.
+mlkit-objectdetection = { group = "com.google.mlkit", name = "object-detection", version.ref = "mlkitObjectDetection" }
+mlkit-imagelabeling = { group = "com.google.mlkit", name = "image-labeling", version.ref = "mlkitImageLabeling" }
+
+# --- Kotlin ecosystem ---
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+kotlinx-collections-immutable = { module = "org.jetbrains.kotlinx:kotlinx-collections-immutable", version.ref = "kotlinxCollectionsImmutable" }
+
+# --- DI, images, motion ---
+koin = { group = "io.insert-koin", name = "koin-androidx-compose", version.ref = "koinVer" }
+koin-core = { group = "io.insert-koin", name = "koin-core", version.ref = "koinVer" }
+koin-workmanager = { group = "io.insert-koin", name = "koin-androidx-workmanager", version.ref = "koinVer" }
+coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
+lottie-compose = { module = "com.airbnb.android:lottie-compose", version.ref = "lottieCompose" }
+
+# --- Test ---
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-test-runner = { group = "androidx.test", name = "runner", version.ref = "androidxTestRunner" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
+androidx-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version.ref = "uiautomator" }
+androidx-benchmark-macro-junit4 = { group = "androidx.benchmark", name = "benchmark-macro-junit4", version.ref = "benchmark" }
+androidx-profileinstaller = { group = "androidx.profileinstaller", name = "profileinstaller", version.ref = "profileinstaller" }
+
+[bundles]
+camerax = ["androidx-camera-core", "androidx-camera-camera2", "androidx-camera-lifecycle", "androidx-camera-view"]
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+android-test = { id = "com.android.test", version.ref = "agp" }
+baselineprofile = { id = "androidx.baselineprofile", version.ref = "benchmark" }
+

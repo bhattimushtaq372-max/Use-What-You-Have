@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ukrainian. Plurals carry the full one/few/many/other set.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Маленькі кроки. Великий вплив.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">У вас більше, ніж здається</string>
+    <string name="onb_1_body">Пляшки, банки, коробки, старий одяг — це сировина, а не сміття.</string>
+    <string name="onb_2_title">Поєднуйте свої речі, вигадуйте нове застосування</string>
+    <string name="onb_2_body">Відкрийте творчі способи знову використати те, що вже маєте.</string>
+    <string name="onb_3_title">Стежте. Зростайте. Змінюйте.</string>
+    <string name="onb_3_body">Дивіться свій поступ, беріть виклики і щодня щось змінюйте.</string>
+    <string name="onb_skip">Пропустити</string>
+    <string name="onb_next">Далі</string>
+    <string name="onb_start">Почати творити</string>
+    <string name="onb_page_indicator">Сторінка %1$d з %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Хочете нагадування?</string>
+    <string name="notif_title_highlight">нагадування</string>
+    <string name="notif_body">Надсилатимемо одну творчу ідею на день. Без спаму, без акаунта, і жодні дані не залишають телефон.</string>
+    <string name="notif_benefit_daily">Творча ідея щодня</string>
+    <string name="notif_benefit_challenge">Нагадування у день виклику</string>
+    <string name="notif_benefit_projects">Нові проєкти для ваших речей</string>
+    <string name="notif_allow">Увімкнути сповіщення</string>
+    <string name="notif_allow_pre33">Увімкнути нагадування</string>
+    <string name="notif_not_now">Не зараз</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Головна</string>
+    <string name="combine_tab">Поєднати</string>
+    <string name="profile_tab">Профіль</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Доброго ранку, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Доброго дня, %1$s 👋</string>
+    <string name="home_greeting_evening">Доброго вечора, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">У вас %1$d річ напоготові</item>
+        <item quantity="few">У вас %1$d речі напоготові</item>
+        <item quantity="many">У вас %1$d речей напоготові</item>
+        <item quantity="other">У вас %1$d речі напоготові</item>
+    </plurals>
+    <string name="home_streak_unit">днів поспіль</string>
+    <string name="home_hero_title">Що я можу зробити сьогодні?</string>
+    <string name="home_hero_body">Оберіть свої речі й отримайте справжні ідеї</string>
+    <string name="home_hero_cta">Поєднати мої речі</string>
+    <string name="home_badge_ideas">Розумні ідеї</string>
+    <string name="home_badge_save">Заощаджуйте</string>
+    <string name="home_badge_love">Цінуйте те, що є</string>
+    <string name="home_badge_ideas_sub">Творчо й практично</string>
+    <string name="home_badge_save_sub">Використовуйте те, що вже є</string>
+    <string name="home_badge_love_sub">Екологічно й осмислено</string>
+    <string name="home_pairs_title">Дві речі, одна ідея</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Швидкі режими</string>
+    <string name="home_mode_surprise">Здивуй мене</string>
+    <string name="home_mode_surprise_sub">Я оберу за вас</string>
+    <string name="home_mode_zero_buy">Режим без покупок</string>
+    <string name="home_mode_zero_buy_sub">Зробіть із того, що є</string>
+    <string name="home_mode_one_object">Одна річ, багато життів</string>
+    <string name="home_mode_one_object_sub">Знайдіть інші застосування</string>
+    <string name="home_mode_what_if">А що як?</string>
+    <string name="home_mode_what_if_sub">Спробуйте несподіване поєднання</string>
+    <string name="home_add_item">Додати річ</string>
+    <string name="home_add_item_sub">Камера, галерея або вручну</string>
+    <string name="home_throw_title">Перш ніж викинути</string>
+    <string name="home_throw_body">Перевірте річ, доки вона не опинилась у смітті.</string>
+    <string name="home_throw_cta">Перевірити річ</string>
+    <string name="scan_body_single">Залиште в кадрі лише один предмет. Збережемо його, тільки якщо впевнені.</string>
+    <string name="scan_missed_matches">З вашого списку</string>
+    <string name="home_throw_slot">Коробка з речами</string>
+    <string name="home_throw_browse">Або вибрати файл</string>
+    <string name="throwit_photo_reading">Читаємо ваше фото…</string>
+    <string name="throwit_photo_unknown">Ми не змогли це розпізнати. Оберіть зі своїх речей нижче.</string>
+    <string name="cd_throwit_photo">Обране вами фото</string>
+    <string name="home_todays_idea">Ідея дня</string>
+    <string name="home_badge_todays_idea">Ідея дня</string>
+    <string name="home_badge_zero_buy">Без покупок</string>
+    <string name="home_badge_saved">Заощаджує %1$s</string>
+    <string name="home_badge_active">Активно</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d річ</item>
+        <item quantity="few">%1$d речі</item>
+        <item quantity="many">%1$d речей</item>
+        <item quantity="other">%1$d речі</item>
+    </plurals>
+    <string name="home_make_this">Зробити це</string>
+    <string name="home_made_from">Зроблено з ваших речей</string>
+    <string name="home_see_all">Дивитися все</string>
+    <string name="home_continue">Продовжити</string>
+    <string name="home_join">Долучитися</string>
+    <string name="home_stat_items_saved">Врятовані речі</string>
+    <string name="home_stat_items_saved_sub">від смітника</string>
+    <string name="home_stat_projects">Зроблені проєкти</string>
+    <string name="home_stat_projects_sub">вашими руками</string>
+    <string name="home_stat_money">Заощаджено грошей</string>
+    <string name="home_stat_money_sub">на сьогодні</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Мої речі</string>
+    <string name="stuff_subtitle">Усе, що ви вже маєте</string>
+    <string name="stuff_your_items">Ваші речі</string>
+    <string name="stuff_sort_by">Сортування</string>
+    <string name="stuff_sort_recent">Нещодавно додані</string>
+    <string name="stuff_sort_most">Найбільше</string>
+    <string name="stuff_sort_alpha">Від А до Я</string>
+    <string name="stuff_stat_items">Речі</string>
+    <string name="stuff_stat_items_sub">усього</string>
+    <string name="stuff_stat_categories">Категорії</string>
+    <string name="stuff_stat_categories_sub">упорядковано</string>
+    <string name="stuff_stat_projects">Проєкти</string>
+    <string name="stuff_stat_projects_sub">можна зробити</string>
+    <string name="stuff_stat_waste">Сміття</string>
+    <string name="stuff_stat_waste_sub">можна уникнути</string>
+    <string name="stuff_add_more">Додайте ще речей</string>
+    <string name="stuff_add_more_body">Що більше речей ви додасте, то більше творчих ідей отримаєте.</string>
+    <string name="stuff_add_item">Додати річ</string>
+    <string name="stuff_empty_title">Тут поки що порожньо</string>
+    <string name="stuff_empty_body">Додайте те, що вже маєте: банки, коробки, старі футболки. Ніщо не залишає телефон.</string>
+    <string name="stuff_item_count">%1$d речей</string>
+    <string name="stuff_item_count_one">1 річ</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Усі</string>
+    <string name="cat_containers">Ємності</string>
+    <string name="cat_fabric">Тканина</string>
+    <string name="cat_paper_card">Папір і картон</string>
+    <string name="cat_plastic">Пластик</string>
+    <string name="cat_glass">Скло</string>
+    <string name="cat_wood">Дерево</string>
+    <string name="cat_misc">Різне</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Додати річ</string>
+    <string name="add_search">Пошук у списку</string>
+    <string name="add_quantity">Кількість</string>
+    <string name="add_photo">Додати фото</string>
+    <string name="add_photo_attached">Фото додано</string>
+    <string name="add_photo_failed">Не вдалося підготувати місце для фото.</string>
+    <string name="add_photo_no_camera">На цьому пристрої немає застосунку камери.</string>
+    <string name="add_pick_first">Спершу оберіть щось зі списку</string>
+    <string name="add_kind_title">На що це схоже?</string>
+    <string name="add_kind_hint">Оберіть найближчу річ, щоб ідеї могли її використати. Необов\'язково.</string>
+    <string name="stuff_needs_kind">Торкніться, щоб задати вид</string>
+    <string name="room_all">Уся оселя</string>
+    <string name="room_kitchen">Кухня</string>
+    <string name="room_living">Вітальня</string>
+    <string name="room_bedroom">Спальня</string>
+    <string name="room_bathroom">Ванна</string>
+    <string name="room_utility">Господарська</string>
+    <string name="room_outdoor">Надворі</string>
+    <string name="add_cta">Додати до моїх речей</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Поєднати мої речі</string>
+    <string name="combine_subtitle">Оберіть від 2 до 5 своїх речей</string>
+    <string name="combine_reset">Скинути</string>
+    <string name="combine_hero_title">Оберіть від 2 до 5 речей</string>
+    <string name="combine_hero_body">Покажемо, чим вони можуть стати</string>
+    <string name="combine_search">Пошук серед ваших речей</string>
+    <string name="combine_search_placeholder">Пошук серед ваших речей</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Обрані речі (%1$d)</string>
+    <string name="combine_select_hint">Оберіть щонайменше 2 речі</string>
+    <string name="combine_cta">Поєднати</string>
+    <string name="combine_cta_count">Поєднати (%1$d)</string>
+    <string name="combine_cta_sub">Знайти ідеї</string>
+    <string name="combine_mixing">Змішуємо ваші речі…</string>
+    <string name="combine_load_1">Перевіряємо понад 400 ідей</string>
+    <string name="combine_load_2">Звіряємо з тим, що ви маєте</string>
+    <string name="combine_load_3">Оцінюємо за матеріалом</string>
+    <string name="combine_load_4">Сортуємо за зусиллями</string>
+    <string name="combine_results">Результати</string>
+    <string name="combine_result_count">Ви можете зробити %1$d речей</string>
+    <string name="combine_result_count_one">Ви можете зробити 1 річ</string>
+    <string name="combine_filter_all">Усі</string>
+    <string name="combine_filter_easy">Легко</string>
+    <string name="combine_filter_quick">Менше 30 хв</string>
+    <string name="combine_filter_zero_buy">Безкоштовно</string>
+    <string name="combine_filter_low_budget">Малий бюджет</string>
+    <string name="combine_filter_home">Дім і зберігання</string>
+    <string name="combine_filter_garden">Сад</string>
+    <string name="combine_filter_complete">Більше нічого не треба</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">Використовує вашу %1$d річ</item>
+        <item quantity="few">Використовує всі %1$d речі</item>
+        <item quantity="many">Використовує всі %1$d речей</item>
+        <item quantity="other">Використовує всі %1$d речі</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Потрібна ще 1 річ</string>
+    <string name="combine_saves">Заощаджує близько %1$s</string>
+    <string name="combine_empty_title">З цього поєднання нічого цілісного не вийшло</string>
+    <string name="combine_almost_title">Майже — бракує однієї речі</string>
+    <string name="combine_almost_body">З цього набору нічого не виходить повністю, але цим бракує однієї речі.</string>
+    <string name="combine_empty_body">Приберіть одну річ або замініть щось нижче. Вихід є завжди.</string>
+    <string name="combine_needs_kind_title">Спершу — що це?</string>
+    <string name="combine_needs_kind_body">%1$s не вказано, на що вони схожі, тож жодна ідея їх не використає. Вкажіть — і вони почнуть підходити.</string>
+    <string name="combine_needs_kind_cta">Вказати, що це</string>
+    <string name="combine_change_items">Замінити речі</string>
+    <string name="combine_surprise">Здивуй мене</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Скануйте свої речі</string>
+    <string name="scan_on_device">На пристрої</string>
+    <string name="scan_body">Наведіть на полицю, шухляду чи купу. Назвемо те, що впізнаємо, і ніщо не залишить телефон.</string>
+    <string name="scan_results_title">Результати сканування</string>
+    <string name="scan_rescan">Сканувати знову</string>
+    <string name="scan_capture_failed">Не вдалося зробити фото. Спробуйте ще раз.</string>
+    <string name="scan_commit_failed">Не вдалося зберегти. Нічого не додано — спробуйте ще раз.</string>
+    <plurals name="scan_found">
+        <item quantity="one">Ми знайшли %1$d річ</item>
+        <item quantity="few">Ми знайшли %1$d речі</item>
+        <item quantity="many">Ми знайшли %1$d речей</item>
+        <item quantity="other">Ми знайшли %1$d речі</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d розпізнано й обрано. %2$d потребує назви — підтвердьте або перейменуйте нижче.</item>
+        <item quantity="few">%1$d розпізнано й обрано. %2$d потребують назви — підтвердьте або перейменуйте нижче.</item>
+        <item quantity="many">%1$d розпізнано й обрано. %2$d потребують назви — підтвердьте або перейменуйте нижче.</item>
+        <item quantity="other">%1$d розпізнано й обрано. %2$d потребують назви — підтвердьте або перейменуйте нижче.</item>
+    </plurals>
+    <string name="scan_detected">Знайдено на цьому фото</string>
+    <string name="scan_confidence">Впевненість %1$d%%</string>
+    <string name="scan_needs_name">Потрібна назва</string>
+    <string name="scan_in_your_items">Серед ваших речей</string>
+    <string name="scan_confirm_rename">Підтвердити або перейменувати</string>
+    <string name="scan_missed_title">Щось пропустили?</string>
+    <string name="scan_missed_body">Напишіть назву або зніміть окремо — додамо до цього ж сканування.</string>
+    <string name="scan_missed_hint">напр., коробка з-під печива</string>
+    <string name="scan_shoot_alone">Зняти окремо</string>
+    <string name="scan_best_match">Найкращий збіг цього сканування</string>
+    <plurals name="scan_commit">
+        <item quantity="one">Додати %1$d річ до моїх речей</item>
+        <item quantity="few">Додати %1$d речі до моїх речей</item>
+        <item quantity="many">Додати %1$d речей до моїх речей</item>
+        <item quantity="other">Додати %1$d речі до моїх речей</item>
+    </plurals>
+    <string name="scan_watch_video">Переглянути відео до цього сканування</string>
+    <string name="scan_watch_video_sub">Дізнайтеся, як ми розпізнали ці речі</string>
+    <string name="scan_privacy">Ваші дані приватні й залишаються на цьому пристрої.</string>
+    <string name="scan_nothing_title">Ми нічого не розпізнали</string>
+    <string name="scan_nothing_body">Спробуйте більше світла або по одному предмету. Додати за назвою можна завжди.</string>
+    <string name="scan_add_by_name">Додати за назвою</string>
+    <string name="scan_pick_from_gallery">Вибрати з галереї</string>
+    <string name="scan_photo_unreadable">Не вдалося прочитати це фото.</string>
+    <string name="scan_no_camera_banner">Речі можна додавати й за назвою.</string>
+    <string name="scan_low_light">Трохи темнувато — більше світла допоможе.</string>
+    <string name="scan_no_link_app">Жоден застосунок на пристрої не може відкривати посилання.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Час</string>
+    <string name="project_effort">Зусилля</string>
+    <string name="project_cost">Вартість</string>
+    <string name="project_free">Безкоштовно</string>
+    <string name="project_what_you_need">Що потрібно</string>
+    <string name="project_you_have_this">Це у вас є</string>
+    <string name="project_you_have_all">У вас є все</string>
+    <string name="project_also_needs">Потрібно ще: %1$s</string>
+    <string name="project_optional">Необовʼязково</string>
+    <string name="project_substitutes">Заміни</string>
+    <string name="project_steps">Кроки</string>
+    <string name="project_see_all_steps">Переглянути всі %1$d кроків</string>
+    <string name="project_start">Почати робити</string>
+    <string name="guide_step_of">Крок %1$d з %2$d</string>
+    <string name="guide_step">Крок %1$d</string>
+    <string name="guide_done">Крок виконано</string>
+    <string name="guide_back">Назад</string>
+    <string name="guide_next">Далі</string>
+    <string name="guide_finish">Завершити</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Ви це зробили</string>
+    <string name="complete_body">%1$s готово. Це %2$s заощаджено та %3$s повз смітник.</string>
+    <string name="complete_stat_project">Проєкт</string>
+    <string name="complete_stat_items">Врятовані речі</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Зберегти в мої роботи</string>
+    <string name="complete_share">Поділитися</string>
+    <string name="complete_home">На головну</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Огляд</string>
+    <string name="discover_subtitle">Знайдіть ідеї та проєкти, щоб узяти максимум із того, що вже маєте.</string>
+    <string name="discover_search">Пошук серед 400+ проєктів</string>
+    <string name="discover_browse">Переглянути</string>
+    <string name="discover_collections">Добірки</string>
+    <string name="discover_view_all">Дивитися все</string>
+    <string name="discover_project_count">%1$d проєктів</string>
+    <string name="discover_cat_storage">Зберігання та лад</string>
+    <string name="discover_cat_garden">Сад і рослини</string>
+    <string name="discover_cat_kids">Діти й канікули</string>
+    <string name="discover_cat_lighting">Освітлення</string>
+    <string name="discover_cat_gifts">Подарунки</string>
+    <string name="discover_cat_repair">Полагодити, а не купити</string>
+    <string name="discover_empty_title">Нічого не знайдено</string>
+    <string name="discover_empty_body">Спробуйте інше слово або відкрийте категорію нижче.</string>
+    <string name="discover_all">Усі проєкти</string>
+    <string name="discover_popular">Популярні проєкти</string>
+    <string name="discover_zero_buy">Режим без покупок</string>
+    <string name="discover_quick">Ідеї на 5 хвилин</string>
+    <string name="discover_results">%1$d результатів</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">Замість %1$s</string>
+    <string name="project_tip">Порада</string>
+    <string name="project_you_need_count">%1$d з %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Вийти з інструкції</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Режим без покупок</string>
+    <string name="zero_buy_subtitle">Речі, які зазвичай купують, і що можна зробити замість цього.</string>
+    <string name="zero_buy_toggle_on">Combine пропонує лише проєкти, які нічого не коштують.</string>
+    <string name="zero_buy_toggle_off">Увімкніть, щоб у Combine лишилися лише безкоштовні проєкти.</string>
+    <string name="zero_buy_turn_off">Вимкнути</string>
+    <string name="zero_buy_make_instead">Зробити замість покупки</string>
+    <string name="zero_buy_avoided">Ви уникли %1$d покупок</string>
+    <string name="oneobject_pick">Оберіть річ</string>
+    <string name="oneobject_pick_body">Оберіть щось своє, і ми покажемо всі способи це використати знову.</string>
+    <string name="throwit_pick_body">Оберіть те, що збиралися викинути.</string>
+    <string name="throwit_empty_title">Поки нічого не обрано</string>
+    <string name="throwit_empty_body">Торкніться однієї зі своїх речей вище або скористайтеся фото — ми скажемо, чи варто її залишати.</string>
+    <string name="throwit_uses">Чим це ще може стати</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Тут поки що порожньо</string>
+    <string name="empty_no_projects_body">Додайте кілька речей — заповниться швидко.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Обрано</string>
+    <string name="privacy_policy_body">Use What You Have нічого не збирає.\n\nЖодного акаунта, входу чи аналітики. У застосунку немає навіть дозволу INTERNET, тож він не зміг би нічого нікуди надіслати, навіть якби хотів.\n\nУсе, що ви додаєте — ваші речі, фотографії, роботи, виклики й налаштування — залишається лише на цьому пристрої, у приватному сховищі застосунку. Це виключено і з хмарної резервної копії, і з перенесення між пристроями.\n\nКамера: за бажанням. Зроблені фото залишаються у приватному сховищі застосунку й ніколи не вивантажуються. Розпізнавання повністю відбувається на вашому пристрої, вбудованою в застосунок моделлю.\n\nСповіщення: за бажанням. Ідея дня обирається на вашому пристрої з проєктів, вбудованих у застосунок.\n\nЩось залишає застосунок лише тоді, коли ви самі натискаєте посилання або кнопку «Поділитися», і тоді це передається обраному вами застосунку.\n\nУ налаштуваннях можна вивантажити все у файл JSON або все видалити. Видалення застосунку теж стирає все.</string>
+    <string name="licenses_body">Застосунок побудовано на програмах з відкритим кодом, усі під вільними ліцензіями.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose і Material 3\n• Google ML Kit — Object Detection та Image Labeling (вбудовані моделі)\n• Kotlin і стандартна бібліотека Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, автор Rasmus Andersson\n• Manrope, автор Mikhail Sharanda\n\nУ застосунку ніде не використано платних бібліотек, шрифтів, піктограм чи ілюстрацій. Кожну піктограму намальовано векторно всередині застосунку; кожну ілюстрацію створює код.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Мої роботи</string>
+    <string name="creations_delete">Видалити</string>
+    <string name="creations_delete_title">Видалити цю роботу?</string>
+    <string name="creations_delete_body">«%1$s» та її поступ буде видалено. Сам проєкт залишиться в Огляді.</string>
+    <string name="creations_in_progress">У процесі</string>
+    <string name="creations_completed">Завершено</string>
+    <string name="creations_empty_title">Поки нічого не зроблено</string>
+    <string name="creations_empty_body">Почніть із чогось невеликого.</string>
+    <string name="favorites_title">Обране</string>
+    <string name="favorites_empty_title">Поки нічого не збережено</string>
+    <string name="favorites_empty_body">Натисніть закладку на будь-якому проєкті — він залишиться тут.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d днів поспіль 🔥</string>
+    <string name="challenges_streak_sub">Так тримати, у вас чудово виходить</string>
+    <string name="challenges_history">Історія серії</string>
+    <string name="challenges_day_of">День %1$d з %2$d</string>
+    <string name="challenges_on_fire">Ви на підйомі 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">Ще %1$d днів до значка чемпіона %2$d днів</string>
+    <string name="challenges_unlock_done">Ви отримали значок чемпіона %1$d днів</string>
+    <string name="cd_challenges_trophy">Золотий кубок</string>
+    <string name="challenges_stat_avoided">Уникнуто покупок</string>
+    <string name="challenges_stat_kept">Заощаджено грошей</string>
+    <string name="challenges_stat_waste">Уникнуто сміття</string>
+    <string name="challenges_seven_day">Ваша серія за 7 днів</string>
+    <string name="challenges_legend_done">Виконано</string>
+    <string name="challenges_legend_missed">Пропущено</string>
+    <string name="cd_week_done">%1$s, виконано</string>
+    <string name="cd_week_today">%1$s, сьогодні</string>
+    <string name="cd_week_missed">%1$s, пропущено</string>
+    <string name="cd_week_upcoming">%1$s, ще попереду</string>
+    <string name="challenges_completed">Виконано</string>
+    <string name="challenges_missed">Пропущено</string>
+    <string name="challenges_title">Виклики</string>
+    <string name="challenges_state_active">Активно</string>
+    <string name="challenges_state_new">Нове</string>
+    <string name="challenges_state_done">Виконано</string>
+    <string name="challenges_tasks">%1$d / %2$d завдань</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дні</item>
+        <item quantity="many">%1$d днів</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <string name="challenges_achievements">Досягнення</string>
+    <string name="challenges_unlocked">Відкрито</string>
+    <string name="challenges_locked">Закрито</string>
+    <string name="challenges_daily_tip">Порада дня</string>
+    <string name="challenges_daily_tip_body">Маленькі кроки сьогодні роблять завтра кращим.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">Врятовано речей: %1$d</string>
+    <string name="impact_since">від смітника з %1$s</string>
+    <string name="impact_stat_reused">Використано знову</string>
+    <string name="impact_stat_completed">Завершених проєктів</string>
+    <string name="impact_stat_money">Заощаджено грошей</string>
+    <string name="impact_stat_waste">Уникнуто сміття</string>
+    <string name="impact_last_six">Останні шість місяців</string>
+    <string name="impact_by_material">За матеріалом</string>
+    <string name="impact_footnote">Оцінки на основі ваших збережених проєктів. Нічого не вивантажується.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Без акаунта · Повністю офлайн</string>
+    <string name="profile_maker_since">Майструє з %1$s</string>
+    <string name="profile_reminders_off">Нагадування вимкнені</string>
+    <string name="profile_reminders_off_body">Ви не отримуватимете нагадувань</string>
+    <string name="profile_turn_on">Увімкнути</string>
+    <string name="profile_stat_made">Зроблено</string>
+    <string name="profile_stat_made_sub">створених проєктів</string>
+    <string name="profile_stat_saved">Збережено</string>
+    <string name="profile_stat_saved_sub">збережених ідей</string>
+    <string name="profile_stat_streak">Серія</string>
+    <string name="profile_stat_streak_sub">продовжуйте</string>
+    <string name="settings_preferences">Налаштування</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_light">Світла</string>
+    <string name="settings_theme_dark">Темна</string>
+    <string name="settings_theme_system">Системна</string>
+    <string name="settings_language">Мова</string>
+    <string name="language_welcome">Вітаємо!</string>
+    <string name="language_subtitle">Оберіть мову й починайте створювати більше з того, що вже маєте.</string>
+    <string name="language_default">За умовчанням</string>
+    <string name="language_continue">Продовжити</string>
+    <string name="cd_language_hero">Кошик із хатніми речами поруч із глобусом і привітаннями кількома мовами</string>
+    <string name="settings_units">Одиниці</string>
+    <string name="settings_currency">Валюта</string>
+    <string name="settings_reminders">Нагадування</string>
+    <string name="settings_daily_idea">Ідея дня</string>
+    <string name="settings_reminder_on">Увімкнено, %1$s</string>
+    <string name="settings_reminder_off">Вимкнено</string>
+    <string name="settings_reminder_blocked">Заблоковано</string>
+    <string name="settings_my_data">Мої дані</string>
+    <string name="settings_export">Вивантажити мої дані</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Не вдалося записати файл вивантаження.</string>
+    <string name="complete_share_text">Я зробив %1$s лише зі своїх речей — без нових матеріалів.</string>
+    <string name="settings_clear_items">Видалити мої речі</string>
+    <string name="settings_reset">Скинути все</string>
+    <string name="settings_about">Про застосунок</string>
+    <string name="settings_privacy">Політика конфіденційності</string>
+    <string name="settings_licenses">Ліцензії відкритого коду</string>
+    <string name="settings_version">Версія</string>
+    <string name="settings_privacy_statement">Застосунок працює повністю офлайн. Без акаунта, без стеження, без збору даних. Усе залишається на цьому пристрої.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Здивуй мене ✨</string>
+    <string name="surprise_subtitle">Оберемо щось творче з ваших речей</string>
+    <string name="surprise_how">Як це працює</string>
+    <string name="surprise_heading">Ось ваш сюрприз</string>
+    <string name="surprise_sub">Ми знайшли чудову ідею з того, що ви вже маєте.</string>
+    <string name="surprise_great_match">Чудовий збіг</string>
+    <string name="surprise_eco">Добре для дому й для планети</string>
+    <string name="surprise_saves">Заощаджує %1$s</string>
+    <string name="surprise_needs">Можна зробити з цього</string>
+    <string name="surprise_why">Чому саме це?</string>
+    <string name="surprise_why_body">Ці речі у вас уже є, і вони чудово поєднуються.</string>
+    <string name="surprise_shuffle">Обрати ще раз</string>
+    <string name="surprise_open">Відкрити проєкт</string>
+    <string name="surprise_footer">100%% сюрприз. 100%% із ваших речей.</string>
+    <string name="whatif_title">А що як</string>
+    <string name="whatif_subtitle">Пробуйте кумедні поєднання й знаходьте нові ідеї</string>
+    <string name="whatif_prompt_lead">А що як</string>
+    <string name="whatif_prompt_combine">поєднати</string>
+    <string name="whatif_prompt_and">і</string>
+    <string name="whatif_lets_see">Погляньмо, що вийде</string>
+    <string name="whatif_your_items">Ваші речі</string>
+    <string name="whatif_scenarios">Спробуйте інші сценарії</string>
+    <string name="whatif_ideas">Що можна зробити</string>
+    <string name="whatif_wild">Смілива ідея</string>
+    <string name="whatif_feasibility">Здійсненність</string>
+    <string name="whatif_why_works">Чому це спрацює</string>
+    <string name="whatif_more">Ще ідеї</string>
+    <string name="oneobject_title">Одна річ, багато життів</string>
+    <string name="oneobject_subtitle">Дізнайтеся, скількома способами може стати в пригоді одна річ.</string>
+    <string name="oneobject_selected">Обрана річ</string>
+    <string name="oneobject_lives">Знайдено життів: %1$d</string>
+    <string name="oneobject_another_title">Маєте іншу ідею?</string>
+    <string name="oneobject_another_body">Із цією річчю ви можете вигадати і щось своє.</string>
+    <string name="throwit_title">Перш ніж викинути</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Не викидайте — %1$d застосування</item>
+        <item quantity="few">Не викидайте — %1$d застосування</item>
+        <item quantity="many">Не викидайте — %1$d застосувань</item>
+        <item quantity="other">Не викидайте — %1$d застосування</item>
+    </plurals>
+    <string name="throwit_recycle">Здайте на перероблення правильно</string>
+    <string name="throwit_recycle_body">Жоден проєкт не використовує це. Викиньте у правильний контейнер і спробуйте щось інше вгорі.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Додати фото вашої речі?</string>
+    <string name="dialog_camera_body">Фото залишаються на вашому пристрої. Ми нічого не вивантажуємо.</string>
+    <string name="dialog_camera_allow">Увімкнути камеру</string>
+    <string name="dialog_camera_skip">Пропустити</string>
+    <string name="dialog_camera_blocked">Речі можна додавати й без фото.</string>
+    <string name="dialog_open_settings">Відкрити налаштування</string>
+    <string name="dialog_how_title">Як це працює</string>
+    <string name="dialog_how_body">Ми читаємо ваш список речей, оцінюємо кожен проєкт за тим, скільки для нього у вас уже є, і обираємо один із найкращих. Без інтернету й без акаунта — увесь список усередині застосунку.</string>
+    <string name="dialog_got_it">Зрозуміло</string>
+    <string name="dialog_exit_title">Уже йдете?</string>
+    <string name="dialog_exit_body">На вас чекають %1$d незавершених ідей.</string>
+    <string name="dialog_stay">Залишитися</string>
+    <string name="dialog_exit">Вийти</string>
+    <string name="dialog_leave_guide_title">Вийти з цієї інструкції?</string>
+    <string name="dialog_leave_guide_body">Ваш поступ збережено.</string>
+    <string name="dialog_keep_making">Продовжити</string>
+    <string name="dialog_leave">Вийти</string>
+    <string name="dialog_keep_everything">Залишити все</string>
+    <string name="dialog_type_to_confirm">Введіть «%1$s», щоб підтвердити</string>
+    <string name="dialog_clear_items_title">Видалити мої речі?</string>
+    <string name="dialog_clear_items_body">Це видалить усі речі та сканування. Ваші роботи й виклики залишаться.</string>
+    <string name="dialog_reset_title">Скинути все?</string>
+    <string name="dialog_reset_body">Це видалить усі речі, роботи, виклики й налаштування на цьому пристрої. Скасувати неможливо.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Легко</string>
+    <string name="difficulty_medium">Середньо</string>
+    <string name="difficulty_hard">Складно</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">хв</string>
+    <string name="unit_hours">год</string>
+    <string name="units_metric">Метричні</string>
+    <string name="units_imperial">Імперські</string>
+
+    <!-- Generic -->
+    <string name="action_back">Назад</string>
+    <string name="action_close">Закрити</string>
+    <string name="action_search">Пошук</string>
+    <string name="action_sort">Сортування</string>
+    <string name="action_filter">Фільтр</string>
+    <string name="action_share">Поділитися</string>
+    <string name="action_delete">Видалити</string>
+    <string name="action_edit">Змінити</string>
+    <string name="action_retry">Спробувати ще</string>
+    <string name="action_bookmark">Закладка</string>
+    <string name="action_save">Зберегти</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="profile_rename">Змініть своє імʼя</string>
+    <string name="profile_rename_body">Лише для привітання. Залишається на цьому пристрої.</string>
+    <string name="profile_rename_placeholder">Ваше імʼя</string>
+    <string name="action_favorite_add">До обраного</string>
+    <string name="action_favorite_remove">Прибрати з обраного</string>
+    <string name="action_scan">Сканувати</string>
+    <string name="action_add">Додати</string>
+    <string name="action_remove">Прибрати</string>
+    <string name="action_more">Більше опцій</string>
+    <string name="action_increase">Більше</string>
+    <string name="action_decrease">Менше</string>
+    <string name="error_generic_title">Щось пішло не так</string>
+    <string name="share_app">Поділитися застосунком</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, обрано, %2$d з %3$d</string>
+    <string name="cd_not_selected">%1$s, не обрано</string>
+    <string name="cd_splash_shelf">Полиця з рослиною, скляною банкою, книжками та складеною тканиною</string>
+    <string name="cd_onb_1">Скляна банка зі згорнутою тканиною поруч із рослиною в горщику</string>
+    <string name="cd_onb_2">Ящик із рослиною, складеним пледом, мотузкою та банкою</string>
+    <string name="cd_onb_3">Стіл із лампою, рослиною, банкою з гірляндою та дошкою для нотаток</string>
+    <string name="cd_notif_box">Коробка з рослиною, банкою, складеною джинсовою тканиною та глиняним горщиком, із написом «Мої речі»</string>
+    <string name="cd_home_basket">Кошик із матеріалами для рукоділля</string>
+    <string name="cd_scan_photo">Щойно зроблене фото</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">Серія %1$d день. Відкриває виклики.</item>
+        <item quantity="few">Серія %1$d дні. Відкриває виклики.</item>
+        <item quantity="many">Серія %1$d днів. Відкриває виклики.</item>
+        <item quantity="other">Серія %1$d дня. Відкриває виклики.</item>
+    </plurals>
+
+</resources>

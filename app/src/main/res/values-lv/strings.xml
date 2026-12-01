@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Latvian. Plurals carry the zero/one/other set Latvian needs (11–19 and anything ending in
+  0 take the "zero" form).
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Mazi soļi. Liela ietekme.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Tev ir vairāk, nekā šķiet</string>
+    <string name="onb_1_body">Pudeles, burkas, kastes, vecas drēbes — izejviela, nevis atkritumi.</string>
+    <string name="onb_2_title">Apvieno savas lietas, radi jaunus pielietojumus</string>
+    <string name="onb_2_body">Atklāj radošus veidus, kā izmantot to, kas jau ir.</string>
+    <string name="onb_3_title">Seko līdzi. Pilnveidojies. Ietekmē.</string>
+    <string name="onb_3_body">Seko savam progresam, pieņem izaicinājumus un maini kaut ko katru dienu.</string>
+    <string name="onb_skip">Izlaist</string>
+    <string name="onb_next">Tālāk</string>
+    <string name="onb_start">Sākt darināt</string>
+    <string name="onb_page_indicator">%1$d. lapa no %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Vai vēlies atgādinājumu?</string>
+    <string name="notif_title_highlight">atgādinājumu</string>
+    <string name="notif_body">Sūtīsim vienu radošu ideju dienā. Bez surogātpasta, bez konta, un neviens dats neatstāj tavu tālruni.</string>
+    <string name="notif_benefit_daily">Radoša ideja katru dienu</string>
+    <string name="notif_benefit_challenge">Atgādinājums izaicinājuma dienā</string>
+    <string name="notif_benefit_projects">Jauni projekti tavām lietām</string>
+    <string name="notif_allow">Ieslēgt paziņojumus</string>
+    <string name="notif_allow_pre33">Ieslēgt atgādinājumus</string>
+    <string name="notif_not_now">Ne tagad</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Sākums</string>
+    <string name="combine_tab">Apvienot</string>
+    <string name="profile_tab">Profils</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Labrīt, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Labdien, %1$s 👋</string>
+    <string name="home_greeting_evening">Labvakar, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="zero">Tev ir %1$d lietu, ko izmantot</item>
+        <item quantity="one">Tev ir %1$d lieta, ko izmantot</item>
+        <item quantity="other">Tev ir %1$d lietas, ko izmantot</item>
+    </plurals>
+    <string name="home_streak_unit">dienas pēc kārtas</string>
+    <string name="home_hero_title">Ko es šodien varu izgatavot?</string>
+    <string name="home_hero_body">Izvēlies savas lietas un saņem īstas idejas</string>
+    <string name="home_hero_cta">Apvienot manas lietas</string>
+    <string name="home_badge_ideas">Gudras idejas</string>
+    <string name="home_badge_save">Ietaupi naudu</string>
+    <string name="home_badge_love">Novērtē to, kas ir</string>
+    <string name="home_badge_ideas_sub">Radoši un praktiski</string>
+    <string name="home_badge_save_sub">Izmanto to, kas jau ir</string>
+    <string name="home_badge_love_sub">Ilgtspējīgi un jēgpilni</string>
+    <string name="home_pairs_title">Divas lietas, viena ideja</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Ātrie režīmi</string>
+    <string name="home_mode_surprise">Pārsteidz mani</string>
+    <string name="home_mode_surprise_sub">Izvēlēšos tavā vietā</string>
+    <string name="home_mode_zero_buy">Nulles pirkumu režīms</string>
+    <string name="home_mode_zero_buy_sub">Izgatavo no tā, kas ir</string>
+    <string name="home_mode_one_object">Viena lieta, daudzas dzīves</string>
+    <string name="home_mode_one_object_sub">Atklāj citus pielietojumus</string>
+    <string name="home_mode_what_if">Kas būtu, ja?</string>
+    <string name="home_mode_what_if_sub">Izmēģini negaidītu apvienojumu</string>
+    <string name="home_add_item">Pievienot lietu</string>
+    <string name="home_add_item_sub">Kamera, galerija vai ievadi pats</string>
+    <string name="home_throw_title">Pirms izmet</string>
+    <string name="home_throw_body">Pārbaudi vienu lietu, pirms tā nonāk atkritumos.</string>
+    <string name="home_throw_cta">Pārbaudīt lietu</string>
+    <string name="scan_body_single">Atstāj kadrā tikai vienu priekšmetu. Saglabāsim to tikai tad, ja būsim pārliecināti.</string>
+    <string name="scan_missed_matches">No tava saraksta</string>
+    <string name="home_throw_slot">Lietu kaste</string>
+    <string name="home_throw_browse">Vai pārlūkot failus</string>
+    <string name="throwit_photo_reading">Nolasām tavu fotoattēlu…</string>
+    <string name="throwit_photo_unknown">Neizdevās to atpazīt. Izvēlies no savām lietām zemāk.</string>
+    <string name="cd_throwit_photo">Tavs izvēlētais fotoattēls</string>
+    <string name="home_todays_idea">Šodienas ideja</string>
+    <string name="home_badge_todays_idea">Šodienas ideja</string>
+    <string name="home_badge_zero_buy">Nulles pirkumi</string>
+    <string name="home_badge_saved">Ietaupa %1$s</string>
+    <string name="home_badge_active">Aktīvs</string>
+    <plurals name="home_item_count">
+        <item quantity="zero">%1$d lietu</item>
+        <item quantity="one">%1$d lieta</item>
+        <item quantity="other">%1$d lietas</item>
+    </plurals>
+    <string name="home_make_this">Izgatavot šo</string>
+    <string name="home_made_from">Darināts no tavām lietām</string>
+    <string name="home_see_all">Skatīt visu</string>
+    <string name="home_continue">Turpināt</string>
+    <string name="home_join">Pievienoties</string>
+    <string name="home_stat_items_saved">Izglābtās lietas</string>
+    <string name="home_stat_items_saved_sub">no atkritumiem</string>
+    <string name="home_stat_projects">Pabeigtie projekti</string>
+    <string name="home_stat_projects_sub">tavi darinājumi</string>
+    <string name="home_stat_money">Ietaupītā nauda</string>
+    <string name="home_stat_money_sub">līdz šim</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Manas lietas</string>
+    <string name="stuff_subtitle">Viss, kas tev jau ir</string>
+    <string name="stuff_your_items">Tavas lietas</string>
+    <string name="stuff_sort_by">Kārtot</string>
+    <string name="stuff_sort_recent">Nesen pievienotās</string>
+    <string name="stuff_sort_most">Visvairāk</string>
+    <string name="stuff_sort_alpha">No A līdz Z</string>
+    <string name="stuff_stat_items">Lietas</string>
+    <string name="stuff_stat_items_sub">kopā</string>
+    <string name="stuff_stat_categories">Kategorijas</string>
+    <string name="stuff_stat_categories_sub">sakārtotas</string>
+    <string name="stuff_stat_projects">Projekti</string>
+    <string name="stuff_stat_projects_sub">vari izgatavot</string>
+    <string name="stuff_stat_waste">Atkritumi</string>
+    <string name="stuff_stat_waste_sub">var izvairīties</string>
+    <string name="stuff_add_more">Pievieno vairāk lietu</string>
+    <string name="stuff_add_more_body">Jo vairāk lietu pievienosi, jo vairāk radošu ideju saņemsi.</string>
+    <string name="stuff_add_item">Pievienot lietu</string>
+    <string name="stuff_empty_title">Te vēl nekā nav</string>
+    <string name="stuff_empty_body">Pievieno to, kas tev jau ir: burkas, kastes, vecus kreklus. Nekas neatstāj tavu tālruni.</string>
+    <string name="stuff_item_count">%1$d lietas</string>
+    <string name="stuff_item_count_one">1 lieta</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Visas</string>
+    <string name="cat_containers">Trauki</string>
+    <string name="cat_fabric">Audums</string>
+    <string name="cat_paper_card">Papīrs un kartons</string>
+    <string name="cat_plastic">Plastmasa</string>
+    <string name="cat_glass">Stikls</string>
+    <string name="cat_wood">Koks</string>
+    <string name="cat_misc">Dažādi</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Pievienot lietu</string>
+    <string name="add_search">Meklēt sarakstā</string>
+    <string name="add_quantity">Daudzums</string>
+    <string name="add_photo">Pievienot fotoattēlu</string>
+    <string name="add_photo_attached">Fotoattēls pievienots</string>
+    <string name="add_photo_failed">Neizdevās sagatavot vietu fotoattēlam.</string>
+    <string name="add_photo_no_camera">Šajā ierīcē nav kameras lietotnes.</string>
+    <string name="add_pick_first">Vispirms izvēlies kaut ko no saraksta</string>
+    <string name="add_kind_title">Kam tas līdzinās?</string>
+    <string name="add_kind_hint">Izvēlies tuvāko lietu, lai idejas to var izmantot. Neobligāti.</string>
+    <string name="stuff_needs_kind">Pieskaries, lai norādītu veidu</string>
+    <string name="room_all">Visa māja</string>
+    <string name="room_kitchen">Virtuve</string>
+    <string name="room_living">Viesistaba</string>
+    <string name="room_bedroom">Guļamistaba</string>
+    <string name="room_bathroom">Vannasistaba</string>
+    <string name="room_utility">Saimniecības telpa</string>
+    <string name="room_outdoor">Ārā</string>
+    <string name="add_cta">Pievienot manām lietām</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Apvienot manas lietas</string>
+    <string name="combine_subtitle">Izvēlies 2 līdz 5 savas lietas</string>
+    <string name="combine_reset">Atiestatīt</string>
+    <string name="combine_hero_title">Izvēlies 2 līdz 5 lietas</string>
+    <string name="combine_hero_body">Parādīsim, par ko tās var kļūt</string>
+    <string name="combine_search">Meklēt savās lietās</string>
+    <string name="combine_search_placeholder">Meklēt savās lietās</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Izvēlētās lietas (%1$d)</string>
+    <string name="combine_select_hint">Izvēlies vismaz 2 lietas</string>
+    <string name="combine_cta">Apvienot</string>
+    <string name="combine_cta_count">Apvienot (%1$d)</string>
+    <string name="combine_cta_sub">Atrast idejas</string>
+    <string name="combine_mixing">Sajaucam tavas lietas…</string>
+    <string name="combine_load_1">Pārbaudām vairāk nekā 400 ideju</string>
+    <string name="combine_load_2">Salīdzinām ar to, kas tev ir</string>
+    <string name="combine_load_3">Vērtējam pēc materiāla</string>
+    <string name="combine_load_4">Kārtojam pēc darba apjoma</string>
+    <string name="combine_results">Rezultāti</string>
+    <string name="combine_result_count">Vari izgatavot %1$d lietas</string>
+    <string name="combine_result_count_one">Vari izgatavot 1 lietu</string>
+    <string name="combine_filter_all">Visas</string>
+    <string name="combine_filter_easy">Viegli</string>
+    <string name="combine_filter_quick">Mazāk par 30 min</string>
+    <string name="combine_filter_zero_buy">Bez maksas</string>
+    <string name="combine_filter_low_budget">Mazs budžets</string>
+    <string name="combine_filter_home">Māja un uzglabāšana</string>
+    <string name="combine_filter_garden">Dārzs</string>
+    <string name="combine_filter_complete">Nekas cits nav vajadzīgs</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="zero">Izmanto visas %1$d lietas</item>
+        <item quantity="one">Izmanto tavu %1$d lietu</item>
+        <item quantity="other">Izmanto visas %1$d lietas</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Vajag vēl 1 lietu</string>
+    <string name="combine_saves">Ietaupa aptuveni %1$s</string>
+    <string name="combine_empty_title">No šī apvienojuma nekas noturīgs nesanāca</string>
+    <string name="combine_almost_title">Gandrīz — trūkst vienas lietas</string>
+    <string name="combine_almost_body">No šī maisījuma nekas nav pabeidzams, bet šie ir vienu lietu attālumā.</string>
+    <string name="combine_empty_body">Noņem vienu lietu vai nomaini kaut ko zemāk. Ceļš vienmēr atrodas.</string>
+    <string name="combine_needs_kind_title">Vispirms — kas tās ir?</string>
+    <string name="combine_needs_kind_body">%1$s nav norādīts, kam tās līdzinās, tāpēc neviena ideja tās nevar izmantot. Norādi, un tās sāks atbilst.</string>
+    <string name="combine_needs_kind_cta">Norādi, kas tās ir</string>
+    <string name="combine_change_items">Mainīt lietas</string>
+    <string name="combine_surprise">Pārsteidz mani</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Skenē savas lietas</string>
+    <string name="scan_on_device">Ierīcē</string>
+    <string name="scan_body">Pavērs uz plauktu, atvilktni vai kaudzi. Nosauksim to, ko atpazīsim, un nekas neatstāj tavu tālruni.</string>
+    <string name="scan_results_title">Skenēšanas rezultāti</string>
+    <string name="scan_rescan">Skenēt vēlreiz</string>
+    <string name="scan_capture_failed">Neizdevās uzņemt fotoattēlu. Mēģini vēlreiz.</string>
+    <string name="scan_commit_failed">Neizdevās saglabāt. Nekas netika pievienots — mēģini vēlreiz.</string>
+    <plurals name="scan_found">
+        <item quantity="zero">Atradām %1$d lietu</item>
+        <item quantity="one">Atradām %1$d lietu</item>
+        <item quantity="other">Atradām %1$d lietas</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="zero">%1$d atpazītas un izvēlētas. %2$d vajadzīgs nosaukums — apstiprini vai pārdēvē zemāk.</item>
+        <item quantity="one">%1$d atpazītas un izvēlētas. %2$d vajadzīgs nosaukums — apstiprini vai pārdēvē zemāk.</item>
+        <item quantity="other">%1$d atpazītas un izvēlētas. %2$d vajadzīgi nosaukumi — apstiprini vai pārdēvē zemāk.</item>
+    </plurals>
+    <string name="scan_detected">Atrasts šajā fotoattēlā</string>
+    <string name="scan_confidence">%1$d%% pārliecība</string>
+    <string name="scan_needs_name">Vajadzīgs nosaukums</string>
+    <string name="scan_in_your_items">Tavās lietās</string>
+    <string name="scan_confirm_rename">Apstiprināt vai pārdēvēt</string>
+    <string name="scan_missed_title">Vai kaut ko palaidām garām?</string>
+    <string name="scan_missed_body">Ieraksti nosaukumu vai nofotografē atsevišķi — pievienosim šai pašai skenēšanai.</string>
+    <string name="scan_missed_hint">piem., cepumu kārba</string>
+    <string name="scan_shoot_alone">Nofotografēt atsevišķi</string>
+    <string name="scan_best_match">Labākā šīs skenēšanas atbilstība</string>
+    <plurals name="scan_commit">
+        <item quantity="zero">Pievienot %1$d lietu manām lietām</item>
+        <item quantity="one">Pievienot %1$d lietu manām lietām</item>
+        <item quantity="other">Pievienot %1$d lietas manām lietām</item>
+    </plurals>
+    <string name="scan_watch_video">Skatīties video par šo skenēšanu</string>
+    <string name="scan_watch_video_sub">Uzzini, kā mēs atpazinām šīs lietas</string>
+    <string name="scan_privacy">Tavi dati ir privāti un paliek šajā ierīcē.</string>
+    <string name="scan_nothing_title">Neko neatpazinām</string>
+    <string name="scan_nothing_body">Pamēģini ar vairāk gaismas vai pa vienam priekšmetam. Pievienot pēc nosaukuma var vienmēr.</string>
+    <string name="scan_add_by_name">Pievienot pēc nosaukuma</string>
+    <string name="scan_pick_from_gallery">Izvēlēties no galerijas</string>
+    <string name="scan_photo_unreadable">Šo fotoattēlu neizdevās nolasīt.</string>
+    <string name="scan_no_camera_banner">Lietas vari pievienot arī pēc nosaukuma.</string>
+    <string name="scan_low_light">Ir mazliet tumšs — vairāk gaismas palīdzētu.</string>
+    <string name="scan_no_link_app">Neviena lietotne šajā ierīcē nevar atvērt saites.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Laiks</string>
+    <string name="project_effort">Piepūle</string>
+    <string name="project_cost">Izmaksas</string>
+    <string name="project_free">Bez maksas</string>
+    <string name="project_what_you_need">Kas nepieciešams</string>
+    <string name="project_you_have_this">Tas tev ir</string>
+    <string name="project_you_have_all">Tev ir viss</string>
+    <string name="project_also_needs">Vajag arī: %1$s</string>
+    <string name="project_optional">Pēc izvēles</string>
+    <string name="project_substitutes">Aizstājēji</string>
+    <string name="project_steps">Soļi</string>
+    <string name="project_see_all_steps">Skatīt visus %1$d soļus</string>
+    <string name="project_start">Sākt darināt</string>
+    <string name="guide_step_of">%1$d. solis no %2$d</string>
+    <string name="guide_step">%1$d. solis</string>
+    <string name="guide_done">Solis pabeigts</string>
+    <string name="guide_back">Atpakaļ</string>
+    <string name="guide_next">Tālāk</string>
+    <string name="guide_finish">Pabeigt</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Tev izdevās</string>
+    <string name="complete_body">%1$s ir gatavs. Tie ir %2$s ietaupīti un %3$s ārpus atkritumiem.</string>
+    <string name="complete_stat_project">Projekts</string>
+    <string name="complete_stat_items">Izglābtās lietas</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Saglabāt manos darinājumos</string>
+    <string name="complete_share">Kopīgot</string>
+    <string name="complete_home">Atpakaļ uz sākumu</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Atklāj</string>
+    <string name="discover_subtitle">Atrodi idejas un projektus, lai gūtu maksimumu no tā, kas jau ir.</string>
+    <string name="discover_search">Meklē vairāk nekā 400 projektos</string>
+    <string name="discover_browse">Pārlūkot</string>
+    <string name="discover_collections">Kolekcijas</string>
+    <string name="discover_view_all">Skatīt visu</string>
+    <string name="discover_project_count">%1$d projekti</string>
+    <string name="discover_cat_storage">Glabāšana un kārtība</string>
+    <string name="discover_cat_garden">Dārzs un augi</string>
+    <string name="discover_cat_kids">Bērni un brīvdienas</string>
+    <string name="discover_cat_lighting">Apgaismojums</string>
+    <string name="discover_cat_gifts">Dāvanas</string>
+    <string name="discover_cat_repair">Salabo, nevis pērc</string>
+    <string name="discover_empty_title">Nekas nav atrasts</string>
+    <string name="discover_empty_body">Pamēģini citu vārdu vai pārlūko kategoriju zemāk.</string>
+    <string name="discover_all">Visi projekti</string>
+    <string name="discover_popular">Populāri projekti</string>
+    <string name="discover_zero_buy">Nulles pirkumu režīms</string>
+    <string name="discover_quick">5 minūšu idejas</string>
+    <string name="discover_results">%1$d rezultāti</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">%1$s vietā</string>
+    <string name="project_tip">Padoms</string>
+    <string name="project_you_need_count">%1$d no %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Pamest pamācību</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Nulles pirkumu režīms</string>
+    <string name="zero_buy_subtitle">Lietas, ko cilvēki parasti pērk, un ko tu vari izgatavot to vietā.</string>
+    <string name="zero_buy_toggle_on">Combine iesaka tikai projektus, kas neko nemaksā.</string>
+    <string name="zero_buy_toggle_off">Ieslēdz, lai Combine rādītu tikai bezmaksas projektus.</string>
+    <string name="zero_buy_turn_off">Izslēgt</string>
+    <string name="zero_buy_make_instead">Izgatavo pats</string>
+    <string name="zero_buy_avoided">Esi izvairījies no %1$d pirkumiem</string>
+    <string name="oneobject_pick">Izvēlies priekšmetu</string>
+    <string name="oneobject_pick_body">Izvēlies kaut ko savu, un parādīsim visus veidus, kā to izmantot atkārtoti.</string>
+    <string name="throwit_pick_body">Izvēlies to, ko grasījies izmest.</string>
+    <string name="throwit_empty_title">Vēl nekas nav izvēlēts</string>
+    <string name="throwit_empty_body">Pieskaries kādai no savām lietām augšā vai izmanto fotoattēlu, un mēs pateiksim, vai to ir vērts paturēt.</string>
+    <string name="throwit_uses">Par ko tas vēl var kļūt</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Te vēl nekā nav</string>
+    <string name="empty_no_projects_body">Pievieno dažas lietas, un tas ātri piepildīsies.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Izvēlēta</string>
+    <string name="privacy_policy_body">Use What You Have neko nevāc.\n\nNav konta, nav pieteikšanās, nav analītikas. Lietotnei pat nav INTERNET atļaujas, tāpēc tā neko un nekur nevarētu nosūtīt pat tad, ja gribētu.\n\nViss, ko pievieno — tavas lietas, fotoattēli, darinājumi, izaicinājumi un iestatījumi — paliek tikai šajā ierīcē, lietotnes privātajā krātuvē. Tas ir izslēgts gan no mākoņa dublējuma, gan no pārsūtīšanas starp ierīcēm.\n\nKamera: pēc izvēles. Uzņemtie fotoattēli paliek lietotnes privātajā krātuvē un nekad netiek augšupielādēti. Atpazīšana notiek pilnībā tavā ierīcē ar lietotnē iebūvētu modeli.\n\nPaziņojumi: pēc izvēles. Dienas ideja tiek izvēlēta tavā ierīcē no lietotnē iekļautajiem projektiem.\n\nKaut kas atstāj lietotni tikai tad, kad tu pats pieskaries saitei vai kopīgošanas pogai, un tad tas tiek nodots tavai izvēlētajai lietotnei.\n\nIestatījumos vari eksportēt visu JSON failā vai visu izdzēst. Lietotnes atinstalēšana arī izdzēš visu.</string>
+    <string name="licenses_body">Šī lietotne ir veidota uz atvērtā koda programmatūras, viss ar brīvām licencēm.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose un Material 3\n• Google ML Kit — Object Detection un Image Labeling (iekļautie modeļi)\n• Kotlin un Kotlin standarta bibliotēka\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, autors Rasmus Andersson\n• Manrope, autors Mikhail Sharanda\n\nNekur šajā lietotnē netiek izmantota maksas bibliotēka, fonts, ikona vai ilustrācija. Katra ikona ir uzzīmēta kā vektors lietotnē; katra ilustrācija tiek radīta kodā.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Mani darinājumi</string>
+    <string name="creations_delete">Dzēst</string>
+    <string name="creations_delete_title">Dzēst šo darinājumu?</string>
+    <string name="creations_delete_body">„%1$s” un tā progress tiks noņemts. Pats projekts paliks sadaļā Atklāj.</string>
+    <string name="creations_in_progress">Procesā</string>
+    <string name="creations_completed">Pabeigts</string>
+    <string name="creations_empty_title">Vēl nekas nav izgatavots</string>
+    <string name="creations_empty_body">Sāc ar kaut ko mazu.</string>
+    <string name="favorites_title">Izlase</string>
+    <string name="favorites_empty_title">Vēl nekas nav saglabāts</string>
+    <string name="favorites_empty_body">Pieskaries grāmatzīmei pie jebkura projekta, un tas paliks šeit.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d dienas pēc kārtas 🔥</string>
+    <string name="challenges_streak_sub">Tikai tā, tev lieliski sokas</string>
+    <string name="challenges_history">Sērijas vēsture</string>
+    <string name="challenges_day_of">%1$d. diena no %2$d</string>
+    <string name="challenges_on_fire">Tev iet lieliski 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">Vēl %1$d dienas līdz %2$d dienu čempiona nozīmītei</string>
+    <string name="challenges_unlock_done">Esi ieguvis %1$d dienu čempiona nozīmīti</string>
+    <string name="cd_challenges_trophy">Zelta kauss</string>
+    <string name="challenges_stat_avoided">Novērstie pirkumi</string>
+    <string name="challenges_stat_kept">Ietaupītā nauda</string>
+    <string name="challenges_stat_waste">Novērstie atkritumi</string>
+    <string name="challenges_seven_day">Tava 7 dienu sērija</string>
+    <string name="challenges_legend_done">Paveikts</string>
+    <string name="challenges_legend_missed">Izlaists</string>
+    <string name="cd_week_done">%1$s, paveikts</string>
+    <string name="cd_week_today">%1$s, šodien</string>
+    <string name="cd_week_missed">%1$s, izlaists</string>
+    <string name="cd_week_upcoming">%1$s, vēl priekšā</string>
+    <string name="challenges_completed">Izdarīts</string>
+    <string name="challenges_missed">Nokavēts</string>
+    <string name="challenges_title">Izaicinājumi</string>
+    <string name="challenges_state_active">Aktīvs</string>
+    <string name="challenges_state_new">Jauns</string>
+    <string name="challenges_state_done">Izdarīts</string>
+    <string name="challenges_tasks">%1$d / %2$d uzdevumi</string>
+    <plurals name="challenges_days">
+        <item quantity="zero">%1$d dienu</item>
+        <item quantity="one">%1$d diena</item>
+        <item quantity="other">%1$d dienas</item>
+    </plurals>
+    <string name="challenges_achievements">Sasniegumi</string>
+    <string name="challenges_unlocked">Atslēgts</string>
+    <string name="challenges_locked">Slēgts</string>
+    <string name="challenges_daily_tip">Šodienas padoms</string>
+    <string name="challenges_daily_tip_body">Šodienas mazie soļi padara rītdienu labāku.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">Izglābtas %1$d lietas</string>
+    <string name="impact_since">no atkritumiem kopš %1$s</string>
+    <string name="impact_stat_reused">Izmantotas atkārtoti</string>
+    <string name="impact_stat_completed">Pabeigtie projekti</string>
+    <string name="impact_stat_money">Ietaupītā nauda</string>
+    <string name="impact_stat_waste">Novērstie atkritumi</string>
+    <string name="impact_last_six">Pēdējie seši mēneši</string>
+    <string name="impact_by_material">Pēc materiāla</string>
+    <string name="impact_footnote">Aplēses, balstoties uz taviem saglabātajiem projektiem. Nekas netiek augšupielādēts.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Bez konta · Pilnībā bezsaistē</string>
+    <string name="profile_maker_since">Darina kopš %1$s</string>
+    <string name="profile_reminders_off">Atgādinājumi ir izslēgti</string>
+    <string name="profile_reminders_off_body">Tu nesaņemsi atgādinājumus</string>
+    <string name="profile_turn_on">Ieslēgt</string>
+    <string name="profile_stat_made">Izgatavoti</string>
+    <string name="profile_stat_made_sub">izveidotie projekti</string>
+    <string name="profile_stat_saved">Saglabātas</string>
+    <string name="profile_stat_saved_sub">saglabātās idejas</string>
+    <string name="profile_stat_streak">Sērija</string>
+    <string name="profile_stat_streak_sub">turpini</string>
+    <string name="settings_preferences">Iestatījumi</string>
+    <string name="settings_theme">Motīvs</string>
+    <string name="settings_theme_light">Gaišs</string>
+    <string name="settings_theme_dark">Tumšs</string>
+    <string name="settings_theme_system">Sistēmas</string>
+    <string name="settings_language">Valoda</string>
+    <string name="language_welcome">Laipni lūdzam!</string>
+    <string name="language_subtitle">Izvēlies valodu un sāc radīt vairāk no tā, kas tev jau ir.</string>
+    <string name="language_default">Noklusējuma</string>
+    <string name="language_continue">Turpināt</string>
+    <string name="cd_language_hero">Grozs ar mājas lietām blakus globusam, ar sveicieniem vairākās valodās</string>
+    <string name="settings_units">Mērvienības</string>
+    <string name="settings_currency">Valūta</string>
+    <string name="settings_reminders">Atgādinājumi</string>
+    <string name="settings_daily_idea">Dienas ideja</string>
+    <string name="settings_reminder_on">Ieslēgts, %1$s</string>
+    <string name="settings_reminder_off">Izslēgts</string>
+    <string name="settings_reminder_blocked">Bloķēts</string>
+    <string name="settings_my_data">Mani dati</string>
+    <string name="settings_export">Eksportēt manus datus</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Neizdevās ierakstīt eksporta failu.</string>
+    <string name="complete_share_text">Izgatavoju %1$s tikai no savām lietām — bez jauniem materiāliem.</string>
+    <string name="settings_clear_items">Dzēst manas lietas</string>
+    <string name="settings_reset">Atiestatīt visu</string>
+    <string name="settings_about">Par lietotni</string>
+    <string name="settings_privacy">Privātuma politika</string>
+    <string name="settings_licenses">Atvērtā koda licences</string>
+    <string name="settings_version">Versija</string>
+    <string name="settings_privacy_statement">Šī lietotne darbojas pilnībā bezsaistē. Bez konta, bez izsekošanas, bez datu vākšanas. Viss paliek šajā ierīcē.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Pārsteidz mani ✨</string>
+    <string name="surprise_subtitle">Izvēlēsimies kaut ko radošu no tavām lietām</string>
+    <string name="surprise_how">Kā tas darbojas</string>
+    <string name="surprise_heading">Lūk, tavs pārsteigums</string>
+    <string name="surprise_sub">Atradām lielisku ideju no tā, kas tev jau ir.</string>
+    <string name="surprise_great_match">Lieliska atbilstība</string>
+    <string name="surprise_eco">Labi tavām mājām un planētai</string>
+    <string name="surprise_saves">Ietaupa %1$s</string>
+    <string name="surprise_needs">To vari izgatavot no</string>
+    <string name="surprise_why">Kāpēc tieši šī?</string>
+    <string name="surprise_why_body">Šīs lietas tev jau ir, un tās lieliski sader kopā.</string>
+    <string name="surprise_shuffle">Izvēlēties vēlreiz</string>
+    <string name="surprise_open">Atvērt projektu</string>
+    <string name="surprise_footer">100%% pārsteigums. 100%% no tavām lietām.</string>
+    <string name="whatif_title">Kas būtu, ja</string>
+    <string name="whatif_subtitle">Izmēģini jautrus apvienojumus un atrodi jaunas idejas</string>
+    <string name="whatif_prompt_lead">Kas būtu, ja es</string>
+    <string name="whatif_prompt_combine">apvienotu</string>
+    <string name="whatif_prompt_and">ar</string>
+    <string name="whatif_lets_see">Paskatīsimies, ko varam izgatavot</string>
+    <string name="whatif_your_items">Tavas lietas</string>
+    <string name="whatif_scenarios">Izmēģini citus scenārijus</string>
+    <string name="whatif_ideas">Ko vari izgatavot</string>
+    <string name="whatif_wild">Drosmīga ideja</string>
+    <string name="whatif_feasibility">Īstenojamība</string>
+    <string name="whatif_why_works">Kāpēc tas darbojas</string>
+    <string name="whatif_more">Vairāk ideju</string>
+    <string name="oneobject_title">Viena lieta, daudzas dzīves</string>
+    <string name="oneobject_subtitle">Uzzini, cik daudzos veidos viena lieta var noderēt atkal.</string>
+    <string name="oneobject_selected">Izvēlētais priekšmets</string>
+    <string name="oneobject_lives">Atrastas %1$d dzīves</string>
+    <string name="oneobject_another_title">Ir cita ideja?</string>
+    <string name="oneobject_another_body">Ar šo lietu vari izdomāt arī savu ideju.</string>
+    <string name="throwit_title">Pirms izmet</string>
+    <plurals name="throwit_dont">
+        <item quantity="zero">Neizmet — %1$d pielietojumu</item>
+        <item quantity="one">Neizmet — %1$d pielietojums</item>
+        <item quantity="other">Neizmet — %1$d pielietojumi</item>
+    </plurals>
+    <string name="throwit_recycle">Nodod pārstrādei pareizi</string>
+    <string name="throwit_recycle_body">Neviens projekts to neizmanto. Izmet to pareizajā tvertnē un izmēģini kaut ko citu augšā.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Pievienot savas lietas fotoattēlu?</string>
+    <string name="dialog_camera_body">Fotoattēli paliek tavā ierīcē. Mēs neko neaugšupielādējam.</string>
+    <string name="dialog_camera_allow">Ieslēgt kameru</string>
+    <string name="dialog_camera_skip">Izlaist</string>
+    <string name="dialog_camera_blocked">Lietas vari pievienot arī bez fotoattēla.</string>
+    <string name="dialog_open_settings">Atvērt iestatījumus</string>
+    <string name="dialog_how_title">Kā tas darbojas</string>
+    <string name="dialog_how_body">Mēs izlasām tavu lietu sarakstu, novērtējam katru projektu pēc tā, cik daudz no tā tev jau ir, un tad izvēlamies vienu no labākajiem. Bez interneta un bez konta — viss saraksts ir lietotnē.</string>
+    <string name="dialog_got_it">Sapratu</string>
+    <string name="dialog_exit_title">Jau ej prom?</string>
+    <string name="dialog_exit_body">Tevi gaida %1$d nepabeigtas idejas.</string>
+    <string name="dialog_stay">Palikt</string>
+    <string name="dialog_exit">Iziet</string>
+    <string name="dialog_leave_guide_title">Pamest šo pamācību?</string>
+    <string name="dialog_leave_guide_body">Tavs progress ir saglabāts.</string>
+    <string name="dialog_keep_making">Turpināt darināt</string>
+    <string name="dialog_leave">Pamest</string>
+    <string name="dialog_keep_everything">Paturēt visu</string>
+    <string name="dialog_type_to_confirm">Ierakstiet “%1$s”, lai apstiprinātu</string>
+    <string name="dialog_clear_items_title">Dzēst manas lietas?</string>
+    <string name="dialog_clear_items_body">Tas izdzēsīs visas lietas un skenējumus. Tavi darinājumi un izaicinājumi paliks.</string>
+    <string name="dialog_reset_title">Atiestatīt visu?</string>
+    <string name="dialog_reset_body">Tas izdzēsīs visas lietas, darinājumus, izaicinājumus un iestatījumus šajā ierīcē. To nevar atsaukt.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Viegli</string>
+    <string name="difficulty_medium">Vidēji</string>
+    <string name="difficulty_hard">Grūti</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">min</string>
+    <string name="unit_hours">h</string>
+    <string name="units_metric">Metriskās</string>
+    <string name="units_imperial">Imperiālās</string>
+
+    <!-- Generic -->
+    <string name="action_back">Atpakaļ</string>
+    <string name="action_close">Aizvērt</string>
+    <string name="action_search">Meklēt</string>
+    <string name="action_sort">Kārtot</string>
+    <string name="action_filter">Filtrēt</string>
+    <string name="action_share">Kopīgot</string>
+    <string name="action_delete">Dzēst</string>
+    <string name="action_edit">Rediģēt</string>
+    <string name="action_retry">Mēģināt vēlreiz</string>
+    <string name="action_bookmark">Grāmatzīme</string>
+    <string name="action_save">Saglabāt</string>
+    <string name="action_cancel">Atcelt</string>
+    <string name="profile_rename">Nomaini savu vārdu</string>
+    <string name="profile_rename_body">Tikai sveicienam. Paliek šajā ierīcē.</string>
+    <string name="profile_rename_placeholder">Tavs vārds</string>
+    <string name="action_favorite_add">Pievienot izlasei</string>
+    <string name="action_favorite_remove">Noņemt no izlases</string>
+    <string name="action_scan">Skenēt</string>
+    <string name="action_add">Pievienot</string>
+    <string name="action_remove">Noņemt</string>
+    <string name="action_more">Vairāk iespēju</string>
+    <string name="action_increase">Palielināt</string>
+    <string name="action_decrease">Samazināt</string>
+    <string name="error_generic_title">Kaut kas nogāja greizi</string>
+    <string name="share_app">Kopīgot lietotni</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, izvēlēts, %2$d no %3$d</string>
+    <string name="cd_not_selected">%1$s, nav izvēlēts</string>
+    <string name="cd_splash_shelf">Plaukts ar augu, stikla burku, grāmatām un salocītu audumu</string>
+    <string name="cd_onb_1">Stikla burka, pilna ar sarullētu audumu, blakus podā stādītam augam</string>
+    <string name="cd_onb_2">Kaste ar augu, salocītu segu, auklu un burku</string>
+    <string name="cd_onb_3">Galds ar lampu, augu, burku ar lampiņu virteni un piezīmju dēli</string>
+    <string name="cd_notif_box">Kaste ar augu, burku, salocītu džinsa audumu un māla podu, ar uzrakstu „Manas lietas”</string>
+    <string name="cd_home_basket">Grozs ar rokdarbu materiāliem</string>
+    <string name="cd_scan_photo">Tikko uzņemtais fotoattēls</string>
+    <plurals name="cd_home_streak">
+        <item quantity="zero">%1$d dienu sērija. Atslēdz izaicinājumus.</item>
+        <item quantity="one">%1$d dienas sērija. Atslēdz izaicinājumus.</item>
+        <item quantity="other">%1$d dienu sērija. Atslēdz izaicinājumus.</item>
+    </plurals>
+
+</resources>

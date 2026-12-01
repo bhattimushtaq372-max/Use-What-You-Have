@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The locales the app ships. Read by the system on API 33+ to build the per-app language
+  list in Settings, and by AppCompat below that.
+
+  Must stay in step with AppLanguageModel and androidResources.localeFilters. Hebrew and
+  Indonesian use their legacy tags (iw, in) because that is what Android canonicalises the
+  resource folders to.
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="af" />
+    <locale android:name="ar" />
+    <locale android:name="bn" />
+    <locale android:name="cs" />
+    <locale android:name="de" />
+    <locale android:name="es" />
+    <locale android:name="fa" />
+    <locale android:name="fil" />
+    <locale android:name="fr" />
+    <locale android:name="hi" />
+    <locale android:name="in" />
+    <locale android:name="it" />
+    <locale android:name="iw" />
+    <locale android:name="ja" />
+    <locale android:name="ko" />
+    <locale android:name="lv" />
+    <locale android:name="ms" />
+    <locale android:name="nl" />
+    <locale android:name="pt" />
+    <locale android:name="ro" />
+    <locale android:name="ru" />
+    <locale android:name="sv" />
+    <locale android:name="ta" />
+    <locale android:name="th" />
+    <locale android:name="tr" />
+    <locale android:name="uk" />
+    <locale android:name="ur" />
+    <locale android:name="vi" />
+    <locale android:name="zh" />
+</locale-config>

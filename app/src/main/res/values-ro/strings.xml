@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Romanian. Plurals carry the one/few/other set Romanian needs.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Gesturi mici. Impact mare.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Ai mai multe decât crezi</string>
+    <string name="onb_1_body">Sticle, borcane, cutii, haine vechi: materie primă, nu gunoi.</string>
+    <string name="onb_2_title">Combină-ți lucrurile, inventează utilizări noi</string>
+    <string name="onb_2_body">Descoperă moduri creative de a refolosi ce ai deja.</string>
+    <string name="onb_3_title">Urmărește. Progresează. Contează.</string>
+    <string name="onb_3_body">Vezi-ți progresul, acceptă provocări și schimbă ceva în fiecare zi.</string>
+    <string name="onb_skip">Sari peste</string>
+    <string name="onb_next">Înainte</string>
+    <string name="onb_start">Începe să creezi</string>
+    <string name="onb_page_indicator">Pagina %1$d din %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Vrei o notificare?</string>
+    <string name="notif_title_highlight">notificare</string>
+    <string name="notif_body">Trimitem o idee creativă pe zi. Fără spam, fără cont și fără date care să-ți părăsească telefonul.</string>
+    <string name="notif_benefit_daily">O idee creativă în fiecare zi</string>
+    <string name="notif_benefit_challenge">Aducere-aminte în ziua provocării</string>
+    <string name="notif_benefit_projects">Proiecte noi pentru lucrurile tale</string>
+    <string name="notif_allow">Activează notificările</string>
+    <string name="notif_allow_pre33">Activează memento-urile</string>
+    <string name="notif_not_now">Nu acum</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Acasă</string>
+    <string name="combine_tab">Combină</string>
+    <string name="profile_tab">Profil</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Bună dimineața, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Bună ziua, %1$s 👋</string>
+    <string name="home_greeting_evening">Bună seara, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">Ai %1$d lucru gata de folosit</item>
+        <item quantity="few">Ai %1$d lucruri gata de folosit</item>
+        <item quantity="other">Ai %1$d de lucruri gata de folosit</item>
+    </plurals>
+    <string name="home_streak_unit">zile la rând</string>
+    <string name="home_hero_title">Ce pot face astăzi?</string>
+    <string name="home_hero_body">Alege-ți lucrurile, primești idei reale</string>
+    <string name="home_hero_cta">Combină lucrurile mele</string>
+    <string name="home_badge_ideas">Idei isteţe</string>
+    <string name="home_badge_save">Economiseşte</string>
+    <string name="home_badge_love">Preţuieşte ce ai</string>
+    <string name="home_badge_ideas_sub">Creativ şi practic</string>
+    <string name="home_badge_save_sub">Foloseşte ce ai deja</string>
+    <string name="home_badge_love_sub">Sustenabil şi cu sens</string>
+    <string name="home_pairs_title">Două lucruri, o idee</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Moduri rapide</string>
+    <string name="home_mode_surprise">Surprinde-mă</string>
+    <string name="home_mode_surprise_sub">Aleg eu pentru tine</string>
+    <string name="home_mode_zero_buy">Mod zero cumpărături</string>
+    <string name="home_mode_zero_buy_sub">Fă din ce ai deja</string>
+    <string name="home_mode_one_object">Un obiect, multe vieți</string>
+    <string name="home_mode_one_object_sub">Descoperă alte utilizări</string>
+    <string name="home_mode_what_if">Dar dacă…?</string>
+    <string name="home_mode_what_if_sub">Încearcă o combinație neașteptată</string>
+    <string name="home_add_item">Adaugă un lucru</string>
+    <string name="home_add_item_sub">Cameră, galerie sau scris de mână</string>
+    <string name="home_throw_title">Înainte să-l arunci</string>
+    <string name="home_throw_body">Verifică un lucru înainte să ajungă la gunoi.</string>
+    <string name="home_throw_cta">Verifică un obiect</string>
+    <string name="scan_body_single">Lasă un singur obiect în cadru. Îl păstrăm doar dacă suntem siguri.</string>
+    <string name="scan_missed_matches">Din lista ta</string>
+    <string name="home_throw_slot">Cutia cu lucruri</string>
+    <string name="home_throw_browse">Sau caută în fișiere</string>
+    <string name="throwit_photo_reading">Îți citim fotografia…</string>
+    <string name="throwit_photo_unknown">Nu am reușit să-l recunoaștem. Alege dintre lucrurile tale mai jos.</string>
+    <string name="cd_throwit_photo">Fotografia aleasă de tine</string>
+    <string name="home_todays_idea">Ideea de azi</string>
+    <string name="home_badge_todays_idea">Ideea de azi</string>
+    <string name="home_badge_zero_buy">Zero cumpărături</string>
+    <string name="home_badge_saved">Economisești %1$s</string>
+    <string name="home_badge_active">Activ</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d lucru</item>
+        <item quantity="few">%1$d lucruri</item>
+        <item quantity="other">%1$d de lucruri</item>
+    </plurals>
+    <string name="home_make_this">Fă asta</string>
+    <string name="home_made_from">Făcut din lucrurile tale</string>
+    <string name="home_see_all">Vezi tot</string>
+    <string name="home_continue">Continuă</string>
+    <string name="home_join">Participă</string>
+    <string name="home_stat_items_saved">Lucruri salvate</string>
+    <string name="home_stat_items_saved_sub">de la gunoi</string>
+    <string name="home_stat_projects">Proiecte făcute</string>
+    <string name="home_stat_projects_sub">de tine</string>
+    <string name="home_stat_money">Bani economisiți</string>
+    <string name="home_stat_money_sub">până acum</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Lucrurile mele</string>
+    <string name="stuff_subtitle">Tot ce ai deja</string>
+    <string name="stuff_your_items">Lucrurile tale</string>
+    <string name="stuff_sort_by">Sortează</string>
+    <string name="stuff_sort_recent">Adăugate recent</string>
+    <string name="stuff_sort_most">Cele mai multe</string>
+    <string name="stuff_sort_alpha">De la A la Z</string>
+    <string name="stuff_stat_items">Lucruri</string>
+    <string name="stuff_stat_items_sub">în total</string>
+    <string name="stuff_stat_categories">Categorii</string>
+    <string name="stuff_stat_categories_sub">organizate</string>
+    <string name="stuff_stat_projects">Proiecte</string>
+    <string name="stuff_stat_projects_sub">pe care le poți face</string>
+    <string name="stuff_stat_waste">Deșeuri</string>
+    <string name="stuff_stat_waste_sub">care pot fi evitate</string>
+    <string name="stuff_add_more">Adaugă mai multe lucruri</string>
+    <string name="stuff_add_more_body">Cu cât adaugi mai multe lucruri, cu atât primești mai multe idei creative.</string>
+    <string name="stuff_add_item">Adaugă un lucru</string>
+    <string name="stuff_empty_title">Aici nu e nimic încă</string>
+    <string name="stuff_empty_body">Adaugă ce ai deja: borcane, cutii, tricouri vechi. Nimic nu-ți părăsește telefonul.</string>
+    <string name="stuff_item_count">%1$d lucruri</string>
+    <string name="stuff_item_count_one">1 lucru</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Toate</string>
+    <string name="cat_containers">Recipiente</string>
+    <string name="cat_fabric">Textile</string>
+    <string name="cat_paper_card">Hârtie și carton</string>
+    <string name="cat_plastic">Plastic</string>
+    <string name="cat_glass">Sticlă</string>
+    <string name="cat_wood">Lemn</string>
+    <string name="cat_misc">Diverse</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Adaugă un lucru</string>
+    <string name="add_search">Caută în listă</string>
+    <string name="add_quantity">Cantitate</string>
+    <string name="add_photo">Adaugă o fotografie</string>
+    <string name="add_photo_attached">Fotografie adăugată</string>
+    <string name="add_photo_failed">Nu s-a putut pregăti un loc pentru fotografie.</string>
+    <string name="add_photo_no_camera">Nu există o aplicație de cameră pe acest dispozitiv.</string>
+    <string name="add_pick_first">Alege mai întâi ceva din listă</string>
+    <string name="add_kind_title">Cu ce seamănă?</string>
+    <string name="add_kind_hint">Alege lucrul cel mai apropiat, ca ideile să îl poată folosi. Opțional.</string>
+    <string name="stuff_needs_kind">Atinge pentru a seta tipul</string>
+    <string name="room_all">Toată casa</string>
+    <string name="room_kitchen">Bucătărie</string>
+    <string name="room_living">Sufragerie</string>
+    <string name="room_bedroom">Dormitor</string>
+    <string name="room_bathroom">Baie</string>
+    <string name="room_utility">Debara</string>
+    <string name="room_outdoor">Afară</string>
+    <string name="add_cta">Adaugă la lucrurile mele</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Combină lucrurile mele</string>
+    <string name="combine_subtitle">Alege între 2 și 5 dintre lucrurile tale</string>
+    <string name="combine_reset">Resetează</string>
+    <string name="combine_hero_title">Alege între 2 și 5 lucruri</string>
+    <string name="combine_hero_body">Îți arătăm ce pot deveni</string>
+    <string name="combine_search">Caută în lucrurile tale</string>
+    <string name="combine_search_placeholder">Caută în lucrurile tale</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Lucruri alese (%1$d)</string>
+    <string name="combine_select_hint">Alege cel puțin 2 lucruri</string>
+    <string name="combine_cta">Combină</string>
+    <string name="combine_cta_count">Combină (%1$d)</string>
+    <string name="combine_cta_sub">Găsește idei</string>
+    <string name="combine_mixing">Îți amestecăm lucrurile…</string>
+    <string name="combine_load_1">Verificăm peste 400 de idei</string>
+    <string name="combine_load_2">Potrivim cu ce ai</string>
+    <string name="combine_load_3">Punctăm după material</string>
+    <string name="combine_load_4">Ordonăm după efort</string>
+    <string name="combine_results">Rezultate</string>
+    <string name="combine_result_count">Poți face %1$d lucruri</string>
+    <string name="combine_result_count_one">Poți face 1 lucru</string>
+    <string name="combine_filter_all">Toate</string>
+    <string name="combine_filter_easy">Ușor</string>
+    <string name="combine_filter_quick">Sub 30 min</string>
+    <string name="combine_filter_zero_buy">Gratuit</string>
+    <string name="combine_filter_low_budget">Buget mic</string>
+    <string name="combine_filter_home">Casă şi depozitare</string>
+    <string name="combine_filter_garden">Grădină</string>
+    <string name="combine_filter_complete">Nu mai trebuie nimic</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">Folosește %1$d lucru al tău</item>
+        <item quantity="few">Folosește toate cele %1$d lucruri</item>
+        <item quantity="other">Folosește toate cele %1$d de lucruri</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Mai trebuie 1 lucru</string>
+    <string name="combine_saves">Economisește aproximativ %1$s</string>
+    <string name="combine_empty_title">Din combinația asta n-a ieșit nimic solid</string>
+    <string name="combine_almost_title">Aproape — lipsește un lucru</string>
+    <string name="combine_almost_body">Nimic nu se poate face complet din acest amestec, dar acestea sunt la un obiect distanță.</string>
+    <string name="combine_empty_body">Scoate un lucru sau schimbă ceva mai jos. Există mereu o cale.</string>
+    <string name="combine_needs_kind_title">Mai întâi: ce sunt acestea?</string>
+    <string name="combine_needs_kind_body">%1$s nu au spus cu ce seamănă, așa că nicio idee nu le poate folosi. Spune-ne și vor începe să se potrivească.</string>
+    <string name="combine_needs_kind_cta">Setează ce sunt</string>
+    <string name="combine_change_items">Schimbă lucrurile</string>
+    <string name="combine_surprise">Surprinde-mă</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Scanează-ți lucrurile</string>
+    <string name="scan_on_device">Pe dispozitiv</string>
+    <string name="scan_body">Îndreaptă camera spre un raft, un sertar sau o grămadă. Numim ce recunoaștem și nimic nu-ți părăsește telefonul.</string>
+    <string name="scan_results_title">Rezultatele scanării</string>
+    <string name="scan_rescan">Scanează din nou</string>
+    <string name="scan_capture_failed">Nu s-a putut face fotografia. Încearcă din nou.</string>
+    <string name="scan_commit_failed">Nu s-au putut salva. Nu s-a adăugat nimic — încearcă din nou.</string>
+    <plurals name="scan_found">
+        <item quantity="one">Am găsit %1$d lucru</item>
+        <item quantity="few">Am găsit %1$d lucruri</item>
+        <item quantity="other">Am găsit %1$d de lucruri</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d recunoscute și alese. %2$d are nevoie de un nume — confirmă sau redenumește mai jos.</item>
+        <item quantity="few">%1$d recunoscute și alese. %2$d au nevoie de un nume — confirmă sau redenumește mai jos.</item>
+        <item quantity="other">%1$d recunoscute și alese. %2$d au nevoie de un nume — confirmă sau redenumește mai jos.</item>
+    </plurals>
+    <string name="scan_detected">Detectat în această fotografie</string>
+    <string name="scan_confidence">%1$d%% sigur</string>
+    <string name="scan_needs_name">Are nevoie de nume</string>
+    <string name="scan_in_your_items">În lucrurile tale</string>
+    <string name="scan_confirm_rename">Confirmă sau redenumește</string>
+    <string name="scan_missed_title">Ne-a scăpat ceva?</string>
+    <string name="scan_missed_body">Scrie-i numele sau fotografiază-l separat — îl adăugăm la aceeași scanare.</string>
+    <string name="scan_missed_hint">de ex. cutie de biscuiți</string>
+    <string name="scan_shoot_alone">Fotografiază-l separat</string>
+    <string name="scan_best_match">Cea mai bună potrivire din această scanare</string>
+    <plurals name="scan_commit">
+        <item quantity="one">Adaugă %1$d lucru la lucrurile mele</item>
+        <item quantity="few">Adaugă %1$d lucruri la lucrurile mele</item>
+        <item quantity="other">Adaugă %1$d de lucruri la lucrurile mele</item>
+    </plurals>
+    <string name="scan_watch_video">Vezi un clip pentru această scanare</string>
+    <string name="scan_watch_video_sub">Află cum am recunoscut aceste lucruri</string>
+    <string name="scan_privacy">Datele tale sunt private și rămân pe acest dispozitiv.</string>
+    <string name="scan_nothing_title">Nu am recunoscut nimic</string>
+    <string name="scan_nothing_body">Încearcă cu mai multă lumină sau cu un obiect pe rând. Adăugarea după nume merge întotdeauna.</string>
+    <string name="scan_add_by_name">Adaugă după nume</string>
+    <string name="scan_pick_from_gallery">Alege din galerie</string>
+    <string name="scan_photo_unreadable">Fotografia nu a putut fi citită.</string>
+    <string name="scan_no_camera_banner">Poți adăuga lucruri și după nume.</string>
+    <string name="scan_low_light">E cam întuneric — mai multă lumină ar ajuta.</string>
+    <string name="scan_no_link_app">Nicio aplicație de pe acest dispozitiv nu poate deschide linkuri.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Timp</string>
+    <string name="project_effort">Efort</string>
+    <string name="project_cost">Cost</string>
+    <string name="project_free">Gratuit</string>
+    <string name="project_what_you_need">De ce ai nevoie</string>
+    <string name="project_you_have_this">Asta ai deja</string>
+    <string name="project_you_have_all">Ai tot ce trebuie</string>
+    <string name="project_also_needs">Mai are nevoie de: %1$s</string>
+    <string name="project_optional">Opțional</string>
+    <string name="project_substitutes">Înlocuitori</string>
+    <string name="project_steps">Pași</string>
+    <string name="project_see_all_steps">Vezi toți cei %1$d pași</string>
+    <string name="project_start">Începe să creezi</string>
+    <string name="guide_step_of">Pasul %1$d din %2$d</string>
+    <string name="guide_step">Pasul %1$d</string>
+    <string name="guide_done">Pas terminat</string>
+    <string name="guide_back">Înapoi</string>
+    <string name="guide_next">Înainte</string>
+    <string name="guide_finish">Termină</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Ai reușit</string>
+    <string name="complete_body">%1$s e gata. Înseamnă %2$s economisiți și %3$s scoase din gunoi.</string>
+    <string name="complete_stat_project">Proiect</string>
+    <string name="complete_stat_items">Lucruri salvate</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Salvează în creațiile mele</string>
+    <string name="complete_share">Distribuie</string>
+    <string name="complete_home">Înapoi acasă</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Descoperă</string>
+    <string name="discover_subtitle">Găsește idei și proiecte ca să profiți la maximum de ce ai deja.</string>
+    <string name="discover_search">Caută în peste 400 de proiecte</string>
+    <string name="discover_browse">Răsfoiește</string>
+    <string name="discover_collections">Colecții</string>
+    <string name="discover_view_all">Vezi tot</string>
+    <string name="discover_project_count">%1$d proiecte</string>
+    <string name="discover_cat_storage">Depozitare și ordine</string>
+    <string name="discover_cat_garden">Grădină și plante</string>
+    <string name="discover_cat_kids">Copii și vacanță</string>
+    <string name="discover_cat_lighting">Iluminat</string>
+    <string name="discover_cat_gifts">Cadouri</string>
+    <string name="discover_cat_repair">Repară în loc să cumperi</string>
+    <string name="discover_empty_title">Niciun rezultat</string>
+    <string name="discover_empty_body">Încearcă alt cuvânt sau răsfoiește o categorie mai jos.</string>
+    <string name="discover_all">Toate proiectele</string>
+    <string name="discover_popular">Proiecte populare</string>
+    <string name="discover_zero_buy">Mod zero cumpărături</string>
+    <string name="discover_quick">Idei de 5 minute</string>
+    <string name="discover_results">%1$d rezultate</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">În locul %1$s</string>
+    <string name="project_tip">Sfat</string>
+    <string name="project_you_need_count">%1$d din %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Ieși din ghid</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Mod zero cumpărături</string>
+    <string name="zero_buy_subtitle">Lucruri pe care lumea le cumpără de obicei și ce poți face în locul lor.</string>
+    <string name="zero_buy_toggle_on">Combine sugerează doar proiecte care nu costă nimic.</string>
+    <string name="zero_buy_toggle_off">Activează pentru a lăsa în Combine doar proiecte gratuite.</string>
+    <string name="zero_buy_turn_off">Dezactivează</string>
+    <string name="zero_buy_make_instead">Fă asta în loc</string>
+    <string name="zero_buy_avoided">Ai evitat %1$d cumpărături</string>
+    <string name="oneobject_pick">Alege un obiect</string>
+    <string name="oneobject_pick_body">Alege ceva de-al tău și îți arătăm toate felurile în care poate fi refolosit.</string>
+    <string name="throwit_pick_body">Alege lucrul pe care erai gata să-l arunci.</string>
+    <string name="throwit_empty_title">Nimic ales încă</string>
+    <string name="throwit_empty_body">Atinge unul dintre lucrurile tale de mai sus sau folosește o fotografie, iar noi îți spunem dacă merită păstrat.</string>
+    <string name="throwit_uses">Ce mai poate deveni</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Aici nu e nimic încă</string>
+    <string name="empty_no_projects_body">Adaugă câteva lucruri și se umple repede.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Ales</string>
+    <string name="privacy_policy_body">Use What You Have nu colectează nimic.\n\nFără cont, fără autentificare, fără analitice. Aplicația nici măcar nu are permisiunea INTERNET, deci n-ar putea trimite nimic nicăieri nici dacă ar vrea.\n\nTot ce adaugi — lucrurile tale, fotografiile tale, creațiile tale, provocările și setările tale — rămâne doar pe acest dispozitiv, în spațiul privat al aplicației. Este exclus și din copia de rezervă în cloud, și din transferul între dispozitive.\n\nCamera: opțională. Fotografiile pe care le faci rămân în spațiul privat al aplicației și nu sunt încărcate niciodată. Recunoașterea are loc în întregime pe dispozitivul tău, cu un model inclus în aplicație.\n\nNotificări: opționale. Ideea zilei este aleasă pe dispozitivul tău dintre proiectele incluse în aplicație.\n\nDin aplicație iese ceva doar când apeși tu un link sau butonul de distribuire, iar atunci este predat aplicației pe care o alegi.\n\nDin setări poți exporta tot într-un fișier JSON sau poți șterge tot. Dezinstalarea aplicației șterge de asemenea tot.</string>
+    <string name="licenses_body">Această aplicație este construită pe software open source, totul cu licențe permisive.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose și Material 3\n• Google ML Kit — Object Detection și Image Labeling (modele incluse)\n• Kotlin și biblioteca standard Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, de Rasmus Andersson\n• Manrope, de Mikhail Sharanda\n\nNicăieri în această aplicație nu se folosește vreo bibliotecă, font, pictogramă sau ilustrație cu plată. Fiecare pictogramă este desenată ca vector în aplicație; fiecare ilustrație este generată în cod.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Creațiile mele</string>
+    <string name="creations_delete">Șterge</string>
+    <string name="creations_delete_title">Ștergi această creație?</string>
+    <string name="creations_delete_body">„%1$s” și progresul ei vor fi eliminate. Proiectul rămâne în Descoperă.</string>
+    <string name="creations_in_progress">În lucru</string>
+    <string name="creations_completed">Terminat</string>
+    <string name="creations_empty_title">Încă n-ai făcut nimic</string>
+    <string name="creations_empty_body">Începe cu ceva mic.</string>
+    <string name="favorites_title">Favorite</string>
+    <string name="favorites_empty_title">Încă n-ai salvat nimic</string>
+    <string name="favorites_empty_body">Apasă semnul de carte la orice proiect și rămâne aici.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d zile la rând 🔥</string>
+    <string name="challenges_streak_sub">Ține-o tot așa, te descurci foarte bine</string>
+    <string name="challenges_history">Istoricul seriei</string>
+    <string name="challenges_day_of">Ziua %1$d din %2$d</string>
+    <string name="challenges_on_fire">Ești în formă 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">Încă %1$d zile până la insigna de campion pe %2$d zile</string>
+    <string name="challenges_unlock_done">Ai obținut insigna de campion pe %1$d zile</string>
+    <string name="cd_challenges_trophy">Un trofeu auriu</string>
+    <string name="challenges_stat_avoided">Cumpărături evitate</string>
+    <string name="challenges_stat_kept">Bani economisiți</string>
+    <string name="challenges_stat_waste">Deșeuri evitate</string>
+    <string name="challenges_seven_day">Seria ta pe 7 zile</string>
+    <string name="challenges_legend_done">Finalizat</string>
+    <string name="challenges_legend_missed">Ratat</string>
+    <string name="cd_week_done">%1$s, finalizat</string>
+    <string name="cd_week_today">%1$s, azi</string>
+    <string name="cd_week_missed">%1$s, ratat</string>
+    <string name="cd_week_upcoming">%1$s, încă de venit</string>
+    <string name="challenges_completed">Făcut</string>
+    <string name="challenges_missed">Ratat</string>
+    <string name="challenges_title">Provocări</string>
+    <string name="challenges_state_active">Activ</string>
+    <string name="challenges_state_new">Nou</string>
+    <string name="challenges_state_done">Făcut</string>
+    <string name="challenges_tasks">%1$d / %2$d sarcini</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+        <item quantity="other">%1$d de zile</item>
+    </plurals>
+    <string name="challenges_achievements">Realizări</string>
+    <string name="challenges_unlocked">Deblocat</string>
+    <string name="challenges_locked">Blocat</string>
+    <string name="challenges_daily_tip">Sfatul de azi</string>
+    <string name="challenges_daily_tip_body">Gesturile mici de azi fac un mâine mai bun.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d lucruri salvate</string>
+    <string name="impact_since">de la gunoi din %1$s</string>
+    <string name="impact_stat_reused">Refolosite</string>
+    <string name="impact_stat_completed">Proiecte terminate</string>
+    <string name="impact_stat_money">Bani economisiți</string>
+    <string name="impact_stat_waste">Deșeuri evitate</string>
+    <string name="impact_last_six">Ultimele șase luni</string>
+    <string name="impact_by_material">După material</string>
+    <string name="impact_footnote">Estimări pe baza proiectelor tale salvate. Nu se încarcă nimic.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Fără cont · Complet offline</string>
+    <string name="profile_maker_since">Creator din %1$s</string>
+    <string name="profile_reminders_off">Memento-urile sunt oprite</string>
+    <string name="profile_reminders_off_body">Nu vei primi memento-uri</string>
+    <string name="profile_turn_on">Activează</string>
+    <string name="profile_stat_made">Făcute</string>
+    <string name="profile_stat_made_sub">proiecte create</string>
+    <string name="profile_stat_saved">Salvate</string>
+    <string name="profile_stat_saved_sub">idei salvate</string>
+    <string name="profile_stat_streak">Serie</string>
+    <string name="profile_stat_streak_sub">ține-o tot așa</string>
+    <string name="settings_preferences">Preferințe</string>
+    <string name="settings_theme">Temă</string>
+    <string name="settings_theme_light">Deschisă</string>
+    <string name="settings_theme_dark">Închisă</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_language">Limbă</string>
+    <string name="language_welcome">Bine ai venit!</string>
+    <string name="language_subtitle">Alege-ți limba și începe să creezi mai mult din ce ai deja.</string>
+    <string name="language_default">Implicit</string>
+    <string name="language_continue">Continuă</string>
+    <string name="cd_language_hero">Un coș cu obiecte de casă lângă un glob, cu salutări în mai multe limbi</string>
+    <string name="settings_units">Unități</string>
+    <string name="settings_currency">Monedă</string>
+    <string name="settings_reminders">Memento-uri</string>
+    <string name="settings_daily_idea">Ideea zilei</string>
+    <string name="settings_reminder_on">Pornit, %1$s</string>
+    <string name="settings_reminder_off">Oprit</string>
+    <string name="settings_reminder_blocked">Blocat</string>
+    <string name="settings_my_data">Datele mele</string>
+    <string name="settings_export">Exportă datele mele</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Fișierul de export nu a putut fi scris.</string>
+    <string name="complete_share_text">Am făcut %1$s doar din lucrurile mele — fără materiale noi.</string>
+    <string name="settings_clear_items">Șterge lucrurile mele</string>
+    <string name="settings_reset">Resetează tot</string>
+    <string name="settings_about">Despre aplicație</string>
+    <string name="settings_privacy">Politica de confidențialitate</string>
+    <string name="settings_licenses">Licențe open source</string>
+    <string name="settings_version">Versiune</string>
+    <string name="settings_privacy_statement">Această aplicație funcționează complet offline. Fără cont, fără urmărire, fără colectare de date. Totul rămâne pe acest dispozitiv.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Surprinde-mă ✨</string>
+    <string name="surprise_subtitle">Alegem ceva creativ dintre lucrurile tale</string>
+    <string name="surprise_how">Cum funcționează</string>
+    <string name="surprise_heading">Iată surpriza ta</string>
+    <string name="surprise_sub">Am găsit o idee bună din ce ai deja.</string>
+    <string name="surprise_great_match">Potrivire excelentă</string>
+    <string name="surprise_eco">Bun pentru casa ta și pentru planetă</string>
+    <string name="surprise_saves">Economisește %1$s</string>
+    <string name="surprise_needs">Îl poți face din</string>
+    <string name="surprise_why">De ce asta?</string>
+    <string name="surprise_why_body">Ai deja aceste lucruri și merg foarte bine împreună.</string>
+    <string name="surprise_shuffle">Alege din nou</string>
+    <string name="surprise_open">Deschide proiectul</string>
+    <string name="surprise_footer">100%% surpriză. 100%% din lucrurile tale.</string>
+    <string name="whatif_title">Dar dacă</string>
+    <string name="whatif_subtitle">Încearcă amestecuri amuzante și găsește idei noi</string>
+    <string name="whatif_prompt_lead">Dar dacă</string>
+    <string name="whatif_prompt_combine">aș combina</string>
+    <string name="whatif_prompt_and">cu</string>
+    <string name="whatif_lets_see">Să vedem ce putem face</string>
+    <string name="whatif_your_items">Lucrurile tale</string>
+    <string name="whatif_scenarios">Încearcă alte scenarii</string>
+    <string name="whatif_ideas">Ce poți face</string>
+    <string name="whatif_wild">Idee îndrăzneață</string>
+    <string name="whatif_feasibility">Fezabilitate</string>
+    <string name="whatif_why_works">De ce funcționează</string>
+    <string name="whatif_more">Mai multe idei</string>
+    <string name="oneobject_title">Un obiect, multe vieți</string>
+    <string name="oneobject_subtitle">Află în câte feluri poate fi refolosit un singur obiect.</string>
+    <string name="oneobject_selected">Obiect ales</string>
+    <string name="oneobject_lives">%1$d vieți găsite</string>
+    <string name="oneobject_another_title">Ai altă idee?</string>
+    <string name="oneobject_another_body">Poți inventa propria idee cu acest obiect.</string>
+    <string name="throwit_title">Înainte să-l arunci</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Nu-l arunca — %1$d utilizare</item>
+        <item quantity="few">Nu-l arunca — %1$d utilizări</item>
+        <item quantity="other">Nu-l arunca — %1$d de utilizări</item>
+    </plurals>
+    <string name="throwit_recycle">Reciclează-l cum trebuie</string>
+    <string name="throwit_recycle_body">Niciun proiect nu folosește asta. Pune-o la coșul potrivit și încearcă altceva mai sus.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Adaugi o fotografie a lucrului tău?</string>
+    <string name="dialog_camera_body">Fotografiile rămân pe dispozitivul tău. Nu încărcăm nimic.</string>
+    <string name="dialog_camera_allow">Activează camera</string>
+    <string name="dialog_camera_skip">Sari peste</string>
+    <string name="dialog_camera_blocked">Poți adăuga lucruri și fără fotografie.</string>
+    <string name="dialog_open_settings">Deschide setările</string>
+    <string name="dialog_how_title">Cum funcționează</string>
+    <string name="dialog_how_body">Îți citim lista de lucruri, dăm un punctaj fiecărui proiect după cât din el ai deja, apoi alegem unul dintre cele mai bune. Fără internet și fără cont — toată lista este în aplicație.</string>
+    <string name="dialog_got_it">Am înțeles</string>
+    <string name="dialog_exit_title">Pleci deja?</string>
+    <string name="dialog_exit_body">Te așteaptă %1$d idei neterminate.</string>
+    <string name="dialog_stay">Rămân</string>
+    <string name="dialog_exit">Ieși</string>
+    <string name="dialog_leave_guide_title">Ieși din acest ghid?</string>
+    <string name="dialog_leave_guide_body">Progresul tău este salvat.</string>
+    <string name="dialog_keep_making">Continuă să creezi</string>
+    <string name="dialog_leave">Ieși</string>
+    <string name="dialog_keep_everything">Păstrează tot</string>
+    <string name="dialog_type_to_confirm">Scrie „%1$s” pentru a confirma</string>
+    <string name="dialog_clear_items_title">Ștergi lucrurile mele?</string>
+    <string name="dialog_clear_items_body">Asta șterge toate lucrurile și scanările. Creațiile și provocările rămân.</string>
+    <string name="dialog_reset_title">Resetezi tot?</string>
+    <string name="dialog_reset_body">Asta șterge toate lucrurile, creațiile, provocările și setările de pe acest dispozitiv. Nu se poate anula.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Ușor</string>
+    <string name="difficulty_medium">Mediu</string>
+    <string name="difficulty_hard">Greu</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">min</string>
+    <string name="unit_hours">h</string>
+    <string name="units_metric">Metric</string>
+    <string name="units_imperial">Imperial</string>
+
+    <!-- Generic -->
+    <string name="action_back">Înapoi</string>
+    <string name="action_close">Închide</string>
+    <string name="action_search">Caută</string>
+    <string name="action_sort">Sortează</string>
+    <string name="action_filter">Filtrează</string>
+    <string name="action_share">Distribuie</string>
+    <string name="action_delete">Șterge</string>
+    <string name="action_edit">Editează</string>
+    <string name="action_retry">Reîncearcă</string>
+    <string name="action_bookmark">Semn de carte</string>
+    <string name="action_save">Salvează</string>
+    <string name="action_cancel">Anulează</string>
+    <string name="profile_rename">Schimbă-ți numele</string>
+    <string name="profile_rename_body">Doar pentru salut. Rămâne pe acest dispozitiv.</string>
+    <string name="profile_rename_placeholder">Numele tău</string>
+    <string name="action_favorite_add">Adaugă la favorite</string>
+    <string name="action_favorite_remove">Scoate de la favorite</string>
+    <string name="action_scan">Scanează</string>
+    <string name="action_add">Adaugă</string>
+    <string name="action_remove">Scoate</string>
+    <string name="action_more">Mai multe opțiuni</string>
+    <string name="action_increase">Mărește</string>
+    <string name="action_decrease">Micșorează</string>
+    <string name="error_generic_title">Ceva n-a mers bine</string>
+    <string name="share_app">Distribuie aplicația</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, ales, %2$d din %3$d</string>
+    <string name="cd_not_selected">%1$s, neales</string>
+    <string name="cd_splash_shelf">Un raft cu o plantă, un borcan de sticlă, cărți și material împăturit</string>
+    <string name="cd_onb_1">Un borcan de sticlă plin cu material rulat, lângă o plantă în ghiveci</string>
+    <string name="cd_onb_2">O ladă cu o plantă, o pătură împăturită, sfoară și un borcan</string>
+    <string name="cd_onb_3">Un birou cu lampă, plantă, un borcan cu beculețe și un panou de notițe</string>
+    <string name="cd_notif_box">O cutie cu o plantă, un borcan, blugi împăturiți și un vas de lut, etichetată „Lucrurile mele”</string>
+    <string name="cd_home_basket">Un coș cu materiale de bricolaj</string>
+    <string name="cd_scan_photo">Fotografia tocmai făcută</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">Serie de %1$d zi. Deblochează provocările.</item>
+        <item quantity="few">Serie de %1$d zile. Deblochează provocările.</item>
+        <item quantity="other">Serie de %1$d de zile. Deblochează provocările.</item>
+    </plurals>
+
+</resources>

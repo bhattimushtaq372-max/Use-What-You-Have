@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The themed-icon layer. On Android 13+ with themed icons switched on, this is the ONLY
+  layer the launcher draws — the artwork never appears — so it has to carry the mark on its
+  own: the crate of things, and the magnifier that finds a use for them.
+
+  Strokes rather than a filled silhouette, because a solid crate with a solid lens on top
+  loses the lens entirely once the launcher flattens everything to one colour.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Crate rim and body. -->
+    <path
+        android:pathData="M27,57 H85"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M31,57 H81 L76,84 H36 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+
+    <!-- Magnifier over the crate's left half, with the tick from the render's lens. -->
+    <path
+        android:pathData="M44,32 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5" />
+    <path
+        android:pathData="M33,44 L23,55"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M37,32 L42,37 L52,26"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

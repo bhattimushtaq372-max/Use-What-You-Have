@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Indonesian. The folder is `values-in`, not `values-id`: Android canonicalises Indonesian
+  to its legacy code, and `values-id` would never resolve.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Langkah kecil. Dampak besar.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Kamu punya lebih dari yang kamu kira</string>
+    <string name="onb_1_body">Botol, toples, kardus, baju lama — itu bahan baku, bukan sampah.</string>
+    <string name="onb_2_title">Gabungkan barangmu, ciptakan kegunaan baru</string>
+    <string name="onb_2_body">Temukan cara kreatif memakai ulang apa yang sudah kamu punya.</string>
+    <string name="onb_3_title">Catat. Berkembang. Beri dampak.</string>
+    <string name="onb_3_body">Lihat kemajuanmu, ikuti tantangan, dan ubah sesuatu setiap hari.</string>
+    <string name="onb_skip">Lewati</string>
+    <string name="onb_next">Lanjut</string>
+    <string name="onb_start">Mulai berkarya</string>
+    <string name="onb_page_indicator">Halaman %1$d dari %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Mau pengingat?</string>
+    <string name="notif_title_highlight">pengingat</string>
+    <string name="notif_body">Kami akan mengirim satu ide kreatif per hari. Tanpa spam, tanpa akun, dan tidak ada data yang keluar dari ponselmu.</string>
+    <string name="notif_benefit_daily">Satu ide kreatif setiap hari</string>
+    <string name="notif_benefit_challenge">Pengingat di hari tantangan</string>
+    <string name="notif_benefit_projects">Proyek baru untuk barangmu</string>
+    <string name="notif_allow">Aktifkan notifikasi</string>
+    <string name="notif_allow_pre33">Aktifkan pengingat</string>
+    <string name="notif_not_now">Nanti saja</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Beranda</string>
+    <string name="combine_tab">Gabung</string>
+    <string name="profile_tab">Profil</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Selamat pagi, %1$s 👋</string>
+    <string name="home_greeting_afternoon">Selamat siang, %1$s 👋</string>
+    <string name="home_greeting_evening">Selamat malam, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="other">Kamu punya %1$d barang siap pakai</item>
+    </plurals>
+    <string name="home_streak_unit">hari berturut-turut</string>
+    <string name="home_hero_title">Apa yang bisa kubuat hari ini?</string>
+    <string name="home_hero_body">Pilih barangmu, dapatkan ide nyata</string>
+    <string name="home_hero_cta">Gabungkan barangku</string>
+    <string name="home_badge_ideas">Ide cerdas</string>
+    <string name="home_badge_save">Hemat uang</string>
+    <string name="home_badge_love">Cintai yang ada</string>
+    <string name="home_badge_ideas_sub">Kreatif dan praktis</string>
+    <string name="home_badge_save_sub">Pakai yang sudah kamu punya</string>
+    <string name="home_badge_love_sub">Berkelanjutan dan bermakna</string>
+    <string name="home_pairs_title">Dua benda, satu ide</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Mode cepat</string>
+    <string name="home_mode_surprise">Kejutkan aku</string>
+    <string name="home_mode_surprise_sub">Biar aku yang pilih</string>
+    <string name="home_mode_zero_buy">Mode tanpa beli</string>
+    <string name="home_mode_zero_buy_sub">Buat dari yang sudah ada</string>
+    <string name="home_mode_one_object">Satu barang, banyak guna</string>
+    <string name="home_mode_one_object_sub">Temukan kegunaan lain</string>
+    <string name="home_mode_what_if">Bagaimana kalau?</string>
+    <string name="home_mode_what_if_sub">Coba perpaduan tak terduga</string>
+    <string name="home_add_item">Tambah barang</string>
+    <string name="home_add_item_sub">Kamera, galeri, atau ketik sendiri</string>
+    <string name="home_throw_title">Sebelum dibuang</string>
+    <string name="home_throw_body">Periksa satu barang sebelum masuk tempat sampah.</string>
+    <string name="home_throw_cta">Periksa satu barang</string>
+    <string name="scan_body_single">Sisakan satu benda saja dalam bingkai. Kami menyimpannya hanya jika yakin.</string>
+    <string name="scan_missed_matches">Dari daftarmu</string>
+    <string name="home_throw_slot">Kotak barang</string>
+    <string name="home_throw_browse">Atau telusuri berkas</string>
+    <string name="throwit_photo_reading">Membaca fotomu…</string>
+    <string name="throwit_photo_unknown">Kami tidak bisa mengenalinya. Pilih dari barangmu di bawah.</string>
+    <string name="cd_throwit_photo">Foto yang kamu pilih</string>
+    <string name="home_todays_idea">Ide hari ini</string>
+    <string name="home_badge_todays_idea">Ide hari ini</string>
+    <string name="home_badge_zero_buy">Tanpa beli</string>
+    <string name="home_badge_saved">Hemat %1$s</string>
+    <string name="home_badge_active">Aktif</string>
+    <plurals name="home_item_count">
+        <item quantity="other">%1$d barang</item>
+    </plurals>
+    <string name="home_make_this">Buat ini</string>
+    <string name="home_made_from">Dibuat dari barangmu</string>
+    <string name="home_see_all">Lihat semua</string>
+    <string name="home_continue">Lanjutkan</string>
+    <string name="home_join">Ikut</string>
+    <string name="home_stat_items_saved">Barang terselamatkan</string>
+    <string name="home_stat_items_saved_sub">dari tempat sampah</string>
+    <string name="home_stat_projects">Proyek selesai</string>
+    <string name="home_stat_projects_sub">karyamu</string>
+    <string name="home_stat_money">Uang terhemat</string>
+    <string name="home_stat_money_sub">sejauh ini</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Barangku</string>
+    <string name="stuff_subtitle">Semua yang sudah kamu punya</string>
+    <string name="stuff_your_items">Barangmu</string>
+    <string name="stuff_sort_by">Urutkan</string>
+    <string name="stuff_sort_recent">Baru ditambahkan</string>
+    <string name="stuff_sort_most">Paling banyak</string>
+    <string name="stuff_sort_alpha">A sampai Z</string>
+    <string name="stuff_stat_items">Barang</string>
+    <string name="stuff_stat_items_sub">total</string>
+    <string name="stuff_stat_categories">Kategori</string>
+    <string name="stuff_stat_categories_sub">tertata</string>
+    <string name="stuff_stat_projects">Proyek</string>
+    <string name="stuff_stat_projects_sub">bisa kamu buat</string>
+    <string name="stuff_stat_waste">Sampah</string>
+    <string name="stuff_stat_waste_sub">bisa dihindari</string>
+    <string name="stuff_add_more">Tambah barang lagi</string>
+    <string name="stuff_add_more_body">Makin banyak barang yang kamu tambahkan, makin banyak ide kreatif yang kamu dapat.</string>
+    <string name="stuff_add_item">Tambah barang</string>
+    <string name="stuff_empty_title">Belum ada apa-apa di sini</string>
+    <string name="stuff_empty_body">Tambahkan yang sudah kamu punya: toples, kardus, kaus lama. Tidak ada yang keluar dari ponselmu.</string>
+    <string name="stuff_item_count">%1$d barang</string>
+    <string name="stuff_item_count_one">1 barang</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Semua</string>
+    <string name="cat_containers">Wadah</string>
+    <string name="cat_fabric">Kain</string>
+    <string name="cat_paper_card">Kertas dan karton</string>
+    <string name="cat_plastic">Plastik</string>
+    <string name="cat_glass">Kaca</string>
+    <string name="cat_wood">Kayu</string>
+    <string name="cat_misc">Lain-lain</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Tambah barang</string>
+    <string name="add_search">Cari di daftar</string>
+    <string name="add_quantity">Jumlah</string>
+    <string name="add_photo">Tambah foto</string>
+    <string name="add_photo_attached">Foto ditambahkan</string>
+    <string name="add_photo_failed">Tidak bisa menyiapkan tempat untuk foto.</string>
+    <string name="add_photo_no_camera">Tidak ada aplikasi kamera di perangkat ini.</string>
+    <string name="add_pick_first">Pilih dulu sesuatu dari daftar</string>
+    <string name="add_kind_title">Ini mirip apa?</string>
+    <string name="add_kind_hint">Pilih yang paling mirip agar bisa dipakai dalam ide. Opsional.</string>
+    <string name="stuff_needs_kind">Ketuk untuk atur jenis</string>
+    <string name="room_all">Seluruh rumah</string>
+    <string name="room_kitchen">Dapur</string>
+    <string name="room_living">Ruang tamu</string>
+    <string name="room_bedroom">Kamar tidur</string>
+    <string name="room_bathroom">Kamar mandi</string>
+    <string name="room_utility">Ruang cuci</string>
+    <string name="room_outdoor">Luar rumah</string>
+    <string name="add_cta">Tambahkan ke barangku</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Gabungkan barangku</string>
+    <string name="combine_subtitle">Pilih 2 sampai 5 barangmu</string>
+    <string name="combine_reset">Atur ulang</string>
+    <string name="combine_hero_title">Pilih 2 sampai 5 barang</string>
+    <string name="combine_hero_body">Kami tunjukkan bisa jadi apa</string>
+    <string name="combine_search">Cari di barangmu</string>
+    <string name="combine_search_placeholder">Cari di barangmu</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Barang terpilih (%1$d)</string>
+    <string name="combine_select_hint">Pilih setidaknya 2 barang</string>
+    <string name="combine_cta">Gabungkan</string>
+    <string name="combine_cta_count">Gabungkan (%1$d)</string>
+    <string name="combine_cta_sub">Cari ide</string>
+    <string name="combine_mixing">Mencampur barangmu…</string>
+    <string name="combine_load_1">Memeriksa lebih dari 400 ide</string>
+    <string name="combine_load_2">Mencocokkan dengan yang kamu punya</string>
+    <string name="combine_load_3">Menilai berdasarkan bahan</string>
+    <string name="combine_load_4">Mengurutkan berdasarkan usaha</string>
+    <string name="combine_results">Hasil</string>
+    <string name="combine_result_count">Kamu bisa membuat %1$d benda</string>
+    <string name="combine_result_count_one">Kamu bisa membuat 1 benda</string>
+    <string name="combine_filter_all">Semua</string>
+    <string name="combine_filter_easy">Mudah</string>
+    <string name="combine_filter_quick">Kurang dari 30 menit</string>
+    <string name="combine_filter_zero_buy">Gratis</string>
+    <string name="combine_filter_low_budget">Budget kecil</string>
+    <string name="combine_filter_home">Rumah dan simpanan</string>
+    <string name="combine_filter_garden">Kebun</string>
+    <string name="combine_filter_complete">Tak perlu apa-apa lagi</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="other">Memakai semua %1$d barang</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">Perlu 1 barang lagi</string>
+    <string name="combine_saves">Hemat sekitar %1$s</string>
+    <string name="combine_empty_title">Perpaduan ini belum menghasilkan apa-apa</string>
+    <string name="combine_almost_title">Hampir — kurang satu</string>
+    <string name="combine_almost_body">Tidak ada yang bisa dibuat utuh dari campuran ini, tapi ini kurang satu benda saja.</string>
+    <string name="combine_empty_body">Kurangi satu barang, atau ganti sesuatu di bawah. Selalu ada jalan.</string>
+    <string name="combine_needs_kind_title">Pertama, ini apa?</string>
+    <string name="combine_needs_kind_body">%1$s belum menyebutkan mirip apa, jadi belum ada ide yang bisa memakainya. Sebutkan dan mereka akan mulai cocok.</string>
+    <string name="combine_needs_kind_cta">Atur ini apa</string>
+    <string name="combine_change_items">Ganti barang</string>
+    <string name="combine_surprise">Kejutkan aku</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Pindai barangmu</string>
+    <string name="scan_on_device">Di perangkat</string>
+    <string name="scan_body">Arahkan ke rak, laci, atau tumpukan. Kami menamai yang kami kenali, dan tidak ada yang keluar dari ponselmu.</string>
+    <string name="scan_results_title">Hasil pemindaian</string>
+    <string name="scan_rescan">Pindai lagi</string>
+    <string name="scan_capture_failed">Tidak bisa mengambil foto itu. Coba lagi.</string>
+    <string name="scan_commit_failed">Tidak bisa menyimpannya. Tidak ada yang ditambahkan — coba lagi.</string>
+    <plurals name="scan_found">
+        <item quantity="other">Kami menemukan %1$d barang</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="other">%1$d dikenali dan dipilih. %2$d perlu nama — konfirmasi atau ganti nama di bawah.</item>
+    </plurals>
+    <string name="scan_detected">Terdeteksi di foto ini</string>
+    <string name="scan_confidence">Yakin %1$d%%</string>
+    <string name="scan_needs_name">Perlu nama</string>
+    <string name="scan_in_your_items">Di barangmu</string>
+    <string name="scan_confirm_rename">Konfirmasi atau ganti nama</string>
+    <string name="scan_missed_title">Ada yang terlewat?</string>
+    <string name="scan_missed_body">Ketik namanya atau foto sendirian — kami tambahkan ke pemindaian yang sama.</string>
+    <string name="scan_missed_hint">mis. kaleng biskuit</string>
+    <string name="scan_shoot_alone">Foto sendirian</string>
+    <string name="scan_best_match">Kecocokan terbaik dari pemindaian ini</string>
+    <plurals name="scan_commit">
+        <item quantity="other">Tambahkan %1$d barang ke barangku</item>
+    </plurals>
+    <string name="scan_watch_video">Tonton video untuk pemindaian ini</string>
+    <string name="scan_watch_video_sub">Lihat bagaimana kami mengenali barang-barang ini</string>
+    <string name="scan_privacy">Datamu bersifat pribadi dan tetap di perangkat ini.</string>
+    <string name="scan_nothing_title">Kami tidak mengenali apa pun</string>
+    <string name="scan_nothing_body">Coba dengan cahaya lebih terang, atau satu benda sekaligus. Menambahkan lewat nama selalu bisa.</string>
+    <string name="scan_add_by_name">Tambahkan lewat nama</string>
+    <string name="scan_pick_from_gallery">Pilih dari galeri</string>
+    <string name="scan_photo_unreadable">Foto itu tidak bisa dibaca.</string>
+    <string name="scan_no_camera_banner">Kamu juga bisa menambahkan barang lewat nama.</string>
+    <string name="scan_low_light">Agak gelap — cahaya lebih banyak akan membantu.</string>
+    <string name="scan_no_link_app">Tidak ada aplikasi di perangkat ini yang bisa membuka tautan.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Waktu</string>
+    <string name="project_effort">Usaha</string>
+    <string name="project_cost">Biaya</string>
+    <string name="project_free">Gratis</string>
+    <string name="project_what_you_need">Yang kamu perlukan</string>
+    <string name="project_you_have_this">Ini sudah kamu punya</string>
+    <string name="project_you_have_all">Kamu punya semuanya</string>
+    <string name="project_also_needs">Perlu juga: %1$s</string>
+    <string name="project_optional">Opsional</string>
+    <string name="project_substitutes">Pengganti</string>
+    <string name="project_steps">Langkah</string>
+    <string name="project_see_all_steps">Lihat semua %1$d langkah</string>
+    <string name="project_start">Mulai membuat</string>
+    <string name="guide_step_of">Langkah %1$d dari %2$d</string>
+    <string name="guide_step">Langkah %1$d</string>
+    <string name="guide_done">Langkah selesai</string>
+    <string name="guide_back">Kembali</string>
+    <string name="guide_next">Lanjut</string>
+    <string name="guide_finish">Selesai</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Kamu berhasil</string>
+    <string name="complete_body">%1$s selesai. Itu %2$s terhemat dan %3$s tak jadi sampah.</string>
+    <string name="complete_stat_project">Proyek</string>
+    <string name="complete_stat_items">Barang terselamatkan</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Simpan ke karyaku</string>
+    <string name="complete_share">Bagikan</string>
+    <string name="complete_home">Kembali ke beranda</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Jelajahi</string>
+    <string name="discover_subtitle">Temukan ide dan proyek untuk memaksimalkan apa yang sudah kamu punya.</string>
+    <string name="discover_search">Cari di 400+ proyek</string>
+    <string name="discover_browse">Telusuri</string>
+    <string name="discover_collections">Koleksi</string>
+    <string name="discover_view_all">Lihat semua</string>
+    <string name="discover_project_count">%1$d proyek</string>
+    <string name="discover_cat_storage">Menyimpan dan menata</string>
+    <string name="discover_cat_garden">Kebun dan tanaman</string>
+    <string name="discover_cat_kids">Anak dan liburan</string>
+    <string name="discover_cat_lighting">Pencahayaan</string>
+    <string name="discover_cat_gifts">Hadiah</string>
+    <string name="discover_cat_repair">Perbaiki, bukan beli</string>
+    <string name="discover_empty_title">Tidak ada hasil</string>
+    <string name="discover_empty_body">Coba kata lain, atau telusuri kategori di bawah.</string>
+    <string name="discover_all">Semua proyek</string>
+    <string name="discover_popular">Proyek populer</string>
+    <string name="discover_zero_buy">Mode tanpa beli</string>
+    <string name="discover_quick">Ide 5 menit</string>
+    <string name="discover_results">%1$d hasil</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">Sebagai ganti %1$s</string>
+    <string name="project_tip">Tips</string>
+    <string name="project_you_need_count">%1$d dari %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Keluar dari panduan</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Mode tanpa beli</string>
+    <string name="zero_buy_subtitle">Barang yang biasa dibeli orang — dan apa yang bisa kamu buat sebagai gantinya.</string>
+    <string name="zero_buy_toggle_on">Combine hanya menyarankan proyek yang tidak butuh biaya.</string>
+    <string name="zero_buy_toggle_off">Aktifkan agar Combine hanya menampilkan proyek gratis.</string>
+    <string name="zero_buy_turn_off">Matikan</string>
+    <string name="zero_buy_make_instead">Buat sendiri saja</string>
+    <string name="zero_buy_avoided">Kamu menghindari %1$d pembelian</string>
+    <string name="oneobject_pick">Pilih satu benda</string>
+    <string name="oneobject_pick_body">Pilih satu barangmu dan kami tunjukkan semua cara memakainya lagi.</string>
+    <string name="throwit_pick_body">Pilih barang yang hendak kamu buang.</string>
+    <string name="throwit_empty_title">Belum ada yang dipilih</string>
+    <string name="throwit_empty_body">Ketuk salah satu barangmu di atas, atau pakai foto, dan kami akan bilang apakah layak disimpan.</string>
+    <string name="throwit_uses">Masih bisa jadi apa</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Belum ada apa-apa di sini</string>
+    <string name="empty_no_projects_body">Tambahkan beberapa barang dan ini akan cepat terisi.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Dipilih</string>
+    <string name="privacy_policy_body">Use What You Have tidak mengumpulkan apa pun.\n\nTanpa akun, tanpa masuk, tanpa analitik. Aplikasi ini bahkan tidak punya izin INTERNET, jadi ia tak bisa mengirim apa pun ke mana pun sekalipun ingin.\n\nSemua yang kamu tambahkan — barangmu, fotomu, karyamu, tantanganmu, dan pengaturanmu — hanya tersimpan di perangkat ini, di penyimpanan pribadi aplikasi. Ini dikecualikan dari cadangan awan maupun pemindahan antarperangkat.\n\nKamera: opsional. Foto yang kamu ambil tetap di penyimpanan pribadi aplikasi dan tidak pernah diunggah. Pengenalan sepenuhnya berjalan di perangkatmu, dengan model yang ada di dalam aplikasi.\n\nNotifikasi: opsional. Ide harian dipilih di perangkatmu dari proyek-proyek yang ada di aplikasi.\n\nSesuatu keluar dari aplikasi hanya ketika kamu sendiri menekan tautan atau tombol bagikan, dan itu diserahkan ke aplikasi yang kamu pilih.\n\nDi pengaturan kamu bisa mengekspor semuanya ke berkas JSON, atau menghapus semuanya. Mencopot aplikasi juga menghapus semuanya.</string>
+    <string name="licenses_body">Aplikasi ini dibangun di atas perangkat lunak sumber terbuka, semuanya dengan lisensi bebas.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose dan Material 3\n• Google ML Kit — Object Detection dan Image Labeling (model bawaan)\n• Kotlin dan pustaka standar Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, oleh Rasmus Andersson\n• Manrope, oleh Mikhail Sharanda\n\nTidak ada pustaka, fon, ikon, atau ilustrasi berbayar yang dipakai di mana pun dalam aplikasi ini. Setiap ikon digambar sebagai vektor di dalam aplikasi; setiap ilustrasi dibuat dalam kode.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Karyaku</string>
+    <string name="creations_delete">Hapus</string>
+    <string name="creations_delete_title">Hapus karya ini?</string>
+    <string name="creations_delete_body">“%1$s” dan kemajuannya akan dihapus. Proyeknya tetap ada di Jelajahi.</string>
+    <string name="creations_in_progress">Sedang dikerjakan</string>
+    <string name="creations_completed">Selesai</string>
+    <string name="creations_empty_title">Belum membuat apa-apa</string>
+    <string name="creations_empty_body">Mulailah dari yang kecil.</string>
+    <string name="favorites_title">Favorit</string>
+    <string name="favorites_empty_title">Belum ada yang disimpan</string>
+    <string name="favorites_empty_body">Ketuk penanda di proyek mana pun dan ia akan tersimpan di sini.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d hari berturut-turut 🔥</string>
+    <string name="challenges_streak_sub">Teruskan, kamu hebat</string>
+    <string name="challenges_history">Riwayat rentetan</string>
+    <string name="challenges_day_of">Hari %1$d dari %2$d</string>
+    <string name="challenges_on_fire">Kamu sedang panas 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%1$d hari lagi menuju lencana juara %2$d hari</string>
+    <string name="challenges_unlock_done">Kamu mendapat lencana juara %1$d hari</string>
+    <string name="cd_challenges_trophy">Piala emas</string>
+    <string name="challenges_stat_avoided">Pembelian terhindar</string>
+    <string name="challenges_stat_kept">Uang terhemat</string>
+    <string name="challenges_stat_waste">Sampah terhindar</string>
+    <string name="challenges_seven_day">Rentetan 7 harimu</string>
+    <string name="challenges_legend_done">Selesai</string>
+    <string name="challenges_legend_missed">Terlewat</string>
+    <string name="cd_week_done">%1$s, selesai</string>
+    <string name="cd_week_today">%1$s, hari ini</string>
+    <string name="cd_week_missed">%1$s, terlewat</string>
+    <string name="cd_week_upcoming">%1$s, belum tiba</string>
+    <string name="challenges_completed">Selesai</string>
+    <string name="challenges_missed">Terlewat</string>
+    <string name="challenges_title">Tantangan</string>
+    <string name="challenges_state_active">Aktif</string>
+    <string name="challenges_state_new">Baru</string>
+    <string name="challenges_state_done">Selesai</string>
+    <string name="challenges_tasks">%1$d / %2$d tugas</string>
+    <plurals name="challenges_days">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <string name="challenges_achievements">Pencapaian</string>
+    <string name="challenges_unlocked">Terbuka</string>
+    <string name="challenges_locked">Terkunci</string>
+    <string name="challenges_daily_tip">Tips hari ini</string>
+    <string name="challenges_daily_tip_body">Langkah kecil hari ini membuat esok lebih baik.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d barang terselamatkan</string>
+    <string name="impact_since">dari tempat sampah sejak %1$s</string>
+    <string name="impact_stat_reused">Dipakai ulang</string>
+    <string name="impact_stat_completed">Proyek selesai</string>
+    <string name="impact_stat_money">Uang terhemat</string>
+    <string name="impact_stat_waste">Sampah terhindar</string>
+    <string name="impact_last_six">Enam bulan terakhir</string>
+    <string name="impact_by_material">Menurut bahan</string>
+    <string name="impact_footnote">Perkiraan berdasarkan proyek yang kamu simpan. Tidak ada yang diunggah.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Tanpa akun · Sepenuhnya luring</string>
+    <string name="profile_maker_since">Berkarya sejak %1$s</string>
+    <string name="profile_reminders_off">Pengingat nonaktif</string>
+    <string name="profile_reminders_off_body">Kamu tidak akan menerima pengingat</string>
+    <string name="profile_turn_on">Aktifkan</string>
+    <string name="profile_stat_made">Dibuat</string>
+    <string name="profile_stat_made_sub">proyek yang dibuat</string>
+    <string name="profile_stat_saved">Disimpan</string>
+    <string name="profile_stat_saved_sub">ide tersimpan</string>
+    <string name="profile_stat_streak">Rentetan</string>
+    <string name="profile_stat_streak_sub">teruskan</string>
+    <string name="settings_preferences">Preferensi</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="language_welcome">Selamat datang!</string>
+    <string name="language_subtitle">Pilih bahasamu dan mulai berkarya lebih banyak dari yang sudah kamu punya.</string>
+    <string name="language_default">Bawaan</string>
+    <string name="language_continue">Lanjutkan</string>
+    <string name="cd_language_hero">Keranjang berisi barang rumah tangga di samping bola dunia, dengan sapaan dalam beberapa bahasa</string>
+    <string name="settings_units">Satuan</string>
+    <string name="settings_currency">Mata uang</string>
+    <string name="settings_reminders">Pengingat</string>
+    <string name="settings_daily_idea">Ide harian</string>
+    <string name="settings_reminder_on">Aktif, %1$s</string>
+    <string name="settings_reminder_off">Nonaktif</string>
+    <string name="settings_reminder_blocked">Diblokir</string>
+    <string name="settings_my_data">Dataku</string>
+    <string name="settings_export">Ekspor dataku</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Berkas ekspor tidak bisa ditulis.</string>
+    <string name="complete_share_text">Aku membuat %1$s hanya dari barang-barangku sendiri — tanpa bahan baru.</string>
+    <string name="settings_clear_items">Hapus barangku</string>
+    <string name="settings_reset">Atur ulang semuanya</string>
+    <string name="settings_about">Tentang aplikasi</string>
+    <string name="settings_privacy">Kebijakan privasi</string>
+    <string name="settings_licenses">Lisensi sumber terbuka</string>
+    <string name="settings_version">Versi</string>
+    <string name="settings_privacy_statement">Aplikasi ini berjalan sepenuhnya luring. Tanpa akun, tanpa pelacakan, tanpa pengumpulan data. Semuanya tetap di perangkat ini.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Kejutkan aku ✨</string>
+    <string name="surprise_subtitle">Kami akan memilih sesuatu yang kreatif dari barangmu</string>
+    <string name="surprise_how">Cara kerjanya</string>
+    <string name="surprise_heading">Ini kejutanmu</string>
+    <string name="surprise_sub">Kami menemukan ide bagus dari yang sudah kamu punya.</string>
+    <string name="surprise_great_match">Sangat cocok</string>
+    <string name="surprise_eco">Baik untuk rumahmu dan untuk bumi</string>
+    <string name="surprise_saves">Hemat %1$s</string>
+    <string name="surprise_needs">Kamu bisa membuatnya dari</string>
+    <string name="surprise_why">Kenapa yang ini?</string>
+    <string name="surprise_why_body">Barang-barang ini sudah kamu punya dan cocok dipadukan.</string>
+    <string name="surprise_shuffle">Pilih lagi</string>
+    <string name="surprise_open">Buka proyek</string>
+    <string name="surprise_footer">100%% kejutan. 100%% dari barangmu.</string>
+    <string name="whatif_title">Bagaimana kalau</string>
+    <string name="whatif_subtitle">Coba perpaduan seru dan temukan ide baru</string>
+    <string name="whatif_prompt_lead">Bagaimana kalau aku</string>
+    <string name="whatif_prompt_combine">menggabungkan</string>
+    <string name="whatif_prompt_and">dengan</string>
+    <string name="whatif_lets_see">Mari lihat apa yang bisa dibuat</string>
+    <string name="whatif_your_items">Barangmu</string>
+    <string name="whatif_scenarios">Coba skenario lain</string>
+    <string name="whatif_ideas">Yang bisa kamu buat</string>
+    <string name="whatif_wild">Ide nekat</string>
+    <string name="whatif_feasibility">Kelayakan</string>
+    <string name="whatif_why_works">Kenapa ini berhasil</string>
+    <string name="whatif_more">Ide lainnya</string>
+    <string name="oneobject_title">Satu barang, banyak guna</string>
+    <string name="oneobject_subtitle">Cari tahu berapa banyak cara satu barang bisa berguna lagi.</string>
+    <string name="oneobject_selected">Barang terpilih</string>
+    <string name="oneobject_lives">Ditemukan %1$d kegunaan</string>
+    <string name="oneobject_another_title">Punya ide lain?</string>
+    <string name="oneobject_another_body">Kamu bisa menciptakan idemu sendiri dengan barang ini.</string>
+    <string name="throwit_title">Sebelum dibuang</string>
+    <plurals name="throwit_dont">
+        <item quantity="other">Jangan dibuang — %1$d kegunaan</item>
+    </plurals>
+    <string name="throwit_recycle">Daur ulang dengan benar</string>
+    <string name="throwit_recycle_body">Tidak ada ide yang memakai ini. Buang ke tempat yang tepat, lalu coba benda lain di atas.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Tambahkan foto barangmu?</string>
+    <string name="dialog_camera_body">Foto tetap di perangkatmu. Kami tidak mengunggah apa pun.</string>
+    <string name="dialog_camera_allow">Aktifkan kamera</string>
+    <string name="dialog_camera_skip">Lewati</string>
+    <string name="dialog_camera_blocked">Kamu juga bisa menambahkan barang tanpa foto.</string>
+    <string name="dialog_open_settings">Buka pengaturan</string>
+    <string name="dialog_how_title">Cara kerjanya</string>
+    <string name="dialog_how_body">Kami membaca daftar barangmu, menilai tiap proyek dari seberapa banyak bahannya sudah kamu punya, lalu memilih salah satu yang terbaik. Tanpa internet, tanpa akun — seluruh daftarnya ada di dalam aplikasi.</string>
+    <string name="dialog_got_it">Mengerti</string>
+    <string name="dialog_exit_title">Sudah mau pergi?</string>
+    <string name="dialog_exit_body">Ada %1$d ide setengah jadi yang menunggu.</string>
+    <string name="dialog_stay">Tetap di sini</string>
+    <string name="dialog_exit">Keluar</string>
+    <string name="dialog_leave_guide_title">Keluar dari panduan ini?</string>
+    <string name="dialog_leave_guide_body">Kemajuanmu tersimpan.</string>
+    <string name="dialog_keep_making">Lanjut berkarya</string>
+    <string name="dialog_leave">Keluar</string>
+    <string name="dialog_keep_everything">Simpan semuanya</string>
+    <string name="dialog_type_to_confirm">Ketik “%1$s” untuk mengonfirmasi</string>
+    <string name="dialog_clear_items_title">Hapus barangku?</string>
+    <string name="dialog_clear_items_body">Ini menghapus semua barang dan pemindaian. Karya dan tantanganmu tetap ada.</string>
+    <string name="dialog_reset_title">Atur ulang semuanya?</string>
+    <string name="dialog_reset_body">Ini menghapus semua barang, karya, tantangan, dan pengaturan di perangkat ini. Tidak bisa dibatalkan.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Mudah</string>
+    <string name="difficulty_medium">Sedang</string>
+    <string name="difficulty_hard">Sulit</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">mnt</string>
+    <string name="unit_hours">jam</string>
+    <string name="units_metric">Metrik</string>
+    <string name="units_imperial">Imperial</string>
+
+    <!-- Generic -->
+    <string name="action_back">Kembali</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_search">Cari</string>
+    <string name="action_sort">Urutkan</string>
+    <string name="action_filter">Saring</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_bookmark">Penanda</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="profile_rename">Ganti namamu</string>
+    <string name="profile_rename_body">Hanya untuk sapaan. Tetap di perangkat ini.</string>
+    <string name="profile_rename_placeholder">Namamu</string>
+    <string name="action_favorite_add">Tambahkan ke favorit</string>
+    <string name="action_favorite_remove">Hapus dari favorit</string>
+    <string name="action_scan">Pindai</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_remove">Hapus</string>
+    <string name="action_more">Opsi lainnya</string>
+    <string name="action_increase">Tambah</string>
+    <string name="action_decrease">Kurangi</string>
+    <string name="error_generic_title">Ada yang salah</string>
+    <string name="share_app">Bagikan aplikasi</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, terpilih, %2$d dari %3$d</string>
+    <string name="cd_not_selected">%1$s, tidak terpilih</string>
+    <string name="cd_splash_shelf">Rak berisi tanaman, toples kaca, buku, dan kain terlipat</string>
+    <string name="cd_onb_1">Toples kaca penuh kain gulung di samping tanaman dalam pot</string>
+    <string name="cd_onb_2">Peti berisi tanaman, selimut terlipat, tali, dan toples</string>
+    <string name="cd_onb_3">Meja dengan lampu, tanaman, toples berisi lampu hias, dan papan memo</string>
+    <string name="cd_notif_box">Kotak berisi tanaman, toples, denim terlipat, dan pot tanah liat, berlabel “Barangku”</string>
+    <string name="cd_home_basket">Keranjang berisi bahan kerajinan</string>
+    <string name="cd_scan_photo">Foto yang baru diambil</string>
+    <plurals name="cd_home_streak">
+        <item quantity="other">Rentetan %1$d hari. Membuka tantangan.</item>
+    </plurals>
+
+</resources>

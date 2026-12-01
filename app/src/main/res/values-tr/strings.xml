@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Turkish.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Küçük adımlar. Büyük etki.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Sandığından fazlasına sahipsin</string>
+    <string name="onb_1_body">Şişeler, kavanozlar, kutular, eski kıyafetler: çöp değil, ham madde.</string>
+    <string name="onb_2_title">Eşyalarını birleştir, yeni kullanımlar yarat</string>
+    <string name="onb_2_body">Elindekileri yeniden değerlendirmenin yaratıcı yollarını keşfet.</string>
+    <string name="onb_3_title">Takip et. Gelişt. Fark yarat.</string>
+    <string name="onb_3_body">İlerlemeni gör, meydan okumalara katıl ve her gün bir şeyi değiştir.</string>
+    <string name="onb_skip">Atla</string>
+    <string name="onb_next">İleri</string>
+    <string name="onb_start">Yapmaya başla</string>
+    <string name="onb_page_indicator">Sayfa %1$d / %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Hatırlatma ister misin?</string>
+    <string name="notif_title_highlight">Hatırlatma</string>
+    <string name="notif_body">Günde bir yaratıcı fikir göndereceğiz. Spam yok, hesap yok ve hiçbir veri telefonundan çıkmaz.</string>
+    <string name="notif_benefit_daily">Her gün bir yaratıcı fikir</string>
+    <string name="notif_benefit_challenge">Meydan okuma günü hatırlatması</string>
+    <string name="notif_benefit_projects">Eşyaların için yeni projeler</string>
+    <string name="notif_allow">Bildirimleri aç</string>
+    <string name="notif_allow_pre33">Hatırlatmaları aç</string>
+    <string name="notif_not_now">Şimdi değil</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Ana sayfa</string>
+    <string name="combine_tab">Birleştir</string>
+    <string name="profile_tab">Profil</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Günaydın, %1$s 👋</string>
+    <string name="home_greeting_afternoon">İyi günler, %1$s 👋</string>
+    <string name="home_greeting_evening">İyi akşamlar, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">Kullanıma hazır %1$d şeyin var</item>
+        <item quantity="other">Kullanıma hazır %1$d şeyin var</item>
+    </plurals>
+    <string name="home_streak_unit">gün üst üste</string>
+    <string name="home_hero_title">Bugün ne yapabilirim?</string>
+    <string name="home_hero_body">Eşyalarını seç, gerçek fikirler al</string>
+    <string name="home_hero_cta">Eşyalarımı birleştir</string>
+    <string name="home_badge_ideas">Akıllı fikirler</string>
+    <string name="home_badge_save">Para biriktir</string>
+    <string name="home_badge_love">Olanı sev</string>
+    <string name="home_badge_ideas_sub">Yaratıcı ve pratik</string>
+    <string name="home_badge_save_sub">Zaten sahip olduğunu kullan</string>
+    <string name="home_badge_love_sub">Sürdürülebilir ve anlamlı</string>
+    <string name="home_pairs_title">İki şey, tek fikir</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Hızlı modlar</string>
+    <string name="home_mode_surprise">Beni şaşırt</string>
+    <string name="home_mode_surprise_sub">Senin için ben seçeyim</string>
+    <string name="home_mode_zero_buy">Sıfır alışveriş modu</string>
+    <string name="home_mode_zero_buy_sub">Elindekiyle yap</string>
+    <string name="home_mode_one_object">Bir eşya, birçok hayat</string>
+    <string name="home_mode_one_object_sub">Başka kullanımları keşfet</string>
+    <string name="home_mode_what_if">Ya şöyle olsa?</string>
+    <string name="home_mode_what_if_sub">Beklenmedik bir karışım dene</string>
+    <string name="home_add_item">Eşya ekle</string>
+    <string name="home_add_item_sub">Kamera, galeri veya elle</string>
+    <string name="home_throw_title">Atmadan önce</string>
+    <string name="home_throw_body">Çöpe gitmeden önce bir eşyayı kontrol et.</string>
+    <string name="home_throw_cta">Bir eşyayı kontrol et</string>
+    <string name="scan_body_single">Karede tek bir nesne bırak. Yalnızca emin olursak saklarız.</string>
+    <string name="scan_missed_matches">Listenden</string>
+    <string name="home_throw_slot">Eşya kutusu</string>
+    <string name="home_throw_browse">Ya da dosyalara göz at</string>
+    <string name="throwit_photo_reading">Fotoğrafın okunuyor…</string>
+    <string name="throwit_photo_unknown">Bunu tanıyamadık. Aşağıdan kendi eşyalarından seç.</string>
+    <string name="cd_throwit_photo">Seçtiğin fotoğraf</string>
+    <string name="home_todays_idea">Bugünün fikri</string>
+    <string name="home_badge_todays_idea">Bugünün fikri</string>
+    <string name="home_badge_zero_buy">Sıfır alışveriş</string>
+    <string name="home_badge_saved">%1$s tasarruf</string>
+    <string name="home_badge_active">Etkin</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d eşya</item>
+        <item quantity="other">%1$d eşya</item>
+    </plurals>
+    <string name="home_make_this">Bunu yap</string>
+    <string name="home_made_from">Senin eşyalarından</string>
+    <string name="home_see_all">Tümünü gör</string>
+    <string name="home_continue">Devam</string>
+    <string name="home_join">Katıl</string>
+    <string name="home_stat_items_saved">Kurtarılan eşya</string>
+    <string name="home_stat_items_saved_sub">çöpten</string>
+    <string name="home_stat_projects">Yapılan proje</string>
+    <string name="home_stat_projects_sub">senin elinden</string>
+    <string name="home_stat_money">Biriken tasarruf</string>
+    <string name="home_stat_money_sub">şimdiye kadar</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Eşyalarım</string>
+    <string name="stuff_subtitle">Zaten sahip olduğun her şey</string>
+    <string name="stuff_your_items">Eşyaların</string>
+    <string name="stuff_sort_by">Sırala</string>
+    <string name="stuff_sort_recent">Yeni eklenenler</string>
+    <string name="stuff_sort_most">En çok olan</string>
+    <string name="stuff_sort_alpha">A\'dan Z\'ye</string>
+    <string name="stuff_stat_items">Eşya</string>
+    <string name="stuff_stat_items_sub">toplam</string>
+    <string name="stuff_stat_categories">Kategori</string>
+    <string name="stuff_stat_categories_sub">düzenli</string>
+    <string name="stuff_stat_projects">Proje</string>
+    <string name="stuff_stat_projects_sub">yapabilirsin</string>
+    <string name="stuff_stat_waste">Atık</string>
+    <string name="stuff_stat_waste_sub">önlenebilir</string>
+    <string name="stuff_add_more">Daha fazla eşya ekle</string>
+    <string name="stuff_add_more_body">Ne kadar çok eşya eklersen o kadar çok yaratıcı fikir alırsın.</string>
+    <string name="stuff_add_item">Eşya ekle</string>
+    <string name="stuff_empty_title">Burada henüz bir şey yok</string>
+    <string name="stuff_empty_body">Elindekileri ekle: kavanozlar, kutular, eski tişörtler. Hiçbir şey telefonundan çıkmaz.</string>
+    <string name="stuff_item_count">%1$d eşya</string>
+    <string name="stuff_item_count_one">1 eşya</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Tümü</string>
+    <string name="cat_containers">Kaplar</string>
+    <string name="cat_fabric">Kumaş</string>
+    <string name="cat_paper_card">Kâğıt ve karton</string>
+    <string name="cat_plastic">Plastik</string>
+    <string name="cat_glass">Cam</string>
+    <string name="cat_wood">Ahşap</string>
+    <string name="cat_misc">Diğer</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Eşya ekle</string>
+    <string name="add_search">Listede ara</string>
+    <string name="add_quantity">Adet</string>
+    <string name="add_photo">Fotoğraf ekle</string>
+    <string name="add_photo_attached">Fotoğraf eklendi</string>
+    <string name="add_photo_failed">Fotoğraf için yer hazırlanamadı.</string>
+    <string name="add_photo_no_camera">Bu cihazda kamera uygulaması yok.</string>
+    <string name="add_pick_first">Önce listeden bir şey seç</string>
+    <string name="add_kind_title">Neye benziyor?</string>
+    <string name="add_kind_hint">Fikirlerde kullanılabilmesi için en yakın şeyi seç. İsteğe bağlı.</string>
+    <string name="stuff_needs_kind">Türü ayarlamak için dokun</string>
+    <string name="room_all">Tüm ev</string>
+    <string name="room_kitchen">Mutfak</string>
+    <string name="room_living">Oturma odası</string>
+    <string name="room_bedroom">Yatak odası</string>
+    <string name="room_bathroom">Banyo</string>
+    <string name="room_utility">Kiler</string>
+    <string name="room_outdoor">Dışarısı</string>
+    <string name="add_cta">Eşyalarıma ekle</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Eşyalarımı birleştir</string>
+    <string name="combine_subtitle">Eşyalarından 2–5 tanesini seç</string>
+    <string name="combine_reset">Sıfırla</string>
+    <string name="combine_hero_title">2–5 eşya seç</string>
+    <string name="combine_hero_body">Neye dönüşebileceklerini gösterelim</string>
+    <string name="combine_search">Eşyalarında ara</string>
+    <string name="combine_search_placeholder">Eşyalarında ara</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Seçilen eşyalar (%1$d)</string>
+    <string name="combine_select_hint">En az 2 eşya seç</string>
+    <string name="combine_cta">Birleştir</string>
+    <string name="combine_cta_count">Birleştir (%1$d)</string>
+    <string name="combine_cta_sub">Fikir bul</string>
+    <string name="combine_mixing">Eşyaların karıştırılıyor…</string>
+    <string name="combine_load_1">400\'den fazla fikir taranıyor</string>
+    <string name="combine_load_2">Elindekilerle eşleştiriliyor</string>
+    <string name="combine_load_3">Malzemeye göre puanlanıyor</string>
+    <string name="combine_load_4">Zahmete göre sıralanıyor</string>
+    <string name="combine_results">Sonuçlar</string>
+    <string name="combine_result_count">%1$d şey yapabilirsin</string>
+    <string name="combine_result_count_one">1 şey yapabilirsin</string>
+    <string name="combine_filter_all">Tümü</string>
+    <string name="combine_filter_easy">Kolay</string>
+    <string name="combine_filter_quick">30 dakikanın altı</string>
+    <string name="combine_filter_zero_buy">Ücretsiz</string>
+    <string name="combine_filter_low_budget">Az bütçe</string>
+    <string name="combine_filter_home">Ev ve düzen</string>
+    <string name="combine_filter_garden">Bahçe</string>
+    <string name="combine_filter_complete">Başka bir şey gerekmez</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">%1$d eşyanı kullanır</item>
+        <item quantity="other">%1$d eşyanın hepsini kullanır</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">1 eşya daha gerekiyor</string>
+    <string name="combine_saves">Yaklaşık %1$s tasarruf</string>
+    <string name="combine_empty_title">Bu karışımdan sağlam bir şey çıkmadı</string>
+    <string name="combine_almost_title">Az kaldı — bir şey eksik</string>
+    <string name="combine_almost_body">Bu karışımdan tam bir şey çıkmıyor ama bunlara tek bir parça eksik.</string>
+    <string name="combine_empty_body">Bir eşya çıkar ya da aşağıdan birini değiştir. Her zaman bir yol vardır.</string>
+    <string name="combine_needs_kind_title">Önce: bunlar ne?</string>
+    <string name="combine_needs_kind_body">%1$s neye benzediğini söylemedi, bu yüzden hiçbir fikir bunları kullanamıyor. Söyle, eşleşmeye başlasınlar.</string>
+    <string name="combine_needs_kind_cta">Ne olduklarını ayarla</string>
+    <string name="combine_change_items">Eşyaları değiştir</string>
+    <string name="combine_surprise">Beni şaşırt</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Eşyalarını tara</string>
+    <string name="scan_on_device">Cihazda</string>
+    <string name="scan_body">Bir rafa, çekmeceye ya da yığına doğrult. Tanıdıklarımızı adlandırırız ve hiçbir şey telefonundan çıkmaz.</string>
+    <string name="scan_results_title">Tarama sonuçları</string>
+    <string name="scan_rescan">Yeniden tara</string>
+    <string name="scan_capture_failed">Fotoğraf çekilemedi. Tekrar dene.</string>
+    <string name="scan_commit_failed">Kaydedilemedi. Hiçbir şey eklenmedi — tekrar dene.</string>
+    <plurals name="scan_found">
+        <item quantity="one">%1$d eşya bulduk</item>
+        <item quantity="other">%1$d eşya bulduk</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d tanesi tanındı ve seçildi. %2$d tanesine ad gerekiyor — aşağıda onayla ya da yeniden adlandır.</item>
+        <item quantity="other">%1$d tanesi tanındı ve seçildi. %2$d tanesine ad gerekiyor — aşağıda onayla ya da yeniden adlandır.</item>
+    </plurals>
+    <string name="scan_detected">Bu fotoğrafta bulundu</string>
+    <string name="scan_confidence">%%%1$d emin</string>
+    <string name="scan_needs_name">Ad gerekiyor</string>
+    <string name="scan_in_your_items">Eşyalarında</string>
+    <string name="scan_confirm_rename">Onayla ya da yeniden adlandır</string>
+    <string name="scan_missed_title">Bir şey mi kaçtı?</string>
+    <string name="scan_missed_body">Adını yaz ya da tek başına çek — aynı taramaya ekleriz.</string>
+    <string name="scan_missed_hint">ör. bisküvi kutusu</string>
+    <string name="scan_shoot_alone">Tek başına çek</string>
+    <string name="scan_best_match">Bu taramanın en iyi eşleşmesi</string>
+    <plurals name="scan_commit">
+        <item quantity="one">%1$d eşyayı eşyalarıma ekle</item>
+        <item quantity="other">%1$d eşyayı eşyalarıma ekle</item>
+    </plurals>
+    <string name="scan_watch_video">Bu tarama için video izle</string>
+    <string name="scan_watch_video_sub">Bu eşyaları nasıl tanıdığımızı gör</string>
+    <string name="scan_privacy">Verilerin özeldir ve bu cihazda kalır.</string>
+    <string name="scan_nothing_title">Hiçbir şey tanıyamadık</string>
+    <string name="scan_nothing_body">Daha fazla ışık dene ya da tek tek çek. Adıyla eklemek her zaman mümkün.</string>
+    <string name="scan_add_by_name">Adıyla ekle</string>
+    <string name="scan_pick_from_gallery">Galeriden seç</string>
+    <string name="scan_photo_unreadable">Bu fotoğraf okunamadı.</string>
+    <string name="scan_no_camera_banner">Eşyaları adıyla da ekleyebilirsin.</string>
+    <string name="scan_low_light">Biraz karanlık — daha fazla ışık iyi olur.</string>
+    <string name="scan_no_link_app">Bu cihazda bağlantı açabilen bir uygulama yok.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Süre</string>
+    <string name="project_effort">Zahmet</string>
+    <string name="project_cost">Maliyet</string>
+    <string name="project_free">Ücretsiz</string>
+    <string name="project_what_you_need">Neye ihtiyacın var</string>
+    <string name="project_you_have_this">Bu sende var</string>
+    <string name="project_you_have_all">Her şeyin var</string>
+    <string name="project_also_needs">Ayrıca gerekir: %1$s</string>
+    <string name="project_optional">İsteğe bağlı</string>
+    <string name="project_substitutes">Alternatifler</string>
+    <string name="project_steps">Adımlar</string>
+    <string name="project_see_all_steps">%1$d adımın tümünü gör</string>
+    <string name="project_start">Yapmaya başla</string>
+    <string name="guide_step_of">Adım %1$d / %2$d</string>
+    <string name="guide_step">Adım %1$d</string>
+    <string name="guide_done">Adım tamam</string>
+    <string name="guide_back">Geri</string>
+    <string name="guide_next">İleri</string>
+    <string name="guide_finish">Bitir</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Başardın</string>
+    <string name="complete_body">%1$s tamam. Bu %2$s tasarruf ve %3$s daha az çöp demek.</string>
+    <string name="complete_stat_project">Proje</string>
+    <string name="complete_stat_items">Kurtarılan eşya</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Yapıtlarıma kaydet</string>
+    <string name="complete_share">Paylaş</string>
+    <string name="complete_home">Ana sayfaya dön</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Keşfet</string>
+    <string name="discover_subtitle">Elindekilerden en iyi şekilde yararlanmak için fikirler ve projeler bul.</string>
+    <string name="discover_search">400\'den fazla projede ara</string>
+    <string name="discover_browse">Göz at</string>
+    <string name="discover_collections">Koleksiyonlar</string>
+    <string name="discover_view_all">Tümünü gör</string>
+    <string name="discover_project_count">%1$d proje</string>
+    <string name="discover_cat_storage">Saklama ve düzen</string>
+    <string name="discover_cat_garden">Bahçe ve bitkiler</string>
+    <string name="discover_cat_kids">Çocuklar ve tatil</string>
+    <string name="discover_cat_lighting">Aydınlatma</string>
+    <string name="discover_cat_gifts">Hediyeler</string>
+    <string name="discover_cat_repair">Satın almak yerine onar</string>
+    <string name="discover_empty_title">Sonuç yok</string>
+    <string name="discover_empty_body">Başka bir kelime dene ya da aşağıdan bir kategoriye göz at.</string>
+    <string name="discover_all">Tüm projeler</string>
+    <string name="discover_popular">Popüler projeler</string>
+    <string name="discover_zero_buy">Sıfır alışveriş modu</string>
+    <string name="discover_quick">5 dakikalık fikirler</string>
+    <string name="discover_results">%1$d sonuç</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">%1$s yerine</string>
+    <string name="project_tip">İpucu</string>
+    <string name="project_you_need_count">%1$d / %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Kılavuzdan çık</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Sıfır alışveriş modu</string>
+    <string name="zero_buy_subtitle">İnsanların genelde satın aldığı şeyler ve onların yerine ne yapabileceğin.</string>
+    <string name="zero_buy_toggle_on">Combine yalnızca hiçbir şeye mal olmayan projeleri önerir.</string>
+    <string name="zero_buy_toggle_off">Aç ki Combine\'de sadece ücretsiz projeler kalsın.</string>
+    <string name="zero_buy_turn_off">Kapat</string>
+    <string name="zero_buy_make_instead">Yerine bunu yap</string>
+    <string name="zero_buy_avoided">%1$d alışverişten kaçındın</string>
+    <string name="oneobject_pick">Bir eşya seç</string>
+    <string name="oneobject_pick_body">Kendi eşyalarından birini seç, onu yeniden kullanmanın her yolunu gösterelim.</string>
+    <string name="throwit_pick_body">Atmak üzere olduğun şeyi seç.</string>
+    <string name="throwit_empty_title">Henüz bir şey seçilmedi</string>
+    <string name="throwit_empty_body">Yukarıdaki eşyalarından birine dokun ya da bir fotoğraf kullan; saklamaya değer mi söyleyelim.</string>
+    <string name="throwit_uses">Hâlâ neye dönüşebilir</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Burada henüz bir şey yok</string>
+    <string name="empty_no_projects_body">Birkaç eşya ekle, burası hızla dolar.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Seçildi</string>
+    <string name="privacy_policy_body">Use What You Have hiçbir şey toplamaz.\n\nHesap yok, oturum açma yok, analitik yok. Uygulamanın INTERNET izni bile yok; istese de hiçbir yere hiçbir şey gönderemez.\n\nEklediğin her şey — eşyaların, fotoğrafların, yapıtların, meydan okumaların ve ayarların — yalnızca bu cihazda, uygulamanın özel deposunda kalır. Hem bulut yedeklemesinin hem de cihazdan cihaza aktarımın dışında tutulur.\n\nKamera: isteğe bağlı. Çektiğin fotoğraflar uygulamanın özel deposunda kalır ve asla yüklenmez. Tanıma tamamen cihazında, uygulamanın içindeki modelle yapılır.\n\nBildirimler: isteğe bağlı. Günün fikri, cihazında, uygulamayla gelen projeler arasından seçilir.\n\nUygulamadan bir şey yalnızca sen bir bağlantıya ya da paylaş düğmesine dokunduğunda çıkar ve seçtiğin uygulamaya teslim edilir.\n\nAyarlardan her şeyi bir JSON dosyasına aktarabilir ya da hepsini silebilirsin. Uygulamayı kaldırmak da her şeyi siler.</string>
+    <string name="licenses_body">Bu uygulama, hepsi serbest lisanslı açık kaynak yazılımların üzerine kurulmuştur.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose ve Material 3\n• Google ML Kit — Object Detection ve Image Labeling (paketlenmiş modeller)\n• Kotlin ve Kotlin standart kitaplığı\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, Rasmus Andersson\n• Manrope, Mikhail Sharanda\n\nBu uygulamanın hiçbir yerinde ücretli bir kitaplık, yazı tipi, simge ya da çizim kullanılmamıştır. Her simge uygulamanın içinde vektör olarak çizilmiştir; her çizim kodda üretilir.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Yapıtlarım</string>
+    <string name="creations_delete">Sil</string>
+    <string name="creations_delete_title">Bu yapıt silinsin mi?</string>
+    <string name="creations_delete_body">“%1$s” ve ilerlemesi kaldırılacak. Projenin kendisi Keşfet\'te kalır.</string>
+    <string name="creations_in_progress">Devam ediyor</string>
+    <string name="creations_completed">Tamamlandı</string>
+    <string name="creations_empty_title">Henüz bir şey yapmadın</string>
+    <string name="creations_empty_body">Küçük bir şeyle başla.</string>
+    <string name="favorites_title">Favoriler</string>
+    <string name="favorites_empty_title">Henüz bir şey kaydetmedin</string>
+    <string name="favorites_empty_body">Herhangi bir projede yer imine dokun, burada kalsın.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d gün üst üste 🔥</string>
+    <string name="challenges_streak_sub">Böyle devam, harika gidiyorsun</string>
+    <string name="challenges_history">Seri geçmişi</string>
+    <string name="challenges_day_of">Gün %1$d / %2$d</string>
+    <string name="challenges_on_fire">Formundasın 🔥</string>
+    <string name="challenges_percent">%%%1$d</string>
+    <string name="challenges_unlock_in">%2$d günlük şampiyon rozeti için %1$d gün daha</string>
+    <string name="challenges_unlock_done">%1$d günlük şampiyon rozetini kazandın</string>
+    <string name="cd_challenges_trophy">Altın bir kupa</string>
+    <string name="challenges_stat_avoided">Önlenen alışveriş</string>
+    <string name="challenges_stat_kept">Biriken tasarruf</string>
+    <string name="challenges_stat_waste">Önlenen atık</string>
+    <string name="challenges_seven_day">7 günlük serin</string>
+    <string name="challenges_legend_done">Tamamlandı</string>
+    <string name="challenges_legend_missed">Kaçırıldı</string>
+    <string name="cd_week_done">%1$s, tamamlandı</string>
+    <string name="cd_week_today">%1$s, bugün</string>
+    <string name="cd_week_missed">%1$s, kaçırıldı</string>
+    <string name="cd_week_upcoming">%1$s, henüz gelmedi</string>
+    <string name="challenges_completed">Tamam</string>
+    <string name="challenges_missed">Kaçtı</string>
+    <string name="challenges_title">Meydan okumalar</string>
+    <string name="challenges_state_active">Etkin</string>
+    <string name="challenges_state_new">Yeni</string>
+    <string name="challenges_state_done">Tamam</string>
+    <string name="challenges_tasks">%1$d / %2$d görev</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <string name="challenges_achievements">Başarımlar</string>
+    <string name="challenges_unlocked">Açıldı</string>
+    <string name="challenges_locked">Kilitli</string>
+    <string name="challenges_daily_tip">Bugünün ipucu</string>
+    <string name="challenges_daily_tip_body">Bugünün küçük adımları yarını daha iyi yapar.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d eşya kurtarıldı</string>
+    <string name="impact_since">%1$s tarihinden beri çöpten</string>
+    <string name="impact_stat_reused">Yeniden kullanıldı</string>
+    <string name="impact_stat_completed">Tamamlanan proje</string>
+    <string name="impact_stat_money">Biriken tasarruf</string>
+    <string name="impact_stat_waste">Önlenen atık</string>
+    <string name="impact_last_six">Son altı ay</string>
+    <string name="impact_by_material">Malzemeye göre</string>
+    <string name="impact_footnote">Kaydettiğin projelere dayalı tahminler. Hiçbir şey yüklenmez.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Hesap yok · Tamamen çevrimdışı</string>
+    <string name="profile_maker_since">%1$s tarihinden beri üretiyor</string>
+    <string name="profile_reminders_off">Hatırlatmalar kapalı</string>
+    <string name="profile_reminders_off_body">Hiç hatırlatma almayacaksın</string>
+    <string name="profile_turn_on">Aç</string>
+    <string name="profile_stat_made">Yapılan</string>
+    <string name="profile_stat_made_sub">oluşturulan proje</string>
+    <string name="profile_stat_saved">Kaydedilen</string>
+    <string name="profile_stat_saved_sub">kaydedilen fikir</string>
+    <string name="profile_stat_streak">Seri</string>
+    <string name="profile_stat_streak_sub">devam et</string>
+    <string name="settings_preferences">Tercihler</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_language">Dil</string>
+    <string name="language_welcome">Hoş geldin!</string>
+    <string name="language_subtitle">Dilini seç ve elindekilerle daha fazlasını yapmaya başla.</string>
+    <string name="language_default">Varsayılan</string>
+    <string name="language_continue">Devam</string>
+    <string name="cd_language_hero">Bir küre yanında ev eşyalarıyla dolu bir sepet ve birkaç dilde selamlamalar</string>
+    <string name="settings_units">Birimler</string>
+    <string name="settings_currency">Para birimi</string>
+    <string name="settings_reminders">Hatırlatmalar</string>
+    <string name="settings_daily_idea">Günlük fikir</string>
+    <string name="settings_reminder_on">Açık, %1$s</string>
+    <string name="settings_reminder_off">Kapalı</string>
+    <string name="settings_reminder_blocked">Engellendi</string>
+    <string name="settings_my_data">Verilerim</string>
+    <string name="settings_export">Verilerimi dışa aktar</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Dışa aktarma dosyası yazılamadı.</string>
+    <string name="complete_share_text">%1$s\'i yalnızca kendi eşyalarımla yaptım — yeni malzeme yok.</string>
+    <string name="settings_clear_items">Eşyalarımı sil</string>
+    <string name="settings_reset">Her şeyi sıfırla</string>
+    <string name="settings_about">Uygulama hakkında</string>
+    <string name="settings_privacy">Gizlilik politikası</string>
+    <string name="settings_licenses">Açık kaynak lisansları</string>
+    <string name="settings_version">Sürüm</string>
+    <string name="settings_privacy_statement">Bu uygulama tamamen çevrimdışı çalışır. Hesap yok, izleme yok, veri toplama yok. Her şey bu cihazda kalır.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Beni şaşırt ✨</string>
+    <string name="surprise_subtitle">Eşyalarından yaratıcı bir şey seçeceğiz</string>
+    <string name="surprise_how">Bu nasıl çalışır</string>
+    <string name="surprise_heading">İşte sürprizin</string>
+    <string name="surprise_sub">Elindekilerle harika bir fikir bulduk.</string>
+    <string name="surprise_great_match">Mükemmel eşleşme</string>
+    <string name="surprise_eco">Evin için de gezegen için de iyi</string>
+    <string name="surprise_saves">%1$s tasarruf</string>
+    <string name="surprise_needs">Bunlardan yapabilirsin</string>
+    <string name="surprise_why">Neden bu?</string>
+    <string name="surprise_why_body">Bu eşyalar zaten sende var ve birlikte çok iyi gidiyorlar.</string>
+    <string name="surprise_shuffle">Tekrar seç</string>
+    <string name="surprise_open">Projeyi aç</string>
+    <string name="surprise_footer">%%100 sürpriz. %%100 senin eşyalarından.</string>
+    <string name="whatif_title">Ya şöyle olsa</string>
+    <string name="whatif_subtitle">Eğlenceli karışımlar dene, yeni fikirler bul</string>
+    <string name="whatif_prompt_lead">Ya şunu</string>
+    <string name="whatif_prompt_combine">birleştirsem</string>
+    <string name="whatif_prompt_and">ile</string>
+    <string name="whatif_lets_see">Bakalım ne yapabiliriz</string>
+    <string name="whatif_your_items">Eşyaların</string>
+    <string name="whatif_scenarios">Başka senaryolar dene</string>
+    <string name="whatif_ideas">Neler yapabilirsin</string>
+    <string name="whatif_wild">Cesur fikir</string>
+    <string name="whatif_feasibility">Uygulanabilirlik</string>
+    <string name="whatif_why_works">Bu neden işe yarar</string>
+    <string name="whatif_more">Daha fazla fikir</string>
+    <string name="oneobject_title">Bir eşya, birçok hayat</string>
+    <string name="oneobject_subtitle">Tek bir eşyanın kaç şekilde yeniden işe yarayabileceğini keşfet.</string>
+    <string name="oneobject_selected">Seçilen eşya</string>
+    <string name="oneobject_lives">%1$d hayat bulundu</string>
+    <string name="oneobject_another_title">Başka bir fikrin mi var?</string>
+    <string name="oneobject_another_body">Bu eşyayla kendi fikrini de uydurabilirsin.</string>
+    <string name="throwit_title">Atmadan önce</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Atma — %1$d kullanım</item>
+        <item quantity="other">Atma — %1$d kullanım</item>
+    </plurals>
+    <string name="throwit_recycle">Doğru şekilde geri dönüştür</string>
+    <string name="throwit_recycle_body">Burada bunu kullanan bir proje yok. Doğru kutuya at ve yukarıdan başka bir şey dene.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Eşyanın fotoğrafı eklensin mi?</string>
+    <string name="dialog_camera_body">Fotoğraflar cihazında kalır. Hiçbir şey yüklemeyiz.</string>
+    <string name="dialog_camera_allow">Kamerayı aç</string>
+    <string name="dialog_camera_skip">Atla</string>
+    <string name="dialog_camera_blocked">Eşyaları fotoğrafsız da ekleyebilirsin.</string>
+    <string name="dialog_open_settings">Ayarları aç</string>
+    <string name="dialog_how_title">Bu nasıl çalışır</string>
+    <string name="dialog_how_body">Eşya listeni okuruz, her projeye ne kadarına zaten sahip olduğuna göre puan veririz, sonra en iyiler arasından birini seçeriz. İnternet yok, hesap yok — listenin tamamı uygulamanın içinde.</string>
+    <string name="dialog_got_it">Anladım</string>
+    <string name="dialog_exit_title">Şimdiden mi gidiyorsun?</string>
+    <string name="dialog_exit_body">Yarım kalmış %1$d fikrin bekliyor.</string>
+    <string name="dialog_stay">Kal</string>
+    <string name="dialog_exit">Çık</string>
+    <string name="dialog_leave_guide_title">Bu kılavuzdan çıkılsın mı?</string>
+    <string name="dialog_leave_guide_body">İlerlemen kaydedildi.</string>
+    <string name="dialog_keep_making">Yapmaya devam et</string>
+    <string name="dialog_leave">Çık</string>
+    <string name="dialog_keep_everything">Her şeyi tut</string>
+    <string name="dialog_type_to_confirm">Onaylamak için “%1$s” yazın</string>
+    <string name="dialog_clear_items_title">Eşyalarım silinsin mi?</string>
+    <string name="dialog_clear_items_body">Bu, tüm eşyaları ve taramaları siler. Yapıtların ve meydan okumaların kalır.</string>
+    <string name="dialog_reset_title">Her şey sıfırlansın mı?</string>
+    <string name="dialog_reset_body">Bu, cihazdaki tüm eşyaları, yapıtları, meydan okumaları ve ayarları siler. Geri alınamaz.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Kolay</string>
+    <string name="difficulty_medium">Orta</string>
+    <string name="difficulty_hard">Zor</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">dk</string>
+    <string name="unit_hours">sa</string>
+    <string name="units_metric">Metrik</string>
+    <string name="units_imperial">İngiliz</string>
+
+    <!-- Generic -->
+    <string name="action_back">Geri</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_search">Ara</string>
+    <string name="action_sort">Sırala</string>
+    <string name="action_filter">Filtrele</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_retry">Yeniden dene</string>
+    <string name="action_bookmark">Yer imi</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="profile_rename">Adını değiştir</string>
+    <string name="profile_rename_body">Yalnızca selamlama için. Bu cihazda kalır.</string>
+    <string name="profile_rename_placeholder">Adın</string>
+    <string name="action_favorite_add">Favorilere ekle</string>
+    <string name="action_favorite_remove">Favorilerden çıkar</string>
+    <string name="action_scan">Tara</string>
+    <string name="action_add">Ekle</string>
+    <string name="action_remove">Çıkar</string>
+    <string name="action_more">Diğer seçenekler</string>
+    <string name="action_increase">Artır</string>
+    <string name="action_decrease">Azalt</string>
+    <string name="error_generic_title">Bir şeyler ters gitti</string>
+    <string name="share_app">Uygulamayı paylaş</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, seçili, %2$d / %3$d</string>
+    <string name="cd_not_selected">%1$s, seçili değil</string>
+    <string name="cd_splash_shelf">Bitki, cam kavanoz, kitaplar ve katlanmış kumaş bulunan bir raf</string>
+    <string name="cd_onb_1">Saksı bitkisinin yanında rulo kumaşla dolu cam kavanoz</string>
+    <string name="cd_onb_2">İçinde bitki, katlanmış battaniye, sicim ve kavanoz olan bir kasa</string>
+    <string name="cd_onb_3">Lamba, bitki, ışıklı kavanoz ve not panosu olan bir masa</string>
+    <string name="cd_notif_box">İçinde bitki, kavanoz, katlanmış kot ve toprak saksı olan, üzerinde “Eşyalarım” yazan bir kutu</string>
+    <string name="cd_home_basket">El işi malzemeleriyle dolu bir sepet</string>
+    <string name="cd_scan_photo">Az önce çekilen fotoğraf</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">%1$d günlük seri. Meydan okumaları açar.</item>
+        <item quantity="other">%1$d günlük seri. Meydan okumaları açar.</item>
+    </plurals>
+
+</resources>

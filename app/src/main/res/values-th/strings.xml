@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Thai. Thai has one plural form, so the plurals carry only "other" — that is the complete
+  set for this locale, not an omission.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">ก้าวเล็ก ๆ ผลลัพธ์ยิ่งใหญ่</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">คุณมีมากกว่าที่คิด</string>
+    <string name="onb_1_body">ขวด โหล กล่อง เสื้อผ้าเก่า — เป็นวัตถุดิบ ไม่ใช่ขยะ</string>
+    <string name="onb_2_title">รวมของที่มี สร้างการใช้งานใหม่</string>
+    <string name="onb_2_body">ค้นพบวิธีสร้างสรรค์ในการนำสิ่งที่คุณมีอยู่แล้วกลับมาใช้ใหม่</string>
+    <string name="onb_3_title">ติดตาม พัฒนา สร้างผลกระทบ</string>
+    <string name="onb_3_body">ดูความคืบหน้า รับความท้าทาย และเปลี่ยนอะไรสักอย่างทุกวัน</string>
+    <string name="onb_skip">ข้าม</string>
+    <string name="onb_next">ถัดไป</string>
+    <string name="onb_start">เริ่มลงมือทำ</string>
+    <string name="onb_page_indicator">หน้า %1$d จาก %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">อยากให้เตือนไหม</string>
+    <string name="notif_title_highlight">เตือน</string>
+    <string name="notif_body">เราจะส่งไอเดียสร้างสรรค์วันละหนึ่งข้อ ไม่มีสแปม ไม่ต้องมีบัญชี และไม่มีข้อมูลใดออกจากเครื่องของคุณ</string>
+    <string name="notif_benefit_daily">ไอเดียสร้างสรรค์ทุกวัน</string>
+    <string name="notif_benefit_challenge">เตือนในวันที่มีภารกิจ</string>
+    <string name="notif_benefit_projects">โปรเจกต์ใหม่สำหรับของของคุณ</string>
+    <string name="notif_allow">เปิดการแจ้งเตือน</string>
+    <string name="notif_allow_pre33">เปิดการเตือน</string>
+    <string name="notif_not_now">ยังก่อน</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">หน้าแรก</string>
+    <string name="combine_tab">จับคู่</string>
+    <string name="profile_tab">โปรไฟล์</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">อรุณสวัสดิ์ %1$s 👋</string>
+    <string name="home_greeting_afternoon">สวัสดีตอนบ่าย %1$s 👋</string>
+    <string name="home_greeting_evening">สวัสดีตอนเย็น %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="other">คุณมีของพร้อมใช้ %1$d ชิ้น</item>
+    </plurals>
+    <string name="home_streak_unit">วันติดต่อกัน</string>
+    <string name="home_hero_title">วันนี้ฉันทำอะไรได้บ้าง</string>
+    <string name="home_hero_body">เลือกของของคุณ แล้วรับไอเดียจริง ๆ</string>
+    <string name="home_hero_cta">จับคู่ของของฉัน</string>
+    <string name="home_badge_ideas">ไอเดียฉลาด</string>
+    <string name="home_badge_save">ประหยัดเงิน</string>
+    <string name="home_badge_love">รักสิ่งที่มี</string>
+    <string name="home_badge_ideas_sub">สร้างสรรค์และใช้ได้จริง</string>
+    <string name="home_badge_save_sub">ใช้สิ่งที่คุณมีอยู่แล้ว</string>
+    <string name="home_badge_love_sub">ยั่งยืนและมีความหมาย</string>
+    <string name="home_pairs_title">สองสิ่ง หนึ่งไอเดีย</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">โหมดด่วน</string>
+    <string name="home_mode_surprise">เซอร์ไพรส์ฉันหน่อย</string>
+    <string name="home_mode_surprise_sub">เดี๋ยวเลือกให้</string>
+    <string name="home_mode_zero_buy">โหมดไม่ซื้อ</string>
+    <string name="home_mode_zero_buy_sub">ทำจากของที่มีอยู่</string>
+    <string name="home_mode_one_object">หนึ่งชิ้น หลายชีวิต</string>
+    <string name="home_mode_one_object_sub">ค้นหาการใช้งานอื่น</string>
+    <string name="home_mode_what_if">ถ้าลองล่ะ</string>
+    <string name="home_mode_what_if_sub">ลองจับคู่แบบไม่คาดคิด</string>
+    <string name="home_add_item">เพิ่มของ</string>
+    <string name="home_add_item_sub">กล้อง แกลเลอรี หรือพิมพ์เอง</string>
+    <string name="home_throw_title">ก่อนจะทิ้ง</string>
+    <string name="home_throw_body">ลองดูสักชิ้นก่อนที่มันจะลงถังขยะ</string>
+    <string name="home_throw_cta">ตรวจดูสักชิ้น</string>
+    <string name="scan_body_single">ให้เหลือวัตถุเดียวในกรอบ เราจะเก็บไว้ก็ต่อเมื่อมั่นใจ</string>
+    <string name="scan_missed_matches">จากรายการของคุณ</string>
+    <string name="home_throw_slot">กล่องของ</string>
+    <string name="home_throw_browse">หรือเลือกจากไฟล์</string>
+    <string name="throwit_photo_reading">กำลังอ่านรูปของคุณ…</string>
+    <string name="throwit_photo_unknown">เราจำไม่ได้ ลองเลือกจากของของคุณด้านล่าง</string>
+    <string name="cd_throwit_photo">รูปที่คุณเลือก</string>
+    <string name="home_todays_idea">ไอเดียวันนี้</string>
+    <string name="home_badge_todays_idea">ไอเดียวันนี้</string>
+    <string name="home_badge_zero_buy">ไม่ต้องซื้อ</string>
+    <string name="home_badge_saved">ประหยัด %1$s</string>
+    <string name="home_badge_active">กำลังทำ</string>
+    <plurals name="home_item_count">
+        <item quantity="other">%1$d ชิ้น</item>
+    </plurals>
+    <string name="home_make_this">ทำอันนี้</string>
+    <string name="home_made_from">ทำจากของของคุณ</string>
+    <string name="home_see_all">ดูทั้งหมด</string>
+    <string name="home_continue">ทำต่อ</string>
+    <string name="home_join">เข้าร่วม</string>
+    <string name="home_stat_items_saved">ของที่ช่วยไว้</string>
+    <string name="home_stat_items_saved_sub">จากถังขยะ</string>
+    <string name="home_stat_projects">โปรเจกต์ที่ทำ</string>
+    <string name="home_stat_projects_sub">ฝีมือคุณ</string>
+    <string name="home_stat_money">เงินที่ประหยัดได้</string>
+    <string name="home_stat_money_sub">จนถึงตอนนี้</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">ของของฉัน</string>
+    <string name="stuff_subtitle">ทุกอย่างที่คุณมีอยู่แล้ว</string>
+    <string name="stuff_your_items">ของของคุณ</string>
+    <string name="stuff_sort_by">เรียงลำดับ</string>
+    <string name="stuff_sort_recent">เพิ่มล่าสุด</string>
+    <string name="stuff_sort_most">มากที่สุด</string>
+    <string name="stuff_sort_alpha">ก ถึง ฮ</string>
+    <string name="stuff_stat_items">ชิ้น</string>
+    <string name="stuff_stat_items_sub">ทั้งหมด</string>
+    <string name="stuff_stat_categories">หมวด</string>
+    <string name="stuff_stat_categories_sub">จัดแล้ว</string>
+    <string name="stuff_stat_projects">โปรเจกต์</string>
+    <string name="stuff_stat_projects_sub">ที่คุณทำได้</string>
+    <string name="stuff_stat_waste">ขยะ</string>
+    <string name="stuff_stat_waste_sub">ที่เลี่ยงได้</string>
+    <string name="stuff_add_more">เพิ่มของอีก</string>
+    <string name="stuff_add_more_body">ยิ่งเพิ่มของมากเท่าไร ก็ยิ่งได้ไอเดียสร้างสรรค์มากขึ้นเท่านั้น</string>
+    <string name="stuff_add_item">เพิ่มของ</string>
+    <string name="stuff_empty_title">ยังไม่มีอะไรที่นี่</string>
+    <string name="stuff_empty_body">เพิ่มสิ่งที่คุณมีอยู่แล้ว เช่น โหล กล่อง เสื้อยืดเก่า ไม่มีอะไรออกจากเครื่องของคุณ</string>
+    <string name="stuff_item_count">%1$d ชิ้น</string>
+    <string name="stuff_item_count_one">1 ชิ้น</string>
+
+    <!-- Categories -->
+    <string name="cat_all">ทั้งหมด</string>
+    <string name="cat_containers">ภาชนะ</string>
+    <string name="cat_fabric">ผ้า</string>
+    <string name="cat_paper_card">กระดาษและกระดาษแข็ง</string>
+    <string name="cat_plastic">พลาสติก</string>
+    <string name="cat_glass">แก้ว</string>
+    <string name="cat_wood">ไม้</string>
+    <string name="cat_misc">อื่น ๆ</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">เพิ่มของ</string>
+    <string name="add_search">ค้นหาในรายการ</string>
+    <string name="add_quantity">จำนวน</string>
+    <string name="add_photo">เพิ่มรูป</string>
+    <string name="add_photo_attached">เพิ่มรูปแล้ว</string>
+    <string name="add_photo_failed">เตรียมที่สำหรับรูปไม่ได้</string>
+    <string name="add_photo_no_camera">ไม่มีแอปกล้องในเครื่องนี้</string>
+    <string name="add_pick_first">เลือกอะไรสักอย่างจากรายการก่อน</string>
+    <string name="add_kind_title">มันคล้ายอะไร</string>
+    <string name="add_kind_hint">เลือกสิ่งที่ใกล้เคียงที่สุด เพื่อให้ไอเดียใช้งานได้ ไม่บังคับ</string>
+    <string name="stuff_needs_kind">แตะเพื่อกำหนดประเภท</string>
+    <string name="room_all">ทั้งบ้าน</string>
+    <string name="room_kitchen">ครัว</string>
+    <string name="room_living">ห้องนั่งเล่น</string>
+    <string name="room_bedroom">ห้องนอน</string>
+    <string name="room_bathroom">ห้องน้ำ</string>
+    <string name="room_utility">ห้องเก็บของ</string>
+    <string name="room_outdoor">นอกบ้าน</string>
+    <string name="add_cta">เพิ่มลงในของของฉัน</string>
+
+    <!-- Combine -->
+    <string name="combine_title">จับคู่ของของฉัน</string>
+    <string name="combine_subtitle">เลือกของของคุณ 2 ถึง 5 ชิ้น</string>
+    <string name="combine_reset">ล้างค่า</string>
+    <string name="combine_hero_title">เลือก 2 ถึง 5 ชิ้น</string>
+    <string name="combine_hero_body">เราจะบอกว่ามันกลายเป็นอะไรได้บ้าง</string>
+    <string name="combine_search">ค้นหาในของของคุณ</string>
+    <string name="combine_search_placeholder">ค้นหาในของของคุณ</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">ของที่เลือก (%1$d)</string>
+    <string name="combine_select_hint">เลือกอย่างน้อย 2 ชิ้น</string>
+    <string name="combine_cta">จับคู่</string>
+    <string name="combine_cta_count">จับคู่ (%1$d)</string>
+    <string name="combine_cta_sub">หาไอเดีย</string>
+    <string name="combine_mixing">กำลังผสมของของคุณ…</string>
+    <string name="combine_load_1">กำลังตรวจไอเดียกว่า 400 แบบ</string>
+    <string name="combine_load_2">เทียบกับสิ่งที่คุณมี</string>
+    <string name="combine_load_3">ให้คะแนนตามวัสดุ</string>
+    <string name="combine_load_4">เรียงตามความยาก</string>
+    <string name="combine_results">ผลลัพธ์</string>
+    <string name="combine_result_count">คุณทำได้ %1$d อย่าง</string>
+    <string name="combine_result_count_one">คุณทำได้ 1 อย่าง</string>
+    <string name="combine_filter_all">ทั้งหมด</string>
+    <string name="combine_filter_easy">ง่าย</string>
+    <string name="combine_filter_quick">ไม่เกิน 30 นาที</string>
+    <string name="combine_filter_zero_buy">ฟรี</string>
+    <string name="combine_filter_low_budget">งบน้อย</string>
+    <string name="combine_filter_home">บ้านและจัดเก็บ</string>
+    <string name="combine_filter_garden">สวน</string>
+    <string name="combine_filter_complete">ไม่ต้องหาอะไรเพิ่ม</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="other">ใช้ครบทั้ง %1$d ชิ้น</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">ต้องการอีก 1 ชิ้น</string>
+    <string name="combine_saves">ประหยัดราว %1$s</string>
+    <string name="combine_empty_title">การจับคู่นี้ยังไม่ได้อะไรที่ลงตัว</string>
+    <string name="combine_almost_title">เกือบแล้ว — ขาดอีกอย่าง</string>
+    <string name="combine_almost_body">ยังทำอะไรได้ครบจากส่วนผสมนี้ แต่สิ่งเหล่านี้ขาดอีกเพียงชิ้นเดียว</string>
+    <string name="combine_empty_body">เอาออกสักชิ้น หรือเปลี่ยนบางอย่างด้านล่าง มีทางเสมอ</string>
+    <string name="combine_needs_kind_title">ก่อนอื่น สิ่งเหล่านี้คืออะไร</string>
+    <string name="combine_needs_kind_body">%1$s ยังไม่ได้ระบุว่าคล้ายอะไร จึงยังไม่มีไอเดียใดใช้ได้ ระบุแล้วจะเริ่มจับคู่ได้</string>
+    <string name="combine_needs_kind_cta">ระบุว่าคืออะไร</string>
+    <string name="combine_change_items">เปลี่ยนของ</string>
+    <string name="combine_surprise">เซอร์ไพรส์ฉันหน่อย</string>
+
+    <!-- Scan -->
+    <string name="scan_title">สแกนของของคุณ</string>
+    <string name="scan_on_device">บนเครื่อง</string>
+    <string name="scan_body">เล็งไปที่ชั้นวาง ลิ้นชัก หรือกองของ เราจะบอกชื่อสิ่งที่จำได้ และไม่มีอะไรออกจากเครื่องของคุณ</string>
+    <string name="scan_results_title">ผลการสแกน</string>
+    <string name="scan_rescan">สแกนใหม่</string>
+    <string name="scan_capture_failed">ถ่ายภาพไม่สำเร็จ ลองอีกครั้ง</string>
+    <string name="scan_commit_failed">บันทึกไม่สำเร็จ ยังไม่มีอะไรถูกเพิ่ม ลองอีกครั้ง</string>
+    <plurals name="scan_found">
+        <item quantity="other">เราพบ %1$d ชิ้น</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="other">จำได้และเลือกไว้แล้ว %1$d ชิ้น อีก %2$d ชิ้นต้องตั้งชื่อ — ยืนยันหรือเปลี่ยนชื่อด้านล่าง</item>
+    </plurals>
+    <string name="scan_detected">พบในรูปนี้</string>
+    <string name="scan_confidence">มั่นใจ %1$d%%</string>
+    <string name="scan_needs_name">ต้องตั้งชื่อ</string>
+    <string name="scan_in_your_items">อยู่ในของของคุณ</string>
+    <string name="scan_confirm_rename">ยืนยันหรือเปลี่ยนชื่อ</string>
+    <string name="scan_missed_title">มีอะไรตกหล่นไหม</string>
+    <string name="scan_missed_body">พิมพ์ชื่อหรือถ่ายแยกเดี่ยว ๆ แล้วเราจะเพิ่มเข้าไปในการสแกนครั้งนี้</string>
+    <string name="scan_missed_hint">เช่น กล่องขนมปังกรอบ</string>
+    <string name="scan_shoot_alone">ถ่ายแยกเดี่ยว ๆ</string>
+    <string name="scan_best_match">คู่ที่ตรงที่สุดของการสแกนนี้</string>
+    <plurals name="scan_commit">
+        <item quantity="other">เพิ่ม %1$d ชิ้นลงในของของฉัน</item>
+    </plurals>
+    <string name="scan_watch_video">ดูวิดีโอสำหรับการสแกนนี้</string>
+    <string name="scan_watch_video_sub">ดูว่าเราจำของเหล่านี้ได้อย่างไร</string>
+    <string name="scan_privacy">ข้อมูลของคุณเป็นส่วนตัวและอยู่ในเครื่องนี้เท่านั้น</string>
+    <string name="scan_nothing_title">เราจำอะไรไม่ได้เลย</string>
+    <string name="scan_nothing_body">ลองเพิ่มแสง หรือถ่ายทีละชิ้น การเพิ่มด้วยชื่อทำได้เสมอ</string>
+    <string name="scan_add_by_name">เพิ่มด้วยชื่อ</string>
+    <string name="scan_pick_from_gallery">เลือกจากแกลเลอรี</string>
+    <string name="scan_photo_unreadable">อ่านรูปนั้นไม่ได้</string>
+    <string name="scan_no_camera_banner">คุณเพิ่มของด้วยชื่อก็ได้เช่นกัน</string>
+    <string name="scan_low_light">ค่อนข้างมืด — แสงมากขึ้นจะช่วยได้</string>
+    <string name="scan_no_link_app">ไม่มีแอปในเครื่องนี้ที่เปิดลิงก์ได้</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">เวลา</string>
+    <string name="project_effort">ความพยายาม</string>
+    <string name="project_cost">ค่าใช้จ่าย</string>
+    <string name="project_free">ฟรี</string>
+    <string name="project_what_you_need">สิ่งที่ต้องใช้</string>
+    <string name="project_you_have_this">อันนี้คุณมีแล้ว</string>
+    <string name="project_you_have_all">คุณมีครบแล้ว</string>
+    <string name="project_also_needs">ต้องมีเพิ่ม: %1$s</string>
+    <string name="project_optional">ไม่บังคับ</string>
+    <string name="project_substitutes">ของแทน</string>
+    <string name="project_steps">ขั้นตอน</string>
+    <string name="project_see_all_steps">ดูครบทั้ง %1$d ขั้นตอน</string>
+    <string name="project_start">เริ่มลงมือทำ</string>
+    <string name="guide_step_of">ขั้นที่ %1$d จาก %2$d</string>
+    <string name="guide_step">ขั้นที่ %1$d</string>
+    <string name="guide_done">ขั้นตอนนี้เสร็จแล้ว</string>
+    <string name="guide_back">ย้อนกลับ</string>
+    <string name="guide_next">ถัดไป</string>
+    <string name="guide_finish">เสร็จสิ้น</string>
+
+    <!-- Completion -->
+    <string name="complete_title">คุณทำสำเร็จแล้ว</string>
+    <string name="complete_body">%1$s เสร็จแล้ว ประหยัดไป %2$s และ %3$s ไม่ต้องกลายเป็นขยะ</string>
+    <string name="complete_stat_project">โปรเจกต์</string>
+    <string name="complete_stat_items">ของที่ช่วยไว้</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">บันทึกลงผลงานของฉัน</string>
+    <string name="complete_share">แชร์</string>
+    <string name="complete_home">กลับหน้าแรก</string>
+
+    <!-- Discover -->
+    <string name="discover_title">สำรวจ</string>
+    <string name="discover_subtitle">หาไอเดียและโปรเจกต์เพื่อใช้สิ่งที่คุณมีอยู่ให้คุ้มที่สุด</string>
+    <string name="discover_search">ค้นหาในโปรเจกต์กว่า 400 รายการ</string>
+    <string name="discover_browse">เลือกดู</string>
+    <string name="discover_collections">คอลเลกชัน</string>
+    <string name="discover_view_all">ดูทั้งหมด</string>
+    <string name="discover_project_count">%1$d โปรเจกต์</string>
+    <string name="discover_cat_storage">จัดเก็บและจัดระเบียบ</string>
+    <string name="discover_cat_garden">สวนและต้นไม้</string>
+    <string name="discover_cat_kids">เด็กและวันหยุด</string>
+    <string name="discover_cat_lighting">แสงไฟ</string>
+    <string name="discover_cat_gifts">ของขวัญ</string>
+    <string name="discover_cat_repair">ซ่อมแทนที่จะซื้อ</string>
+    <string name="discover_empty_title">ไม่พบอะไรเลย</string>
+    <string name="discover_empty_body">ลองคำอื่น หรือเลือกดูหมวดด้านล่าง</string>
+    <string name="discover_all">โปรเจกต์ทั้งหมด</string>
+    <string name="discover_popular">โปรเจกต์ยอดนิยม</string>
+    <string name="discover_zero_buy">โหมดไม่ซื้อ</string>
+    <string name="discover_quick">ไอเดีย 5 นาที</string>
+    <string name="discover_results">%1$d รายการ</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">แทน %1$s</string>
+    <string name="project_tip">เคล็ดลับ</string>
+    <string name="project_you_need_count">%1$d จาก %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">ออกจากคู่มือ</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">โหมดไม่ซื้อ</string>
+    <string name="zero_buy_subtitle">ของที่คนมักซื้อกัน และสิ่งที่คุณทำเองได้แทน</string>
+    <string name="zero_buy_toggle_on">Combine จะแนะนำเฉพาะโปรเจกต์ที่ไม่มีค่าใช้จ่าย</string>
+    <string name="zero_buy_toggle_off">เปิดเพื่อให้ Combine เหลือแต่โปรเจกต์ที่ไม่มีค่าใช้จ่าย</string>
+    <string name="zero_buy_turn_off">ปิด</string>
+    <string name="zero_buy_make_instead">ทำเองแทน</string>
+    <string name="zero_buy_avoided">คุณเลี่ยงการซื้อไปแล้ว %1$d ครั้ง</string>
+    <string name="oneobject_pick">เลือกของหนึ่งชิ้น</string>
+    <string name="oneobject_pick_body">เลือกของของคุณสักชิ้น แล้วเราจะแสดงทุกวิธีที่นำกลับมาใช้ใหม่ได้</string>
+    <string name="throwit_pick_body">เลือกของที่คุณกำลังจะทิ้ง</string>
+    <string name="throwit_empty_title">ยังไม่ได้เลือกอะไร</string>
+    <string name="throwit_empty_body">แตะของชิ้นใดชิ้นหนึ่งด้านบน หรือใช้รูปภาพ แล้วเราจะบอกว่าควรเก็บไว้ไหม</string>
+    <string name="throwit_uses">มันยังกลายเป็นอะไรได้อีก</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">ยังไม่มีอะไรที่นี่</string>
+    <string name="empty_no_projects_body">เพิ่มของสักสองสามชิ้น แล้วที่นี่จะเต็มอย่างรวดเร็ว</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">เลือกแล้ว</string>
+    <string name="privacy_policy_body">Use What You Have ไม่เก็บข้อมูลใด ๆ ทั้งสิ้น\n\nไม่มีบัญชี ไม่มีการลงชื่อเข้าใช้ ไม่มีการวิเคราะห์การใช้งาน แอปไม่มีแม้แต่สิทธิ์ INTERNET จึงส่งอะไรไปไหนไม่ได้เลยแม้จะอยากส่ง\n\nทุกอย่างที่คุณเพิ่ม — ของของคุณ รูปของคุณ ผลงานของคุณ ภารกิจและการตั้งค่าของคุณ — อยู่แค่ในเครื่องนี้ ในพื้นที่เก็บข้อมูลส่วนตัวของแอป และถูกกันออกจากทั้งการสำรองข้อมูลบนคลาวด์และการย้ายข้อมูลระหว่างเครื่อง\n\nกล้อง: ไม่บังคับ รูปที่คุณถ่ายอยู่ในพื้นที่เก็บข้อมูลส่วนตัวของแอปและไม่เคยถูกอัปโหลด การจดจำวัตถุทำบนเครื่องของคุณทั้งหมด ด้วยโมเดลที่ติดมากับแอป\n\nการแจ้งเตือน: ไม่บังคับ ไอเดียประจำวันถูกเลือกบนเครื่องของคุณจากโปรเจกต์ที่มากับแอป\n\nจะมีอะไรออกจากแอปก็ต่อเมื่อคุณกดลิงก์หรือปุ่มแชร์ด้วยตัวเอง แล้วมันจะถูกส่งต่อให้แอปที่คุณเลือก\n\nในการตั้งค่าคุณส่งออกทุกอย่างเป็นไฟล์ JSON ได้ หรือจะลบทั้งหมดก็ได้ การถอนการติดตั้งแอปก็ลบทุกอย่างเช่นกัน</string>
+    <string name="licenses_body">แอปนี้สร้างบนซอฟต์แวร์โอเพนซอร์ส ทั้งหมดอยู่ภายใต้สัญญาอนุญาตแบบเปิด\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose และ Material 3\n• Google ML Kit — Object Detection และ Image Labeling (โมเดลที่ติดมาด้วย)\n• Kotlin และไลบรารีมาตรฐานของ Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter โดย Rasmus Andersson\n• Manrope โดย Mikhail Sharanda\n\nไม่มีไลบรารี ฟอนต์ ไอคอน หรือภาพประกอบแบบเสียเงินอยู่ที่ใดในแอปนี้ ไอคอนทุกตัววาดเป็นเวกเตอร์ในแอป ภาพประกอบทุกภาพสร้างขึ้นด้วยโค้ด</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">ผลงานของฉัน</string>
+    <string name="creations_delete">ลบ</string>
+    <string name="creations_delete_title">ลบผลงานนี้ไหม</string>
+    <string name="creations_delete_body">“%1$s” และความคืบหน้าจะถูกลบออก ตัวโปรเจกต์ยังอยู่ในหน้าสำรวจ</string>
+    <string name="creations_in_progress">กำลังทำ</string>
+    <string name="creations_completed">เสร็จแล้ว</string>
+    <string name="creations_empty_title">ยังไม่ได้ทำอะไรเลย</string>
+    <string name="creations_empty_body">เริ่มจากอะไรเล็ก ๆ ก่อน</string>
+    <string name="favorites_title">รายการโปรด</string>
+    <string name="favorites_empty_title">ยังไม่ได้บันทึกอะไร</string>
+    <string name="favorites_empty_body">แตะที่บุ๊กมาร์กในโปรเจกต์ไหนก็ได้ แล้วมันจะอยู่ตรงนี้</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d วันติดต่อกัน 🔥</string>
+    <string name="challenges_streak_sub">ทำต่อไปนะ คุณทำได้ดีมาก</string>
+    <string name="challenges_history">ประวัติสถิติต่อเนื่อง</string>
+    <string name="challenges_day_of">วันที่ %1$d จาก %2$d</string>
+    <string name="challenges_on_fire">คุณกำลังมาแรง 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">อีก %1$d วันจะได้เหรียญแชมป์ %2$d วัน</string>
+    <string name="challenges_unlock_done">คุณได้เหรียญแชมป์ %1$d วันแล้ว</string>
+    <string name="cd_challenges_trophy">ถ้วยรางวัลสีทอง</string>
+    <string name="challenges_stat_avoided">การซื้อที่เลี่ยงได้</string>
+    <string name="challenges_stat_kept">เงินที่ประหยัดได้</string>
+    <string name="challenges_stat_waste">ขยะที่เลี่ยงได้</string>
+    <string name="challenges_seven_day">สถิติ 7 วันของคุณ</string>
+    <string name="challenges_legend_done">สำเร็จ</string>
+    <string name="challenges_legend_missed">พลาด</string>
+    <string name="cd_week_done">%1$s สำเร็จ</string>
+    <string name="cd_week_today">%1$s วันนี้</string>
+    <string name="cd_week_missed">%1$s พลาด</string>
+    <string name="cd_week_upcoming">%1$s ยังมาไม่ถึง</string>
+    <string name="challenges_completed">เสร็จ</string>
+    <string name="challenges_missed">พลาด</string>
+    <string name="challenges_title">ภารกิจ</string>
+    <string name="challenges_state_active">กำลังทำ</string>
+    <string name="challenges_state_new">ใหม่</string>
+    <string name="challenges_state_done">เสร็จ</string>
+    <string name="challenges_tasks">%1$d / %2$d งาน</string>
+    <plurals name="challenges_days">
+        <item quantity="other">%1$d วัน</item>
+    </plurals>
+    <string name="challenges_achievements">ความสำเร็จ</string>
+    <string name="challenges_unlocked">ปลดล็อกแล้ว</string>
+    <string name="challenges_locked">ล็อกอยู่</string>
+    <string name="challenges_daily_tip">เคล็ดลับวันนี้</string>
+    <string name="challenges_daily_tip_body">ก้าวเล็ก ๆ ในวันนี้ทำให้พรุ่งนี้ดีขึ้น</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">ช่วยของไว้ %1$d ชิ้น</string>
+    <string name="impact_since">จากถังขยะตั้งแต่ %1$s</string>
+    <string name="impact_stat_reused">นำกลับมาใช้</string>
+    <string name="impact_stat_completed">โปรเจกต์ที่เสร็จ</string>
+    <string name="impact_stat_money">เงินที่ประหยัดได้</string>
+    <string name="impact_stat_waste">ขยะที่เลี่ยงได้</string>
+    <string name="impact_last_six">หกเดือนที่ผ่านมา</string>
+    <string name="impact_by_material">แยกตามวัสดุ</string>
+    <string name="impact_footnote">ประมาณการจากโปรเจกต์ที่คุณบันทึกไว้ ไม่มีการอัปโหลดใด ๆ</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">ไม่มีบัญชี · ออฟไลน์ทั้งหมด</string>
+    <string name="profile_maker_since">ลงมือทำมาตั้งแต่ %1$s</string>
+    <string name="profile_reminders_off">ปิดการเตือนอยู่</string>
+    <string name="profile_reminders_off_body">คุณจะไม่ได้รับการเตือนใด ๆ</string>
+    <string name="profile_turn_on">เปิด</string>
+    <string name="profile_stat_made">ทำแล้ว</string>
+    <string name="profile_stat_made_sub">โปรเจกต์ที่สร้าง</string>
+    <string name="profile_stat_saved">บันทึกแล้ว</string>
+    <string name="profile_stat_saved_sub">ไอเดียที่บันทึก</string>
+    <string name="profile_stat_streak">ต่อเนื่อง</string>
+    <string name="profile_stat_streak_sub">ทำต่อไป</string>
+    <string name="settings_preferences">การตั้งค่า</string>
+    <string name="settings_theme">ธีม</string>
+    <string name="settings_theme_light">สว่าง</string>
+    <string name="settings_theme_dark">มืด</string>
+    <string name="settings_theme_system">ตามระบบ</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="language_welcome">ยินดีต้อนรับ!</string>
+    <string name="language_subtitle">เลือกภาษาของคุณ แล้วเริ่มสร้างสิ่งใหม่จากของที่คุณมีอยู่แล้ว</string>
+    <string name="language_default">ค่าเริ่มต้น</string>
+    <string name="language_continue">ดำเนินการต่อ</string>
+    <string name="cd_language_hero">ตะกร้าของใช้ในบ้านข้างลูกโลก พร้อมคำทักทายหลายภาษา</string>
+    <string name="settings_units">หน่วย</string>
+    <string name="settings_currency">สกุลเงิน</string>
+    <string name="settings_reminders">การเตือน</string>
+    <string name="settings_daily_idea">ไอเดียประจำวัน</string>
+    <string name="settings_reminder_on">เปิด %1$s</string>
+    <string name="settings_reminder_off">ปิด</string>
+    <string name="settings_reminder_blocked">ถูกบล็อก</string>
+    <string name="settings_my_data">ข้อมูลของฉัน</string>
+    <string name="settings_export">ส่งออกข้อมูลของฉัน</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">เขียนไฟล์ส่งออกไม่สำเร็จ</string>
+    <string name="complete_share_text">ฉันทำ %1$s จากของของตัวเองล้วน ๆ ไม่ใช้วัสดุใหม่เลย</string>
+    <string name="settings_clear_items">ลบของของฉัน</string>
+    <string name="settings_reset">รีเซ็ตทั้งหมด</string>
+    <string name="settings_about">เกี่ยวกับแอป</string>
+    <string name="settings_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="settings_licenses">สัญญาอนุญาตโอเพนซอร์ส</string>
+    <string name="settings_version">เวอร์ชัน</string>
+    <string name="settings_privacy_statement">แอปนี้ทำงานออฟไลน์ทั้งหมด ไม่มีบัญชี ไม่มีการติดตาม ไม่มีการเก็บข้อมูล ทุกอย่างอยู่ในเครื่องนี้</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">เซอร์ไพรส์ฉันหน่อย ✨</string>
+    <string name="surprise_subtitle">เราจะเลือกอะไรสร้างสรรค์ ๆ จากของของคุณ</string>
+    <string name="surprise_how">มันทำงานอย่างไร</string>
+    <string name="surprise_heading">นี่คือเซอร์ไพรส์ของคุณ</string>
+    <string name="surprise_sub">เราเจอไอเดียดี ๆ จากของที่คุณมีอยู่แล้ว</string>
+    <string name="surprise_great_match">เข้ากันมาก</string>
+    <string name="surprise_eco">ดีต่อบ้านคุณและต่อโลก</string>
+    <string name="surprise_saves">ประหยัด %1$s</string>
+    <string name="surprise_needs">คุณทำได้จาก</string>
+    <string name="surprise_why">ทำไมถึงเป็นอันนี้</string>
+    <string name="surprise_why_body">ของเหล่านี้คุณมีอยู่แล้ว และเข้ากันได้ดี</string>
+    <string name="surprise_shuffle">สุ่มใหม่</string>
+    <string name="surprise_open">เปิดโปรเจกต์</string>
+    <string name="surprise_footer">เซอร์ไพรส์ %%100 จากของของคุณ %%100</string>
+    <string name="whatif_title">ถ้าลอง</string>
+    <string name="whatif_subtitle">ลองจับคู่สนุก ๆ แล้วหาไอเดียใหม่</string>
+    <string name="whatif_prompt_lead">ถ้าฉัน</string>
+    <string name="whatif_prompt_combine">จับคู่</string>
+    <string name="whatif_prompt_and">กับ</string>
+    <string name="whatif_lets_see">มาดูกันว่าเราทำอะไรได้บ้าง</string>
+    <string name="whatif_your_items">ของของคุณ</string>
+    <string name="whatif_scenarios">ลองสถานการณ์อื่น</string>
+    <string name="whatif_ideas">สิ่งที่คุณทำได้</string>
+    <string name="whatif_wild">ไอเดียแหวกแนว</string>
+    <string name="whatif_feasibility">ความเป็นไปได้</string>
+    <string name="whatif_why_works">ทำไมถึงเวิร์ก</string>
+    <string name="whatif_more">ไอเดียเพิ่มเติม</string>
+    <string name="oneobject_title">หนึ่งชิ้น หลายชีวิต</string>
+    <string name="oneobject_subtitle">ดูว่าของชิ้นเดียวกลับมามีประโยชน์ได้กี่แบบ</string>
+    <string name="oneobject_selected">ของที่เลือก</string>
+    <string name="oneobject_lives">พบ %1$d ชีวิต</string>
+    <string name="oneobject_another_title">มีไอเดียอื่นไหม</string>
+    <string name="oneobject_another_body">คุณคิดไอเดียของตัวเองกับของชิ้นนี้ก็ได้</string>
+    <string name="throwit_title">ก่อนจะทิ้ง</string>
+    <plurals name="throwit_dont">
+        <item quantity="other">อย่าเพิ่งทิ้ง — ใช้ได้ %1$d แบบ</item>
+    </plurals>
+    <string name="throwit_recycle">รีไซเคิลให้ถูกวิธี</string>
+    <string name="throwit_recycle_body">ไม่มีไอเดียไหนใช้ชิ้นนี้ ทิ้งลงถังที่ถูกต้อง แล้วลองเลือกอย่างอื่นด้านบน</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">เพิ่มรูปของของคุณไหม</string>
+    <string name="dialog_camera_body">รูปอยู่ในเครื่องของคุณ เราไม่อัปโหลดอะไรเลย</string>
+    <string name="dialog_camera_allow">เปิดกล้อง</string>
+    <string name="dialog_camera_skip">ข้าม</string>
+    <string name="dialog_camera_blocked">คุณเพิ่มของโดยไม่ต้องมีรูปก็ได้</string>
+    <string name="dialog_open_settings">เปิดการตั้งค่า</string>
+    <string name="dialog_how_title">มันทำงานอย่างไร</string>
+    <string name="dialog_how_body">เราอ่านรายการของของคุณ ให้คะแนนแต่ละโปรเจกต์ตามสัดส่วนที่คุณมีอยู่แล้ว จากนั้นเลือกหนึ่งในผลลัพธ์ที่ดีที่สุด ไม่ใช้อินเทอร์เน็ต ไม่ต้องมีบัญชี — รายการทั้งหมดอยู่ในแอป</string>
+    <string name="dialog_got_it">เข้าใจแล้ว</string>
+    <string name="dialog_exit_title">จะไปแล้วเหรอ</string>
+    <string name="dialog_exit_body">ยังมีไอเดียค้างอยู่ %1$d รายการ</string>
+    <string name="dialog_stay">อยู่ต่อ</string>
+    <string name="dialog_exit">ออก</string>
+    <string name="dialog_leave_guide_title">ออกจากคู่มือนี้ไหม</string>
+    <string name="dialog_leave_guide_body">ความคืบหน้าของคุณถูกบันทึกไว้แล้ว</string>
+    <string name="dialog_keep_making">ทำต่อ</string>
+    <string name="dialog_leave">ออก</string>
+    <string name="dialog_keep_everything">เก็บไว้ทั้งหมด</string>
+    <string name="dialog_type_to_confirm">พิมพ์ “%1$s” เพื่อยืนยัน</string>
+    <string name="dialog_clear_items_title">ลบของของฉันไหม</string>
+    <string name="dialog_clear_items_body">การทำเช่นนี้จะลบของทุกชิ้นและการสแกนทั้งหมด ผลงานและภารกิจของคุณยังอยู่</string>
+    <string name="dialog_reset_title">รีเซ็ตทั้งหมดไหม</string>
+    <string name="dialog_reset_body">การทำเช่นนี้จะลบของ ผลงาน ภารกิจ และการตั้งค่าทั้งหมดในเครื่องนี้ และย้อนกลับไม่ได้</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">ง่าย</string>
+    <string name="difficulty_medium">ปานกลาง</string>
+    <string name="difficulty_hard">ยาก</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">นาที</string>
+    <string name="unit_hours">ชม.</string>
+    <string name="units_metric">เมตริก</string>
+    <string name="units_imperial">อิมพีเรียล</string>
+
+    <!-- Generic -->
+    <string name="action_back">ย้อนกลับ</string>
+    <string name="action_close">ปิด</string>
+    <string name="action_search">ค้นหา</string>
+    <string name="action_sort">เรียงลำดับ</string>
+    <string name="action_filter">กรอง</string>
+    <string name="action_share">แชร์</string>
+    <string name="action_delete">ลบ</string>
+    <string name="action_edit">แก้ไข</string>
+    <string name="action_retry">ลองใหม่</string>
+    <string name="action_bookmark">บุ๊กมาร์ก</string>
+    <string name="action_save">บันทึก</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="profile_rename">เปลี่ยนชื่อของคุณ</string>
+    <string name="profile_rename_body">ใช้สำหรับคำทักทายเท่านั้น อยู่ในเครื่องนี้</string>
+    <string name="profile_rename_placeholder">ชื่อของคุณ</string>
+    <string name="action_favorite_add">เพิ่มในรายการโปรด</string>
+    <string name="action_favorite_remove">เอาออกจากรายการโปรด</string>
+    <string name="action_scan">สแกน</string>
+    <string name="action_add">เพิ่ม</string>
+    <string name="action_remove">เอาออก</string>
+    <string name="action_more">ตัวเลือกเพิ่มเติม</string>
+    <string name="action_increase">เพิ่ม</string>
+    <string name="action_decrease">ลด</string>
+    <string name="error_generic_title">มีบางอย่างผิดพลาด</string>
+    <string name="share_app">แชร์แอป</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s เลือกแล้ว %2$d จาก %3$d</string>
+    <string name="cd_not_selected">%1$s ยังไม่ได้เลือก</string>
+    <string name="cd_splash_shelf">ชั้นวางที่มีต้นไม้ โหลแก้ว หนังสือ และผ้าพับ</string>
+    <string name="cd_onb_1">โหลแก้วใส่ผ้าม้วนอยู่ข้างต้นไม้ในกระถาง</string>
+    <string name="cd_onb_2">ลังไม้ที่มีต้นไม้ ผ้าห่มพับ เชือก และโหลหนึ่งใบ</string>
+    <string name="cd_onb_3">โต๊ะทำงานที่มีโคมไฟ ต้นไม้ โหลใส่ไฟกะพริบ และบอร์ดติดโน้ต</string>
+    <string name="cd_notif_box">กล่องที่มีต้นไม้ โหล ผ้ายีนส์พับ และกระถางดินเผา เขียนว่า “ของของฉัน”</string>
+    <string name="cd_home_basket">ตะกร้าใส่อุปกรณ์งานประดิษฐ์</string>
+    <string name="cd_scan_photo">รูปที่เพิ่งถ่าย</string>
+    <plurals name="cd_home_streak">
+        <item quantity="other">ต่อเนื่อง %1$d วัน ปลดล็อกภารกิจ</item>
+    </plurals>
+
+</resources>

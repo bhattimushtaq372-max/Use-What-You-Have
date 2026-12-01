@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Persian. RTL — along with Arabic, Hebrew and Urdu this exercises `supportsRtl`.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">قدم‌های کوچک. تأثیر بزرگ.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">بیشتر از آنچه فکر می‌کنید دارید</string>
+    <string name="onb_1_body">بطری، شیشه، جعبه، لباس کهنه — اینها مواد اولیه‌اند، نه زباله.</string>
+    <string name="onb_2_title">وسایلتان را ترکیب کنید و کاربردهای تازه بسازید</string>
+    <string name="onb_2_body">راه‌های خلاقانه‌ای برای استفاده دوباره از آنچه دارید کشف کنید.</string>
+    <string name="onb_3_title">پیگیری کنید. بهتر شوید. اثر بگذارید.</string>
+    <string name="onb_3_body">پیشرفتتان را ببینید، چالش‌ها را بپذیرید و هر روز چیزی را تغییر دهید.</string>
+    <string name="onb_skip">رد کردن</string>
+    <string name="onb_next">بعدی</string>
+    <string name="onb_start">شروع ساختن</string>
+    <string name="onb_page_indicator">صفحه %1$d از %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">یادآوری می‌خواهید؟</string>
+    <string name="notif_title_highlight">یادآوری</string>
+    <string name="notif_body">روزی یک ایده خلاقانه می‌فرستیم. بدون هرزنامه، بدون حساب کاربری، و هیچ داده‌ای از گوشی شما بیرون نمی‌رود.</string>
+    <string name="notif_benefit_daily">هر روز یک ایده خلاقانه</string>
+    <string name="notif_benefit_challenge">یادآوری در روز چالش</string>
+    <string name="notif_benefit_projects">پروژه‌های تازه برای وسایل شما</string>
+    <string name="notif_allow">روشن کردن اعلان‌ها</string>
+    <string name="notif_allow_pre33">روشن کردن یادآوری‌ها</string>
+    <string name="notif_not_now">الان نه</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">خانه</string>
+    <string name="combine_tab">ترکیب</string>
+    <string name="profile_tab">نمایه</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">صبح بخیر، %1$s 👋</string>
+    <string name="home_greeting_afternoon">ظهر بخیر، %1$s 👋</string>
+    <string name="home_greeting_evening">عصر بخیر، %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">%1$d چیز آماده استفاده دارید</item>
+        <item quantity="other">%1$d چیز آماده استفاده دارید</item>
+    </plurals>
+    <string name="home_streak_unit">روز پیاپی</string>
+    <string name="home_hero_title">امروز چه چیزی می‌توانم بسازم؟</string>
+    <string name="home_hero_body">وسایلتان را انتخاب کنید و ایده‌های واقعی بگیرید</string>
+    <string name="home_hero_cta">وسایلم را ترکیب کن</string>
+    <string name="home_badge_ideas">ایده‌های هوشمند</string>
+    <string name="home_badge_save">پول پس‌انداز کنید</string>
+    <string name="home_badge_love">آنچه دارید را دوست بدارید</string>
+    <string name="home_badge_ideas_sub">خلاقانه و کاربردی</string>
+    <string name="home_badge_save_sub">از آنچه دارید استفاده کنید</string>
+    <string name="home_badge_love_sub">پایدار و معنادار</string>
+    <string name="home_pairs_title">دو چیز، یک ایده</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">حالت‌های سریع</string>
+    <string name="home_mode_surprise">غافلگیرم کن</string>
+    <string name="home_mode_surprise_sub">من برایتان انتخاب می‌کنم</string>
+    <string name="home_mode_zero_buy">حالت بدون خرید</string>
+    <string name="home_mode_zero_buy_sub">با آنچه دارید بسازید</string>
+    <string name="home_mode_one_object">یک شیء، چند زندگی</string>
+    <string name="home_mode_one_object_sub">کاربردهای بیشتر را ببینید</string>
+    <string name="home_mode_what_if">اگر چه می‌شد؟</string>
+    <string name="home_mode_what_if_sub">یک ترکیب غیرمنتظره را امتحان کنید</string>
+    <string name="home_add_item">افزودن وسیله</string>
+    <string name="home_add_item_sub">دوربین، گالری یا نوشتن دستی</string>
+    <string name="home_throw_title">پیش از دور انداختن</string>
+    <string name="home_throw_body">پیش از آنکه به سطل زباله برود، یک بار نگاهش کنید.</string>
+    <string name="home_throw_cta">یک وسیله را بررسی کنید</string>
+    <string name="scan_body_single">فقط یک شیء در کادر بگذارید. تنها وقتی مطمئن باشیم آن را نگه می‌داریم.</string>
+    <string name="scan_missed_matches">از فهرست شما</string>
+    <string name="home_throw_slot">جعبه وسایل</string>
+    <string name="home_throw_browse">یا انتخاب از فایل‌ها</string>
+    <string name="throwit_photo_reading">در حال خواندن عکس شما…</string>
+    <string name="throwit_photo_unknown">نتوانستیم آن را تشخیص دهیم. از میان وسایلتان در پایین انتخاب کنید.</string>
+    <string name="cd_throwit_photo">عکسی که انتخاب کردید</string>
+    <string name="home_todays_idea">ایده امروز</string>
+    <string name="home_badge_todays_idea">ایده امروز</string>
+    <string name="home_badge_zero_buy">بدون خرید</string>
+    <string name="home_badge_saved">%1$s صرفه‌جویی</string>
+    <string name="home_badge_active">فعال</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d وسیله</item>
+        <item quantity="other">%1$d وسیله</item>
+    </plurals>
+    <string name="home_make_this">این را بساز</string>
+    <string name="home_made_from">ساخته‌شده از وسایل شما</string>
+    <string name="home_see_all">دیدن همه</string>
+    <string name="home_continue">ادامه</string>
+    <string name="home_join">پیوستن</string>
+    <string name="home_stat_items_saved">وسایل نجات‌یافته</string>
+    <string name="home_stat_items_saved_sub">از سطل زباله</string>
+    <string name="home_stat_projects">پروژه‌های ساخته‌شده</string>
+    <string name="home_stat_projects_sub">به دست شما</string>
+    <string name="home_stat_money">پول صرفه‌جویی‌شده</string>
+    <string name="home_stat_money_sub">تا اینجا</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">وسایل من</string>
+    <string name="stuff_subtitle">هر چه از پیش دارید</string>
+    <string name="stuff_your_items">وسایل شما</string>
+    <string name="stuff_sort_by">مرتب‌سازی</string>
+    <string name="stuff_sort_recent">تازه افزوده‌شده</string>
+    <string name="stuff_sort_most">بیشترین تعداد</string>
+    <string name="stuff_sort_alpha">از الف تا ی</string>
+    <string name="stuff_stat_items">وسیله</string>
+    <string name="stuff_stat_items_sub">در مجموع</string>
+    <string name="stuff_stat_categories">دسته</string>
+    <string name="stuff_stat_categories_sub">مرتب‌شده</string>
+    <string name="stuff_stat_projects">پروژه</string>
+    <string name="stuff_stat_projects_sub">می‌توانید بسازید</string>
+    <string name="stuff_stat_waste">زباله</string>
+    <string name="stuff_stat_waste_sub">قابل پیشگیری</string>
+    <string name="stuff_add_more">وسایل بیشتری اضافه کنید</string>
+    <string name="stuff_add_more_body">هرچه وسایل بیشتری اضافه کنید، ایده‌های خلاقانه بیشتری می‌گیرید.</string>
+    <string name="stuff_add_item">افزودن وسیله</string>
+    <string name="stuff_empty_title">هنوز چیزی اینجا نیست</string>
+    <string name="stuff_empty_body">آنچه دارید را اضافه کنید: شیشه، جعبه، پیراهن کهنه. هیچ چیز از گوشی شما بیرون نمی‌رود.</string>
+    <string name="stuff_item_count">%1$d وسیله</string>
+    <string name="stuff_item_count_one">۱ وسیله</string>
+
+    <!-- Categories -->
+    <string name="cat_all">همه</string>
+    <string name="cat_containers">ظرف‌ها</string>
+    <string name="cat_fabric">پارچه</string>
+    <string name="cat_paper_card">کاغذ و مقوا</string>
+    <string name="cat_plastic">پلاستیک</string>
+    <string name="cat_glass">شیشه</string>
+    <string name="cat_wood">چوب</string>
+    <string name="cat_misc">متفرقه</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">افزودن وسیله</string>
+    <string name="add_search">جستجو در فهرست</string>
+    <string name="add_quantity">تعداد</string>
+    <string name="add_photo">افزودن عکس</string>
+    <string name="add_photo_attached">عکس اضافه شد</string>
+    <string name="add_photo_failed">نتوانستیم جایی برای عکس آماده کنیم.</string>
+    <string name="add_photo_no_camera">روی این دستگاه برنامه دوربین وجود ندارد.</string>
+    <string name="add_pick_first">اول چیزی از فهرست انتخاب کنید</string>
+    <string name="add_kind_title">شبیه چه چیزی است؟</string>
+    <string name="add_kind_hint">نزدیک‌ترین مورد را انتخاب کنید تا در ایده‌ها استفاده شود. اختیاری.</string>
+    <string name="stuff_needs_kind">برای تعیین نوع ضربه بزنید</string>
+    <string name="room_all">کل خانه</string>
+    <string name="room_kitchen">آشپزخانه</string>
+    <string name="room_living">نشیمن</string>
+    <string name="room_bedroom">اتاق خواب</string>
+    <string name="room_bathroom">حمام</string>
+    <string name="room_utility">انباری</string>
+    <string name="room_outdoor">بیرون</string>
+    <string name="add_cta">افزودن به وسایل من</string>
+
+    <!-- Combine -->
+    <string name="combine_title">ترکیب وسایل من</string>
+    <string name="combine_subtitle">۲ تا ۵ مورد از وسایلتان را انتخاب کنید</string>
+    <string name="combine_reset">بازنشانی</string>
+    <string name="combine_hero_title">۲ تا ۵ وسیله انتخاب کنید</string>
+    <string name="combine_hero_body">نشان می‌دهیم چه چیزی می‌توانند بشوند</string>
+    <string name="combine_search">جستجو در وسایل شما</string>
+    <string name="combine_search_placeholder">جستجو در وسایل شما</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">وسایل انتخاب‌شده (%1$d)</string>
+    <string name="combine_select_hint">دست‌کم ۲ وسیله انتخاب کنید</string>
+    <string name="combine_cta">ترکیب</string>
+    <string name="combine_cta_count">ترکیب (%1$d)</string>
+    <string name="combine_cta_sub">یافتن ایده</string>
+    <string name="combine_mixing">در حال ترکیب وسایل شما…</string>
+    <string name="combine_load_1">بررسی بیش از ۴۰۰ ایده</string>
+    <string name="combine_load_2">تطبیق با آنچه دارید</string>
+    <string name="combine_load_3">امتیازدهی بر پایه جنس</string>
+    <string name="combine_load_4">مرتب‌سازی بر پایه زحمت</string>
+    <string name="combine_results">نتایج</string>
+    <string name="combine_result_count">می‌توانید %1$d چیز بسازید</string>
+    <string name="combine_result_count_one">می‌توانید ۱ چیز بسازید</string>
+    <string name="combine_filter_all">همه</string>
+    <string name="combine_filter_easy">آسان</string>
+    <string name="combine_filter_quick">کمتر از ۳۰ دقیقه</string>
+    <string name="combine_filter_zero_buy">رایگان</string>
+    <string name="combine_filter_low_budget">بودجه کم</string>
+    <string name="combine_filter_home">خانه و نگهداری</string>
+    <string name="combine_filter_garden">باغ</string>
+    <string name="combine_filter_complete">چیز دیگری لازم نیست</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">%1$d وسیله شما را به کار می‌برد</item>
+        <item quantity="other">همه %1$d وسیله را به کار می‌برد</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">۱ وسیله دیگر لازم است</string>
+    <string name="combine_saves">حدود %1$s صرفه‌جویی می‌کند</string>
+    <string name="combine_empty_title">از این ترکیب چیز محکمی درنیامد</string>
+    <string name="combine_almost_title">نزدیک — یک چیز کم است</string>
+    <string name="combine_almost_body">از این ترکیب چیزی کامل نمی‌شود، اما این‌ها فقط یک قلم فاصله دارند.</string>
+    <string name="combine_empty_body">یک وسیله را بردارید یا چیزی را در پایین عوض کنید. همیشه راهی هست.</string>
+    <string name="combine_needs_kind_title">اول، اینها چه هستند؟</string>
+    <string name="combine_needs_kind_body">%1$s نگفته‌اند شبیه چه چیزی هستند، پس هیچ ایده‌ای نمی‌تواند از آنها استفاده کند. مشخص کنید تا مطابقت شروع شود.</string>
+    <string name="combine_needs_kind_cta">مشخص کنید چه هستند</string>
+    <string name="combine_change_items">تغییر وسایل</string>
+    <string name="combine_surprise">غافلگیرم کن</string>
+
+    <!-- Scan -->
+    <string name="scan_title">وسایلتان را اسکن کنید</string>
+    <string name="scan_on_device">روی خود دستگاه</string>
+    <string name="scan_body">به قفسه، کشو یا انبوهی از وسایل بگیرید. هر چه بشناسیم نامش را می‌گوییم و هیچ چیز از گوشی شما بیرون نمی‌رود.</string>
+    <string name="scan_results_title">نتایج اسکن</string>
+    <string name="scan_rescan">اسکن دوباره</string>
+    <string name="scan_capture_failed">عکس گرفته نشد. دوباره تلاش کنید.</string>
+    <string name="scan_commit_failed">ذخیره نشد. چیزی اضافه نشد — دوباره تلاش کنید.</string>
+    <plurals name="scan_found">
+        <item quantity="one">%1$d وسیله پیدا کردیم</item>
+        <item quantity="other">%1$d وسیله پیدا کردیم</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d مورد شناخته و انتخاب شد. %2$d مورد نام می‌خواهد — در پایین تأیید یا تغییر نام دهید.</item>
+        <item quantity="other">%1$d مورد شناخته و انتخاب شد. %2$d مورد نام می‌خواهند — در پایین تأیید یا تغییر نام دهید.</item>
+    </plurals>
+    <string name="scan_detected">در این عکس شناسایی شد</string>
+    <string name="scan_confidence">%1$d%% اطمینان</string>
+    <string name="scan_needs_name">نام لازم دارد</string>
+    <string name="scan_in_your_items">در وسایل شما</string>
+    <string name="scan_confirm_rename">تأیید یا تغییر نام</string>
+    <string name="scan_missed_title">چیزی از قلم افتاد؟</string>
+    <string name="scan_missed_body">نامش را بنویسید یا جداگانه عکس بگیرید — به همین اسکن اضافه‌اش می‌کنیم.</string>
+    <string name="scan_missed_hint">مثلاً قوطی بیسکویت</string>
+    <string name="scan_shoot_alone">جداگانه عکس بگیرید</string>
+    <string name="scan_best_match">بهترین تطابق این اسکن</string>
+    <plurals name="scan_commit">
+        <item quantity="one">افزودن %1$d وسیله به وسایل من</item>
+        <item quantity="other">افزودن %1$d وسیله به وسایل من</item>
+    </plurals>
+    <string name="scan_watch_video">تماشای ویدیو برای این اسکن</string>
+    <string name="scan_watch_video_sub">ببینید چطور این وسایل را شناختیم</string>
+    <string name="scan_privacy">داده‌های شما خصوصی است و روی همین دستگاه می‌ماند.</string>
+    <string name="scan_nothing_title">چیزی نشناختیم</string>
+    <string name="scan_nothing_body">با نور بیشتر امتحان کنید یا هر بار یک شیء. افزودن با نام همیشه ممکن است.</string>
+    <string name="scan_add_by_name">افزودن با نام</string>
+    <string name="scan_pick_from_gallery">انتخاب از گالری</string>
+    <string name="scan_photo_unreadable">این عکس خوانده نشد.</string>
+    <string name="scan_no_camera_banner">وسایل را با نام هم می‌توانید اضافه کنید.</string>
+    <string name="scan_low_light">کمی تاریک است — نور بیشتر کمک می‌کند.</string>
+    <string name="scan_no_link_app">هیچ برنامه‌ای روی این دستگاه نمی‌تواند پیوندها را باز کند.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">زمان</string>
+    <string name="project_effort">زحمت</string>
+    <string name="project_cost">هزینه</string>
+    <string name="project_free">رایگان</string>
+    <string name="project_what_you_need">چه چیزی لازم دارید</string>
+    <string name="project_you_have_this">این را دارید</string>
+    <string name="project_you_have_all">همه چیز را دارید</string>
+    <string name="project_also_needs">به این هم نیاز است: %1$s</string>
+    <string name="project_optional">اختیاری</string>
+    <string name="project_substitutes">جایگزین‌ها</string>
+    <string name="project_steps">مرحله‌ها</string>
+    <string name="project_see_all_steps">دیدن هر %1$d مرحله</string>
+    <string name="project_start">شروع ساختن</string>
+    <string name="guide_step_of">مرحله %1$d از %2$d</string>
+    <string name="guide_step">مرحله %1$d</string>
+    <string name="guide_done">این مرحله انجام شد</string>
+    <string name="guide_back">بازگشت</string>
+    <string name="guide_next">بعدی</string>
+    <string name="guide_finish">پایان</string>
+
+    <!-- Completion -->
+    <string name="complete_title">ساختیدش</string>
+    <string name="complete_body">%1$s آماده شد. یعنی %2$s صرفه‌جویی و %3$s که به زباله نرفت.</string>
+    <string name="complete_stat_project">پروژه</string>
+    <string name="complete_stat_items">وسایل نجات‌یافته</string>
+    <string name="complete_stat_xp">امتیاز</string>
+    <string name="complete_save">ذخیره در ساخته‌های من</string>
+    <string name="complete_share">هم‌رسانی</string>
+    <string name="complete_home">بازگشت به خانه</string>
+
+    <!-- Discover -->
+    <string name="discover_title">کشف</string>
+    <string name="discover_subtitle">ایده‌ها و پروژه‌هایی بیابید تا از آنچه دارید بیشترین بهره را ببرید.</string>
+    <string name="discover_search">جستجو در بیش از ۴۰۰ پروژه</string>
+    <string name="discover_browse">مرور</string>
+    <string name="discover_collections">مجموعه‌ها</string>
+    <string name="discover_view_all">دیدن همه</string>
+    <string name="discover_project_count">%1$d پروژه</string>
+    <string name="discover_cat_storage">نگهداری و نظم</string>
+    <string name="discover_cat_garden">باغچه و گیاهان</string>
+    <string name="discover_cat_kids">کودکان و تعطیلات</string>
+    <string name="discover_cat_lighting">روشنایی</string>
+    <string name="discover_cat_gifts">هدیه‌ها</string>
+    <string name="discover_cat_repair">تعمیر به جای خرید</string>
+    <string name="discover_empty_title">چیزی پیدا نشد</string>
+    <string name="discover_empty_body">واژه دیگری امتحان کنید یا دسته‌ای را در پایین مرور کنید.</string>
+    <string name="discover_all">همه پروژه‌ها</string>
+    <string name="discover_popular">پروژه‌های پرطرفدار</string>
+    <string name="discover_zero_buy">حالت بدون خرید</string>
+    <string name="discover_quick">ایده‌های ۵ دقیقه‌ای</string>
+    <string name="discover_results">%1$d نتیجه</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">به جای %1$s</string>
+    <string name="project_tip">نکته</string>
+    <string name="project_you_need_count">%1$d از %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">خروج از راهنما</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">حالت بدون خرید</string>
+    <string name="zero_buy_subtitle">چیزهایی که معمولاً می‌خرند — و آنچه می‌توانید به جایش بسازید.</string>
+    <string name="zero_buy_toggle_on">Combine فقط پروژه‌هایی را پیشنهاد می‌دهد که هزینه‌ای ندارند.</string>
+    <string name="zero_buy_toggle_off">روشن کنید تا Combine فقط پروژه‌های رایگان نشان دهد.</string>
+    <string name="zero_buy_turn_off">خاموش کردن</string>
+    <string name="zero_buy_make_instead">به جایش بسازید</string>
+    <string name="zero_buy_avoided">از %1$d خرید پرهیز کردید</string>
+    <string name="oneobject_pick">یک شیء انتخاب کنید</string>
+    <string name="oneobject_pick_body">یکی از وسایلتان را انتخاب کنید تا همه راه‌های استفاده دوباره از آن را نشان دهیم.</string>
+    <string name="throwit_pick_body">چیزی را انتخاب کنید که می‌خواستید دور بیندازید.</string>
+    <string name="throwit_empty_title">هنوز چیزی انتخاب نشده</string>
+    <string name="throwit_empty_body">روی یکی از وسایل بالا بزنید یا از عکس استفاده کنید تا بگوییم ارزش نگه داشتن دارد یا نه.</string>
+    <string name="throwit_uses">هنوز می‌تواند چه بشود</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">هنوز چیزی اینجا نیست</string>
+    <string name="empty_no_projects_body">چند وسیله اضافه کنید تا زود پر شود.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">انتخاب‌شده</string>
+    <string name="privacy_policy_body">Use What You Have هیچ چیزی جمع‌آوری نمی‌کند.\n\nنه حسابی، نه ورودی، نه تحلیلی. برنامه حتی مجوز INTERNET را ندارد، پس اگر هم بخواهد نمی‌تواند چیزی به جایی بفرستد.\n\nهر چه اضافه می‌کنید — وسایل، عکس‌ها، ساخته‌ها، چالش‌ها و تنظیماتتان — فقط روی همین دستگاه، در حافظه خصوصی برنامه می‌ماند. این داده‌ها هم از پشتیبان‌گیری ابری و هم از انتقال میان دستگاه‌ها کنار گذاشته شده‌اند.\n\nدوربین: اختیاری. عکس‌هایی که می‌گیرید در حافظه خصوصی برنامه می‌مانند و هرگز بارگذاری نمی‌شوند. شناسایی کاملاً روی دستگاه شما و با مدلی که درون برنامه است انجام می‌شود.\n\nاعلان‌ها: اختیاری. ایده روز روی دستگاه شما و از میان پروژه‌های همراه برنامه انتخاب می‌شود.\n\nتنها زمانی چیزی از برنامه بیرون می‌رود که خودتان پیوند یا دکمه هم‌رسانی را بزنید، و آنگاه به برنامه‌ای که انتخاب می‌کنید سپرده می‌شود.\n\nاز تنظیمات می‌توانید همه چیز را در یک فایل JSON بیرون بدهید یا همه را پاک کنید. حذف برنامه هم همه چیز را پاک می‌کند.</string>
+    <string name="licenses_body">این برنامه بر پایه نرم‌افزار متن‌باز ساخته شده است، همه با پروانه‌های آزاد.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose و Material 3\n• Google ML Kit — Object Detection و Image Labeling (مدل‌های همراه)\n• Kotlin و کتابخانه استاندارد Kotlin\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter، از Rasmus Andersson\n• Manrope، از Mikhail Sharanda\n\nهیچ‌جای این برنامه از کتابخانه، قلم، نماد یا تصویر پولی استفاده نشده است. هر نماد درون برنامه به شکل برداری کشیده شده و هر تصویر در کد ساخته می‌شود.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">ساخته‌های من</string>
+    <string name="creations_delete">حذف</string>
+    <string name="creations_delete_title">این ساخته حذف شود؟</string>
+    <string name="creations_delete_body">«%1$s» و پیشرفتش برداشته می‌شود. خود پروژه در بخش کشف می‌ماند.</string>
+    <string name="creations_in_progress">در حال انجام</string>
+    <string name="creations_completed">تمام‌شده</string>
+    <string name="creations_empty_title">هنوز چیزی نساخته‌اید</string>
+    <string name="creations_empty_body">با چیزی کوچک شروع کنید.</string>
+    <string name="favorites_title">علاقه‌مندی‌ها</string>
+    <string name="favorites_empty_title">هنوز چیزی ذخیره نشده</string>
+    <string name="favorites_empty_body">روی نشانک هر پروژه بزنید تا اینجا بماند.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d روز پیاپی 🔥</string>
+    <string name="challenges_streak_sub">همین‌طور ادامه بدهید، عالی پیش می‌روید</string>
+    <string name="challenges_history">تاریخچه پیاپی</string>
+    <string name="challenges_day_of">روز %1$d از %2$d</string>
+    <string name="challenges_on_fire">حسابی روی غلتک افتاده‌اید 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%1$d روز دیگر تا نشان قهرمان %2$d روزه</string>
+    <string name="challenges_unlock_done">نشان قهرمان %1$d روزه را گرفتید</string>
+    <string name="cd_challenges_trophy">یک جام طلایی</string>
+    <string name="challenges_stat_avoided">خریدهای پرهیزشده</string>
+    <string name="challenges_stat_kept">پول صرفه‌جویی‌شده</string>
+    <string name="challenges_stat_waste">زباله پرهیزشده</string>
+    <string name="challenges_seven_day">زنجیره ۷ روزه شما</string>
+    <string name="challenges_legend_done">انجام‌شده</string>
+    <string name="challenges_legend_missed">از دست رفته</string>
+    <string name="cd_week_done">%1$s، انجام‌شده</string>
+    <string name="cd_week_today">%1$s، امروز</string>
+    <string name="cd_week_missed">%1$s، از دست رفته</string>
+    <string name="cd_week_upcoming">%1$s، هنوز نیامده</string>
+    <string name="challenges_completed">انجام‌شده</string>
+    <string name="challenges_missed">ازدست‌رفته</string>
+    <string name="challenges_title">چالش‌ها</string>
+    <string name="challenges_state_active">فعال</string>
+    <string name="challenges_state_new">تازه</string>
+    <string name="challenges_state_done">انجام‌شده</string>
+    <string name="challenges_tasks">%1$d / %2$d کار</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d روز</item>
+        <item quantity="other">%1$d روز</item>
+    </plurals>
+    <string name="challenges_achievements">دستاوردها</string>
+    <string name="challenges_unlocked">باز شد</string>
+    <string name="challenges_locked">قفل</string>
+    <string name="challenges_daily_tip">نکته امروز</string>
+    <string name="challenges_daily_tip_body">قدم‌های کوچک امروز، فردا را بهتر می‌کند.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d وسیله نجات یافت</string>
+    <string name="impact_since">از سطل زباله، از %1$s</string>
+    <string name="impact_stat_reused">دوباره استفاده‌شده</string>
+    <string name="impact_stat_completed">پروژه‌های تمام‌شده</string>
+    <string name="impact_stat_money">پول صرفه‌جویی‌شده</string>
+    <string name="impact_stat_waste">زباله پرهیزشده</string>
+    <string name="impact_last_six">شش ماه گذشته</string>
+    <string name="impact_by_material">بر پایه جنس</string>
+    <string name="impact_footnote">برآوردها بر پایه پروژه‌های ذخیره‌شده شماست. چیزی بارگذاری نمی‌شود.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">بدون حساب · کاملاً آفلاین</string>
+    <string name="profile_maker_since">سازنده از %1$s</string>
+    <string name="profile_reminders_off">یادآوری‌ها خاموش است</string>
+    <string name="profile_reminders_off_body">هیچ یادآوری‌ای دریافت نمی‌کنید</string>
+    <string name="profile_turn_on">روشن کردن</string>
+    <string name="profile_stat_made">ساخته‌شده</string>
+    <string name="profile_stat_made_sub">پروژه‌های ساخته‌شده</string>
+    <string name="profile_stat_saved">ذخیره‌شده</string>
+    <string name="profile_stat_saved_sub">ایده‌های ذخیره‌شده</string>
+    <string name="profile_stat_streak">زنجیره</string>
+    <string name="profile_stat_streak_sub">ادامه بدهید</string>
+    <string name="settings_preferences">ترجیحات</string>
+    <string name="settings_theme">پوسته</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تیره</string>
+    <string name="settings_theme_system">سیستم</string>
+    <string name="settings_language">زبان</string>
+    <string name="language_welcome">خوش آمدید!</string>
+    <string name="language_subtitle">زبانتان را انتخاب کنید و از آنچه دارید بیشتر بسازید.</string>
+    <string name="language_default">پیش‌فرض</string>
+    <string name="language_continue">ادامه</string>
+    <string name="cd_language_hero">سبدی از وسایل خانه کنار یک کره زمین، همراه با سلام به چند زبان</string>
+    <string name="settings_units">یکاها</string>
+    <string name="settings_currency">واحد پول</string>
+    <string name="settings_reminders">یادآوری‌ها</string>
+    <string name="settings_daily_idea">ایده روزانه</string>
+    <string name="settings_reminder_on">روشن، %1$s</string>
+    <string name="settings_reminder_off">خاموش</string>
+    <string name="settings_reminder_blocked">مسدود</string>
+    <string name="settings_my_data">داده‌های من</string>
+    <string name="settings_export">برون‌بری داده‌های من</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">فایل برون‌بری نوشته نشد.</string>
+    <string name="complete_share_text">%1$s را فقط با وسایل خودم ساختم — بدون هیچ ماده تازه‌ای.</string>
+    <string name="settings_clear_items">پاک کردن وسایل من</string>
+    <string name="settings_reset">بازنشانی همه چیز</string>
+    <string name="settings_about">درباره برنامه</string>
+    <string name="settings_privacy">سیاست حریم خصوصی</string>
+    <string name="settings_licenses">پروانه‌های متن‌باز</string>
+    <string name="settings_version">نسخه</string>
+    <string name="settings_privacy_statement">این برنامه کاملاً آفلاین کار می‌کند. بدون حساب، بدون ردیابی، بدون جمع‌آوری داده. همه چیز روی همین دستگاه می‌ماند.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">غافلگیرم کن ✨</string>
+    <string name="surprise_subtitle">از میان وسایلتان چیزی خلاقانه انتخاب می‌کنیم</string>
+    <string name="surprise_how">چطور کار می‌کند</string>
+    <string name="surprise_heading">این هم غافلگیری شما</string>
+    <string name="surprise_sub">از آنچه دارید ایده خوبی پیدا کردیم.</string>
+    <string name="surprise_great_match">تطابق عالی</string>
+    <string name="surprise_eco">هم برای خانه‌تان خوب است هم برای زمین</string>
+    <string name="surprise_saves">%1$s صرفه‌جویی می‌کند</string>
+    <string name="surprise_needs">می‌توانید آن را از این‌ها بسازید</string>
+    <string name="surprise_why">چرا این یکی؟</string>
+    <string name="surprise_why_body">این وسایل را دارید و خوب با هم جور می‌شوند.</string>
+    <string name="surprise_shuffle">دوباره انتخاب کن</string>
+    <string name="surprise_open">باز کردن پروژه</string>
+    <string name="surprise_footer">۱۰۰%% غافلگیری. ۱۰۰%% از وسایل خودتان.</string>
+    <string name="whatif_title">اگر چه می‌شد</string>
+    <string name="whatif_subtitle">ترکیب‌های جالب را امتحان کنید و ایده‌های تازه بگیرید</string>
+    <string name="whatif_prompt_lead">اگر</string>
+    <string name="whatif_prompt_combine">را ترکیب کنم</string>
+    <string name="whatif_prompt_and">با</string>
+    <string name="whatif_lets_see">ببینیم چه می‌توانیم بسازیم</string>
+    <string name="whatif_your_items">وسایل شما</string>
+    <string name="whatif_scenarios">سناریوهای دیگر را امتحان کنید</string>
+    <string name="whatif_ideas">آنچه می‌توانید بسازید</string>
+    <string name="whatif_wild">ایده جسورانه</string>
+    <string name="whatif_feasibility">شدنی بودن</string>
+    <string name="whatif_why_works">چرا جواب می‌دهد</string>
+    <string name="whatif_more">ایده‌های بیشتر</string>
+    <string name="oneobject_title">یک شیء، چند زندگی</string>
+    <string name="oneobject_subtitle">ببینید یک شیء به چند شکل می‌تواند دوباره به کار بیاید.</string>
+    <string name="oneobject_selected">شیء انتخاب‌شده</string>
+    <string name="oneobject_lives">%1$d زندگی پیدا شد</string>
+    <string name="oneobject_another_title">ایده دیگری دارید؟</string>
+    <string name="oneobject_another_body">با این شیء می‌توانید ایده خودتان را هم بسازید.</string>
+    <string name="throwit_title">پیش از دور انداختن</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">دورش نیندازید — %1$d کاربرد</item>
+        <item quantity="other">دورش نیندازید — %1$d کاربرد</item>
+    </plurals>
+    <string name="throwit_recycle">درست بازیافتش کنید</string>
+    <string name="throwit_recycle_body">هیچ ایده‌ای از این استفاده نمی‌کند. در سطل درست بیندازید و چیز دیگری را از بالا امتحان کنید.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">عکسی از وسیله‌تان اضافه شود؟</string>
+    <string name="dialog_camera_body">عکس‌ها روی دستگاه شما می‌مانند. ما چیزی بارگذاری نمی‌کنیم.</string>
+    <string name="dialog_camera_allow">روشن کردن دوربین</string>
+    <string name="dialog_camera_skip">رد کردن</string>
+    <string name="dialog_camera_blocked">بدون عکس هم می‌توانید وسیله اضافه کنید.</string>
+    <string name="dialog_open_settings">باز کردن تنظیمات</string>
+    <string name="dialog_how_title">چطور کار می‌کند</string>
+    <string name="dialog_how_body">فهرست وسایلتان را می‌خوانیم، به هر پروژه بر پایه اینکه چقدرش را دارید امتیاز می‌دهیم و بعد یکی از بهترین‌ها را برمی‌داریم. نه اینترنتی، نه حسابی — کل فهرست درون برنامه است.</string>
+    <string name="dialog_got_it">متوجه شدم</string>
+    <string name="dialog_exit_title">همین حالا می‌روید؟</string>
+    <string name="dialog_exit_body">%1$d ایده نیمه‌تمام منتظرتان است.</string>
+    <string name="dialog_stay">می‌مانم</string>
+    <string name="dialog_exit">خروج</string>
+    <string name="dialog_leave_guide_title">از این راهنما بیرون بروید؟</string>
+    <string name="dialog_leave_guide_body">پیشرفت شما ذخیره شده است.</string>
+    <string name="dialog_keep_making">ادامه ساختن</string>
+    <string name="dialog_leave">بیرون رفتن</string>
+    <string name="dialog_keep_everything">همه را نگه دار</string>
+    <string name="dialog_type_to_confirm">برای تأیید «%1$s» را بنویسید</string>
+    <string name="dialog_clear_items_title">وسایل من پاک شود؟</string>
+    <string name="dialog_clear_items_body">این کار همه وسایل و اسکن‌ها را پاک می‌کند. ساخته‌ها و چالش‌های شما می‌مانند.</string>
+    <string name="dialog_reset_title">همه چیز بازنشانی شود؟</string>
+    <string name="dialog_reset_body">این کار همه وسایل، ساخته‌ها، چالش‌ها و تنظیمات این دستگاه را پاک می‌کند و برگشت‌پذیر نیست.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">آسان</string>
+    <string name="difficulty_medium">متوسط</string>
+    <string name="difficulty_hard">دشوار</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">دقیقه</string>
+    <string name="unit_hours">ساعت</string>
+    <string name="units_metric">متریک</string>
+    <string name="units_imperial">امپریال</string>
+
+    <!-- Generic -->
+    <string name="action_back">بازگشت</string>
+    <string name="action_close">بستن</string>
+    <string name="action_search">جستجو</string>
+    <string name="action_sort">مرتب‌سازی</string>
+    <string name="action_filter">پالایش</string>
+    <string name="action_share">هم‌رسانی</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_retry">تلاش دوباره</string>
+    <string name="action_bookmark">نشانک</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">لغو</string>
+    <string name="profile_rename">نامتان را تغییر دهید</string>
+    <string name="profile_rename_body">فقط برای خوشامدگویی. روی همین دستگاه می‌ماند.</string>
+    <string name="profile_rename_placeholder">نام شما</string>
+    <string name="action_favorite_add">افزودن به علاقه‌مندی‌ها</string>
+    <string name="action_favorite_remove">برداشتن از علاقه‌مندی‌ها</string>
+    <string name="action_scan">اسکن</string>
+    <string name="action_add">افزودن</string>
+    <string name="action_remove">برداشتن</string>
+    <string name="action_more">گزینه‌های بیشتر</string>
+    <string name="action_increase">افزایش</string>
+    <string name="action_decrease">کاهش</string>
+    <string name="error_generic_title">مشکلی پیش آمد</string>
+    <string name="share_app">هم‌رسانی برنامه</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s، انتخاب‌شده، %2$d از %3$d</string>
+    <string name="cd_not_selected">%1$s، انتخاب نشده</string>
+    <string name="cd_splash_shelf">قفسه‌ای با یک گیاه، شیشه، کتاب و پارچه تاشده</string>
+    <string name="cd_onb_1">شیشه‌ای پر از پارچه لوله‌شده کنار گیاهی گلدانی</string>
+    <string name="cd_onb_2">جعبه‌ای با گیاه، پتوی تاشده، نخ و یک شیشه</string>
+    <string name="cd_onb_3">میزی با چراغ، گیاه، شیشه‌ای با ریسه نور و تخته یادداشت</string>
+    <string name="cd_notif_box">جعبه‌ای با گیاه، شیشه، جین تاشده و گلدان سفالی، با برچسب «وسایل من»</string>
+    <string name="cd_home_basket">سبدی از وسایل کاردستی</string>
+    <string name="cd_scan_photo">عکسی که همین حالا گرفته شد</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">زنجیره %1$d روزه. چالش‌ها را باز می‌کند.</item>
+        <item quantity="other">زنجیره %1$d روزه. چالش‌ها را باز می‌کند.</item>
+    </plurals>
+
+</resources>

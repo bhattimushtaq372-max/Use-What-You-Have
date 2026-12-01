@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Swedish.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Små steg. Stor skillnad.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Du har mer än du tror</string>
+    <string name="onb_1_body">Flaskor, burkar, kartonger, gamla kläder – råvara, inte skräp.</string>
+    <string name="onb_2_title">Kombinera dina saker, hitta nya användningar</string>
+    <string name="onb_2_body">Upptäck kreativa sätt att återanvända det du redan har.</string>
+    <string name="onb_3_title">Följ upp. Bli bättre. Gör skillnad.</string>
+    <string name="onb_3_body">Se dina framsteg, anta utmaningar och förändra något varje dag.</string>
+    <string name="onb_skip">Hoppa över</string>
+    <string name="onb_next">Nästa</string>
+    <string name="onb_start">Börja skapa</string>
+    <string name="onb_page_indicator">Sida %1$d av %2$d</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">Vill du ha en påminnelse?</string>
+    <string name="notif_title_highlight">påminnelse</string>
+    <string name="notif_body">Vi skickar en kreativ idé om dagen. Ingen spam, inget konto, och ingen data lämnar din telefon.</string>
+    <string name="notif_benefit_daily">En kreativ idé varje dag</string>
+    <string name="notif_benefit_challenge">Påminnelse på utmaningsdagar</string>
+    <string name="notif_benefit_projects">Nya projekt för dina saker</string>
+    <string name="notif_allow">Slå på aviseringar</string>
+    <string name="notif_allow_pre33">Slå på påminnelser</string>
+    <string name="notif_not_now">Inte nu</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">Hem</string>
+    <string name="combine_tab">Kombinera</string>
+    <string name="profile_tab">Profil</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">God morgon, %1$s 👋</string>
+    <string name="home_greeting_afternoon">God eftermiddag, %1$s 👋</string>
+    <string name="home_greeting_evening">God kväll, %1$s 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="one">Du har %1$d sak redo</item>
+        <item quantity="other">Du har %1$d saker redo</item>
+    </plurals>
+    <string name="home_streak_unit">dagar i rad</string>
+    <string name="home_hero_title">Vad kan jag göra idag?</string>
+    <string name="home_hero_body">Välj dina saker och få riktiga idéer</string>
+    <string name="home_hero_cta">Kombinera mina saker</string>
+    <string name="home_badge_ideas">Smarta idéer</string>
+    <string name="home_badge_save">Spara pengar</string>
+    <string name="home_badge_love">Älska det du har</string>
+    <string name="home_badge_ideas_sub">Kreativt och praktiskt</string>
+    <string name="home_badge_save_sub">Använd det du redan har</string>
+    <string name="home_badge_love_sub">Hållbart och meningsfullt</string>
+    <string name="home_pairs_title">Två saker, en idé</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">Snabblägen</string>
+    <string name="home_mode_surprise">Överraska mig</string>
+    <string name="home_mode_surprise_sub">Jag väljer åt dig</string>
+    <string name="home_mode_zero_buy">Noll-köp-läge</string>
+    <string name="home_mode_zero_buy_sub">Gör det av det du har</string>
+    <string name="home_mode_one_object">En sak, många liv</string>
+    <string name="home_mode_one_object_sub">Upptäck fler användningar</string>
+    <string name="home_mode_what_if">Tänk om?</string>
+    <string name="home_mode_what_if_sub">Testa en oväntad blandning</string>
+    <string name="home_add_item">Lägg till sak</string>
+    <string name="home_add_item_sub">Kamera, galleri eller skriv själv</string>
+    <string name="home_throw_title">Innan du slänger det</string>
+    <string name="home_throw_body">Kolla en sak innan den hamnar i soporna.</string>
+    <string name="home_throw_cta">Kolla en sak</string>
+    <string name="scan_body_single">Låt bara ett föremål vara i bild. Vi behåller det bara om vi är säkra.</string>
+    <string name="scan_missed_matches">Från din lista</string>
+    <string name="home_throw_slot">Sakerlåda</string>
+    <string name="home_throw_browse">Eller bläddra bland filer</string>
+    <string name="throwit_photo_reading">Läser ditt foto …</string>
+    <string name="throwit_photo_unknown">Vi kunde inte känna igen det. Välj bland dina saker nedan.</string>
+    <string name="cd_throwit_photo">Fotot du valde</string>
+    <string name="home_todays_idea">Dagens idé</string>
+    <string name="home_badge_todays_idea">Dagens idé</string>
+    <string name="home_badge_zero_buy">Noll köp</string>
+    <string name="home_badge_saved">Sparar %1$s</string>
+    <string name="home_badge_active">Aktiv</string>
+    <plurals name="home_item_count">
+        <item quantity="one">%1$d sak</item>
+        <item quantity="other">%1$d saker</item>
+    </plurals>
+    <string name="home_make_this">Gör det här</string>
+    <string name="home_made_from">Gjort av dina saker</string>
+    <string name="home_see_all">Visa allt</string>
+    <string name="home_continue">Fortsätt</string>
+    <string name="home_join">Var med</string>
+    <string name="home_stat_items_saved">Räddade saker</string>
+    <string name="home_stat_items_saved_sub">från soporna</string>
+    <string name="home_stat_projects">Gjorda projekt</string>
+    <string name="home_stat_projects_sub">av dig</string>
+    <string name="home_stat_money">Sparade pengar</string>
+    <string name="home_stat_money_sub">hittills</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">Mina saker</string>
+    <string name="stuff_subtitle">Allt du redan har</string>
+    <string name="stuff_your_items">Dina saker</string>
+    <string name="stuff_sort_by">Sortera</string>
+    <string name="stuff_sort_recent">Nyligen tillagda</string>
+    <string name="stuff_sort_most">Flest</string>
+    <string name="stuff_sort_alpha">A till Ö</string>
+    <string name="stuff_stat_items">Saker</string>
+    <string name="stuff_stat_items_sub">totalt</string>
+    <string name="stuff_stat_categories">Kategorier</string>
+    <string name="stuff_stat_categories_sub">sorterade</string>
+    <string name="stuff_stat_projects">Projekt</string>
+    <string name="stuff_stat_projects_sub">du kan göra</string>
+    <string name="stuff_stat_waste">Avfall</string>
+    <string name="stuff_stat_waste_sub">går att undvika</string>
+    <string name="stuff_add_more">Lägg till fler saker</string>
+    <string name="stuff_add_more_body">Ju fler saker du lägger till, desto fler kreativa idéer får du.</string>
+    <string name="stuff_add_item">Lägg till sak</string>
+    <string name="stuff_empty_title">Inget här ännu</string>
+    <string name="stuff_empty_body">Lägg till det du redan har: burkar, kartonger, gamla t-shirtar. Inget lämnar din telefon.</string>
+    <string name="stuff_item_count">%1$d saker</string>
+    <string name="stuff_item_count_one">1 sak</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Alla</string>
+    <string name="cat_containers">Behållare</string>
+    <string name="cat_fabric">Tyg</string>
+    <string name="cat_paper_card">Papper och kartong</string>
+    <string name="cat_plastic">Plast</string>
+    <string name="cat_glass">Glas</string>
+    <string name="cat_wood">Trä</string>
+    <string name="cat_misc">Övrigt</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">Lägg till sak</string>
+    <string name="add_search">Sök i listan</string>
+    <string name="add_quantity">Antal</string>
+    <string name="add_photo">Lägg till foto</string>
+    <string name="add_photo_attached">Foto tillagt</string>
+    <string name="add_photo_failed">Det gick inte att göra plats för fotot.</string>
+    <string name="add_photo_no_camera">Det finns ingen kameraapp på den här enheten.</string>
+    <string name="add_pick_first">Välj något ur listan först</string>
+    <string name="add_kind_title">Vad liknar det?</string>
+    <string name="add_kind_hint">Välj det närmaste så att idéerna kan använda det. Valfritt.</string>
+    <string name="stuff_needs_kind">Tryck för att välja typ</string>
+    <string name="room_all">Hela hemmet</string>
+    <string name="room_kitchen">Kök</string>
+    <string name="room_living">Vardagsrum</string>
+    <string name="room_bedroom">Sovrum</string>
+    <string name="room_bathroom">Badrum</string>
+    <string name="room_utility">Tvättstuga</string>
+    <string name="room_outdoor">Utomhus</string>
+    <string name="add_cta">Lägg till bland mina saker</string>
+
+    <!-- Combine -->
+    <string name="combine_title">Kombinera mina saker</string>
+    <string name="combine_subtitle">Välj 2 till 5 av dina saker</string>
+    <string name="combine_reset">Nollställ</string>
+    <string name="combine_hero_title">Välj 2 till 5 saker</string>
+    <string name="combine_hero_body">Vi visar vad de kan bli</string>
+    <string name="combine_search">Sök bland dina saker</string>
+    <string name="combine_search_placeholder">Sök bland dina saker</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">Valda saker (%1$d)</string>
+    <string name="combine_select_hint">Välj minst 2 saker</string>
+    <string name="combine_cta">Kombinera</string>
+    <string name="combine_cta_count">Kombinera (%1$d)</string>
+    <string name="combine_cta_sub">Hitta idéer</string>
+    <string name="combine_mixing">Blandar dina saker …</string>
+    <string name="combine_load_1">Går igenom över 400 idéer</string>
+    <string name="combine_load_2">Matchar mot det du har</string>
+    <string name="combine_load_3">Poängsätter efter material</string>
+    <string name="combine_load_4">Sorterar efter arbetsinsats</string>
+    <string name="combine_results">Resultat</string>
+    <string name="combine_result_count">Du kan göra %1$d saker</string>
+    <string name="combine_result_count_one">Du kan göra 1 sak</string>
+    <string name="combine_filter_all">Alla</string>
+    <string name="combine_filter_easy">Lätt</string>
+    <string name="combine_filter_quick">Under 30 min</string>
+    <string name="combine_filter_zero_buy">Gratis</string>
+    <string name="combine_filter_low_budget">Liten budget</string>
+    <string name="combine_filter_home">Hem och förvaring</string>
+    <string name="combine_filter_garden">Trädgård</string>
+    <string name="combine_filter_complete">Inget mer behövs</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="one">Använder din %1$d sak</item>
+        <item quantity="other">Använder alla %1$d saker</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">1 sak till behövs</string>
+    <string name="combine_saves">Sparar ungefär %1$s</string>
+    <string name="combine_empty_title">Den här blandningen gav inget hållbart</string>
+    <string name="combine_almost_title">Nästan — en sak saknas</string>
+    <string name="combine_almost_body">Inget går att göra helt av den här mixen, men dessa saknar bara en sak.</string>
+    <string name="combine_empty_body">Ta bort en sak eller byt ut något nedan. Det finns alltid en väg.</string>
+    <string name="combine_needs_kind_title">Först: vad är det här?</string>
+    <string name="combine_needs_kind_body">%1$s har inte sagt vad de liknar, så ingen idé kan använda dem. Säg till så börjar de matcha.</string>
+    <string name="combine_needs_kind_cta">Ange vad de är</string>
+    <string name="combine_change_items">Byt saker</string>
+    <string name="combine_surprise">Överraska mig</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Skanna dina saker</string>
+    <string name="scan_on_device">På enheten</string>
+    <string name="scan_body">Rikta mot en hylla, en låda eller en hög. Vi namnger det vi känner igen, och inget lämnar din telefon.</string>
+    <string name="scan_results_title">Skanningsresultat</string>
+    <string name="scan_rescan">Skanna igen</string>
+    <string name="scan_capture_failed">Kunde inte ta bilden. Försök igen.</string>
+    <string name="scan_commit_failed">Kunde inte spara. Inget lades till — försök igen.</string>
+    <plurals name="scan_found">
+        <item quantity="one">Vi hittade %1$d sak</item>
+        <item quantity="other">Vi hittade %1$d saker</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="one">%1$d igenkända och valda. %2$d behöver ett namn – bekräfta eller döp om nedan.</item>
+        <item quantity="other">%1$d igenkända och valda. %2$d behöver namn – bekräfta eller döp om nedan.</item>
+    </plurals>
+    <string name="scan_detected">Hittat på det här fotot</string>
+    <string name="scan_confidence">%1$d%% säkert</string>
+    <string name="scan_needs_name">Behöver ett namn</string>
+    <string name="scan_in_your_items">Bland dina saker</string>
+    <string name="scan_confirm_rename">Bekräfta eller döp om</string>
+    <string name="scan_missed_title">Missade vi något?</string>
+    <string name="scan_missed_body">Skriv namnet eller fota det ensamt – vi lägger till det i samma skanning.</string>
+    <string name="scan_missed_hint">t.ex. kakburk</string>
+    <string name="scan_shoot_alone">Fota det ensamt</string>
+    <string name="scan_best_match">Bästa träffen i den här skanningen</string>
+    <plurals name="scan_commit">
+        <item quantity="one">Lägg till %1$d sak bland mina saker</item>
+        <item quantity="other">Lägg till %1$d saker bland mina saker</item>
+    </plurals>
+    <string name="scan_watch_video">Se en video för den här skanningen</string>
+    <string name="scan_watch_video_sub">Se hur vi kände igen de här sakerna</string>
+    <string name="scan_privacy">Dina uppgifter är privata och stannar på den här enheten.</string>
+    <string name="scan_nothing_title">Vi kände inte igen något</string>
+    <string name="scan_nothing_body">Prova med mer ljus, eller ett föremål i taget. Att lägga till med namn går alltid.</string>
+    <string name="scan_add_by_name">Lägg till med namn</string>
+    <string name="scan_pick_from_gallery">Välj ur galleriet</string>
+    <string name="scan_photo_unreadable">Det gick inte att läsa fotot.</string>
+    <string name="scan_no_camera_banner">Du kan också lägga till saker med namn.</string>
+    <string name="scan_low_light">Det är lite mörkt – mer ljus skulle hjälpa.</string>
+    <string name="scan_no_link_app">Ingen app på den här enheten kan öppna länkar.</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">Tid</string>
+    <string name="project_effort">Insats</string>
+    <string name="project_cost">Kostnad</string>
+    <string name="project_free">Gratis</string>
+    <string name="project_what_you_need">Vad du behöver</string>
+    <string name="project_you_have_this">Det här har du</string>
+    <string name="project_you_have_all">Du har allt</string>
+    <string name="project_also_needs">Behöver också: %1$s</string>
+    <string name="project_optional">Valfritt</string>
+    <string name="project_substitutes">Alternativ</string>
+    <string name="project_steps">Steg</string>
+    <string name="project_see_all_steps">Visa alla %1$d steg</string>
+    <string name="project_start">Börja skapa</string>
+    <string name="guide_step_of">Steg %1$d av %2$d</string>
+    <string name="guide_step">Steg %1$d</string>
+    <string name="guide_done">Steget klart</string>
+    <string name="guide_back">Tillbaka</string>
+    <string name="guide_next">Nästa</string>
+    <string name="guide_finish">Slutför</string>
+
+    <!-- Completion -->
+    <string name="complete_title">Du gjorde det</string>
+    <string name="complete_body">%1$s är klart. Det är %2$s sparat och %3$s ur soporna.</string>
+    <string name="complete_stat_project">Projekt</string>
+    <string name="complete_stat_items">Räddade saker</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">Spara bland mina skapelser</string>
+    <string name="complete_share">Dela</string>
+    <string name="complete_home">Tillbaka till start</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Upptäck</string>
+    <string name="discover_subtitle">Hitta idéer och projekt för att få ut mest av det du redan har.</string>
+    <string name="discover_search">Sök bland över 400 projekt</string>
+    <string name="discover_browse">Bläddra</string>
+    <string name="discover_collections">Samlingar</string>
+    <string name="discover_view_all">Visa allt</string>
+    <string name="discover_project_count">%1$d projekt</string>
+    <string name="discover_cat_storage">Förvaring och ordning</string>
+    <string name="discover_cat_garden">Trädgård och växter</string>
+    <string name="discover_cat_kids">Barn och lov</string>
+    <string name="discover_cat_lighting">Belysning</string>
+    <string name="discover_cat_gifts">Presenter</string>
+    <string name="discover_cat_repair">Laga i stället för att köpa</string>
+    <string name="discover_empty_title">Inget hittades</string>
+    <string name="discover_empty_body">Prova ett annat ord, eller bläddra i en kategori nedan.</string>
+    <string name="discover_all">Alla projekt</string>
+    <string name="discover_popular">Populära projekt</string>
+    <string name="discover_zero_buy">Noll-köp-läge</string>
+    <string name="discover_quick">Idéer på 5 minuter</string>
+    <string name="discover_results">%1$d resultat</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">I stället för %1$s</string>
+    <string name="project_tip">Tips</string>
+    <string name="project_you_need_count">%1$d av %2$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">Lämna guiden</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">Noll-köp-läge</string>
+    <string name="zero_buy_subtitle">Sådant folk brukar köpa – och vad du kan göra i stället.</string>
+    <string name="zero_buy_toggle_on">Combine föreslår bara projekt som inte kostar något.</string>
+    <string name="zero_buy_toggle_off">Slå på för att bara visa gratisprojekt i Combine.</string>
+    <string name="zero_buy_turn_off">Stäng av</string>
+    <string name="zero_buy_make_instead">Gör det i stället</string>
+    <string name="zero_buy_avoided">Du har undvikit %1$d köp</string>
+    <string name="oneobject_pick">Välj en sak</string>
+    <string name="oneobject_pick_body">Välj något av ditt så visar vi alla sätt att återanvända det.</string>
+    <string name="throwit_pick_body">Välj det du var på väg att slänga.</string>
+    <string name="throwit_empty_title">Inget valt än</string>
+    <string name="throwit_empty_body">Tryck på en av dina saker ovan, eller använd ett foto, så säger vi om den är värd att behålla.</string>
+    <string name="throwit_uses">Vad det fortfarande kan bli</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">Inget här ännu</string>
+    <string name="empty_no_projects_body">Lägg till några saker så fylls det på snabbt.</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">Valt</string>
+    <string name="privacy_policy_body">Use What You Have samlar inte in något.\n\nInget konto, ingen inloggning, ingen analys. Appen har inte ens INTERNET-behörighet, så den skulle inte kunna skicka något någonstans ens om den ville.\n\nAllt du lägger till – dina saker, dina foton, dina skapelser, dina utmaningar och dina inställningar – stannar bara på den här enheten, i appens privata lagring. Det är undantaget både från molnbackup och från överföring mellan enheter.\n\nKamera: valfritt. Foton du tar stannar i appens privata lagring och laddas aldrig upp. Igenkänningen sker helt på din enhet, med en modell som ingår i appen.\n\nAviseringar: valfritt. Dagens idé väljs på din enhet bland projekten som följer med appen.\n\nNågot lämnar appen bara när du själv trycker på en länk eller på dela-knappen, och då lämnas det över till appen du väljer.\n\nI inställningarna kan du exportera allt till en JSON-fil, eller radera allt. Att avinstallera appen raderar också allt.</string>
+    <string name="licenses_body">Den här appen är byggd på öppen källkod, allt under tillåtande licenser.\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose och Material 3\n• Google ML Kit – Object Detection och Image Labeling (medföljande modeller)\n• Kotlin och Kotlins standardbibliotek\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter, av Rasmus Andersson\n• Manrope, av Mikhail Sharanda\n\nIngenstans i den här appen används något betalt bibliotek, typsnitt, ikon eller illustration. Varje ikon är ritad som vektor i appen; varje illustration skapas i koden.</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">Mina skapelser</string>
+    <string name="creations_delete">Radera</string>
+    <string name="creations_delete_title">Radera den här skapelsen?</string>
+    <string name="creations_delete_body">”%1$s” och dess framsteg tas bort. Projektet finns kvar under Upptäck.</string>
+    <string name="creations_in_progress">Pågår</string>
+    <string name="creations_completed">Klart</string>
+    <string name="creations_empty_title">Inget gjort ännu</string>
+    <string name="creations_empty_body">Börja med något litet.</string>
+    <string name="favorites_title">Favoriter</string>
+    <string name="favorites_empty_title">Inget sparat ännu</string>
+    <string name="favorites_empty_body">Tryck på bokmärket vid ett projekt så stannar det här.</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d dagar i rad 🔥</string>
+    <string name="challenges_streak_sub">Fortsätt så, det går jättebra</string>
+    <string name="challenges_history">Serie­historik</string>
+    <string name="challenges_day_of">Dag %1$d av %2$d</string>
+    <string name="challenges_on_fire">Du är på gång 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%1$d dagar kvar till mästarmärket för %2$d dagar</string>
+    <string name="challenges_unlock_done">Du har fått mästarmärket för %1$d dagar</string>
+    <string name="cd_challenges_trophy">En gyllene pokal</string>
+    <string name="challenges_stat_avoided">Undvikna köp</string>
+    <string name="challenges_stat_kept">Sparade pengar</string>
+    <string name="challenges_stat_waste">Undviket avfall</string>
+    <string name="challenges_seven_day">Din serie över 7 dagar</string>
+    <string name="challenges_legend_done">Klart</string>
+    <string name="challenges_legend_missed">Missat</string>
+    <string name="cd_week_done">%1$s, klart</string>
+    <string name="cd_week_today">%1$s, idag</string>
+    <string name="cd_week_missed">%1$s, missat</string>
+    <string name="cd_week_upcoming">%1$s, återstår</string>
+    <string name="challenges_completed">Klart</string>
+    <string name="challenges_missed">Missat</string>
+    <string name="challenges_title">Utmaningar</string>
+    <string name="challenges_state_active">Aktiv</string>
+    <string name="challenges_state_new">Ny</string>
+    <string name="challenges_state_done">Klar</string>
+    <string name="challenges_tasks">%1$d / %2$d uppgifter</string>
+    <plurals name="challenges_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagar</item>
+    </plurals>
+    <string name="challenges_achievements">Utmärkelser</string>
+    <string name="challenges_unlocked">Upplåst</string>
+    <string name="challenges_locked">Låst</string>
+    <string name="challenges_daily_tip">Dagens tips</string>
+    <string name="challenges_daily_tip_body">Dagens små steg gör morgondagen bättre.</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d saker räddade</string>
+    <string name="impact_since">från soporna sedan %1$s</string>
+    <string name="impact_stat_reused">Återanvända</string>
+    <string name="impact_stat_completed">Klara projekt</string>
+    <string name="impact_stat_money">Sparade pengar</string>
+    <string name="impact_stat_waste">Undviket avfall</string>
+    <string name="impact_last_six">Senaste sex månaderna</string>
+    <string name="impact_by_material">Per material</string>
+    <string name="impact_footnote">Uppskattningar utifrån dina sparade projekt. Inget laddas upp.</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">Inget konto · Helt offline</string>
+    <string name="profile_maker_since">Skapare sedan %1$s</string>
+    <string name="profile_reminders_off">Påminnelser är avstängda</string>
+    <string name="profile_reminders_off_body">Du får inga påminnelser</string>
+    <string name="profile_turn_on">Slå på</string>
+    <string name="profile_stat_made">Gjorda</string>
+    <string name="profile_stat_made_sub">skapade projekt</string>
+    <string name="profile_stat_saved">Sparade</string>
+    <string name="profile_stat_saved_sub">sparade idéer</string>
+    <string name="profile_stat_streak">Serie</string>
+    <string name="profile_stat_streak_sub">håll i det</string>
+    <string name="settings_preferences">Inställningar</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Ljust</string>
+    <string name="settings_theme_dark">Mörkt</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_language">Språk</string>
+    <string name="language_welcome">Välkommen!</string>
+    <string name="language_subtitle">Välj språk och börja skapa mer av det du redan har.</string>
+    <string name="language_default">Standard</string>
+    <string name="language_continue">Fortsätt</string>
+    <string name="cd_language_hero">En korg med hushållssaker bredvid en jordglob, med hälsningar på flera språk</string>
+    <string name="settings_units">Enheter</string>
+    <string name="settings_currency">Valuta</string>
+    <string name="settings_reminders">Påminnelser</string>
+    <string name="settings_daily_idea">Dagens idé</string>
+    <string name="settings_reminder_on">På, %1$s</string>
+    <string name="settings_reminder_off">Av</string>
+    <string name="settings_reminder_blocked">Blockerat</string>
+    <string name="settings_my_data">Mina uppgifter</string>
+    <string name="settings_export">Exportera mina uppgifter</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">Exportfilen kunde inte skrivas.</string>
+    <string name="complete_share_text">Jag gjorde %1$s av bara mina egna saker – utan nytt material.</string>
+    <string name="settings_clear_items">Radera mina saker</string>
+    <string name="settings_reset">Återställ allt</string>
+    <string name="settings_about">Om appen</string>
+    <string name="settings_privacy">Integritetspolicy</string>
+    <string name="settings_licenses">Licenser för öppen källkod</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_privacy_statement">Den här appen fungerar helt offline. Inget konto, ingen spårning, ingen datainsamling. Allt stannar på den här enheten.</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">Överraska mig ✨</string>
+    <string name="surprise_subtitle">Vi väljer något kreativt bland dina saker</string>
+    <string name="surprise_how">Så funkar det</string>
+    <string name="surprise_heading">Här är din överraskning</string>
+    <string name="surprise_sub">Vi hittade en bra idé av det du redan har.</string>
+    <string name="surprise_great_match">Riktigt bra träff</string>
+    <string name="surprise_eco">Bra för ditt hem och för planeten</string>
+    <string name="surprise_saves">Sparar %1$s</string>
+    <string name="surprise_needs">Du kan göra det av</string>
+    <string name="surprise_why">Varför just den här?</string>
+    <string name="surprise_why_body">De här sakerna har du redan och de passar bra ihop.</string>
+    <string name="surprise_shuffle">Välj igen</string>
+    <string name="surprise_open">Öppna projektet</string>
+    <string name="surprise_footer">100%% överraskning. 100%% av dina saker.</string>
+    <string name="whatif_title">Tänk om</string>
+    <string name="whatif_subtitle">Testa roliga blandningar och hitta nya idéer</string>
+    <string name="whatif_prompt_lead">Tänk om jag</string>
+    <string name="whatif_prompt_combine">kombinerar</string>
+    <string name="whatif_prompt_and">med</string>
+    <string name="whatif_lets_see">Får se vad vi kan göra</string>
+    <string name="whatif_your_items">Dina saker</string>
+    <string name="whatif_scenarios">Testa andra scenarier</string>
+    <string name="whatif_ideas">Vad du kan göra</string>
+    <string name="whatif_wild">Vild idé</string>
+    <string name="whatif_feasibility">Genomförbarhet</string>
+    <string name="whatif_why_works">Varför det funkar</string>
+    <string name="whatif_more">Fler idéer</string>
+    <string name="oneobject_title">En sak, många liv</string>
+    <string name="oneobject_subtitle">Upptäck på hur många sätt en enda sak kan komma till nytta igen.</string>
+    <string name="oneobject_selected">Vald sak</string>
+    <string name="oneobject_lives">%1$d liv hittade</string>
+    <string name="oneobject_another_title">Har du en annan idé?</string>
+    <string name="oneobject_another_body">Du kan hitta på en egen idé med den här saken.</string>
+    <string name="throwit_title">Innan du slänger det</string>
+    <plurals name="throwit_dont">
+        <item quantity="one">Släng det inte – %1$d användning</item>
+        <item quantity="other">Släng det inte – %1$d användningar</item>
+    </plurals>
+    <string name="throwit_recycle">Återvinn det på rätt sätt</string>
+    <string name="throwit_recycle_body">Inget projekt använder den här. Lägg den i rätt kärl och prova något annat ovan.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">Lägga till ett foto av din sak?</string>
+    <string name="dialog_camera_body">Foton stannar på din enhet. Vi laddar inte upp något.</string>
+    <string name="dialog_camera_allow">Slå på kameran</string>
+    <string name="dialog_camera_skip">Hoppa över</string>
+    <string name="dialog_camera_blocked">Du kan lägga till saker utan foto också.</string>
+    <string name="dialog_open_settings">Öppna inställningar</string>
+    <string name="dialog_how_title">Så funkar det</string>
+    <string name="dialog_how_body">Vi läser din lista över saker, poängsätter varje projekt efter hur mycket av det du redan har, och väljer sedan ett av de bästa. Utan internet och utan konto – hela listan finns i appen.</string>
+    <string name="dialog_got_it">Uppfattat</string>
+    <string name="dialog_exit_title">Går du redan?</string>
+    <string name="dialog_exit_body">Du har %1$d halvfärdiga idéer som väntar.</string>
+    <string name="dialog_stay">Stanna</string>
+    <string name="dialog_exit">Avsluta</string>
+    <string name="dialog_leave_guide_title">Lämna guiden?</string>
+    <string name="dialog_leave_guide_body">Dina framsteg är sparade.</string>
+    <string name="dialog_keep_making">Fortsätt skapa</string>
+    <string name="dialog_leave">Lämna</string>
+    <string name="dialog_keep_everything">Behåll allt</string>
+    <string name="dialog_type_to_confirm">Skriv “%1$s” för att bekräfta</string>
+    <string name="dialog_clear_items_title">Radera mina saker?</string>
+    <string name="dialog_clear_items_body">Det raderar alla saker och skanningar. Dina skapelser och utmaningar finns kvar.</string>
+    <string name="dialog_reset_title">Återställa allt?</string>
+    <string name="dialog_reset_body">Det raderar alla saker, skapelser, utmaningar och inställningar på den här enheten. Det går inte att ångra.</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Lätt</string>
+    <string name="difficulty_medium">Medel</string>
+    <string name="difficulty_hard">Svårt</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">min</string>
+    <string name="unit_hours">tim</string>
+    <string name="units_metric">Metriskt</string>
+    <string name="units_imperial">Imperiellt</string>
+
+    <!-- Generic -->
+    <string name="action_back">Tillbaka</string>
+    <string name="action_close">Stäng</string>
+    <string name="action_search">Sök</string>
+    <string name="action_sort">Sortera</string>
+    <string name="action_filter">Filtrera</string>
+    <string name="action_share">Dela</string>
+    <string name="action_delete">Radera</string>
+    <string name="action_edit">Redigera</string>
+    <string name="action_retry">Försök igen</string>
+    <string name="action_bookmark">Bokmärke</string>
+    <string name="action_save">Spara</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="profile_rename">Byt namn</string>
+    <string name="profile_rename_body">Bara för hälsningen. Stannar på den här enheten.</string>
+    <string name="profile_rename_placeholder">Ditt namn</string>
+    <string name="action_favorite_add">Lägg till i favoriter</string>
+    <string name="action_favorite_remove">Ta bort från favoriter</string>
+    <string name="action_scan">Skanna</string>
+    <string name="action_add">Lägg till</string>
+    <string name="action_remove">Ta bort</string>
+    <string name="action_more">Fler alternativ</string>
+    <string name="action_increase">Öka</string>
+    <string name="action_decrease">Minska</string>
+    <string name="error_generic_title">Något gick fel</string>
+    <string name="share_app">Dela appen</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s, vald, %2$d av %3$d</string>
+    <string name="cd_not_selected">%1$s, inte vald</string>
+    <string name="cd_splash_shelf">En hylla med en växt, en glasburk, böcker och vikt tyg</string>
+    <string name="cd_onb_1">En glasburk full med ihoprullat tyg bredvid en krukväxt</string>
+    <string name="cd_onb_2">En låda med en växt, en vikt filt, snöre och en burk</string>
+    <string name="cd_onb_3">Ett skrivbord med lampa, växt, en burk med ljusslinga och en anslagstavla</string>
+    <string name="cd_notif_box">En låda med växt, burk, vikt denim och en lerkruka, märkt ”Mina saker”</string>
+    <string name="cd_home_basket">En korg med pysselmaterial</string>
+    <string name="cd_scan_photo">Fotot som just togs</string>
+    <plurals name="cd_home_streak">
+        <item quantity="one">Serie på %1$d dag. Låser upp utmaningarna.</item>
+        <item quantity="other">Serie på %1$d dagar. Låser upp utmaningarna.</item>
+    </plurals>
+
+</resources>

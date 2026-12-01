@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Japanese. Japanese has one plural form, so the plurals carry only "other" — that is the
+  complete set for this locale, not an omission.
+
+  `app_name`, `splash_wordmark` and `space_` are deliberately absent: they are marked
+  translatable="false" in the default file, so the brand reads the same in every locale.
+-->
+<resources>
+
+    <!-- Splash -->
+    <string name="splash_tagline">小さな一歩が、大きな変化に。</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">思っているより、たくさん持っています</string>
+    <string name="onb_1_body">びん、瓶詰め容器、箱、古着 — ごみではなく素材です。</string>
+    <string name="onb_2_title">手持ちのものを組み合わせて、新しい使い道を</string>
+    <string name="onb_2_body">すでにあるものを活かす、創造的な方法を見つけましょう。</string>
+    <string name="onb_3_title">記録して、上達して、変えていく。</string>
+    <string name="onb_3_body">進み具合を見て、チャレンジに挑み、毎日ひとつ変えていきましょう。</string>
+    <string name="onb_skip">スキップ</string>
+    <string name="onb_next">次へ</string>
+    <string name="onb_start">作りはじめる</string>
+    <string name="onb_page_indicator">%2$d ページ中 %1$d ページ目</string>
+
+    <!-- Notification rationale -->
+    <string name="notif_title">リマインダーはいかがですか</string>
+    <string name="notif_title_highlight">リマインダー</string>
+    <string name="notif_body">1 日 1 つ、アイデアをお届けします。宣伝もアカウントも不要で、データが端末の外に出ることもありません。</string>
+    <string name="notif_benefit_daily">毎日ひとつのアイデア</string>
+    <string name="notif_benefit_challenge">チャレンジの日のお知らせ</string>
+    <string name="notif_benefit_projects">あなたのものに合う新しい企画</string>
+    <string name="notif_allow">通知をオンにする</string>
+    <string name="notif_allow_pre33">リマインダーをオンにする</string>
+    <string name="notif_not_now">今はしない</string>
+
+    <!-- Bottom bar -->
+    <string name="home_title_tab">ホーム</string>
+    <string name="combine_tab">組み合わせ</string>
+    <string name="profile_tab">プロフィール</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">おはようございます、%1$s さん 👋</string>
+    <string name="home_greeting_afternoon">こんにちは、%1$s さん 👋</string>
+    <string name="home_greeting_evening">こんばんは、%1$s さん 👋</string>
+    <plurals name="home_subtitle">
+        <item quantity="other">使えるものが %1$d 点あります</item>
+    </plurals>
+    <string name="home_streak_unit">日連続</string>
+    <string name="home_hero_title">今日は何が作れる？</string>
+    <string name="home_hero_body">手持ちのものを選べば、実際に作れるアイデアが出ます</string>
+    <string name="home_hero_cta">持ちものを組み合わせる</string>
+    <string name="home_badge_ideas">賢いアイデア</string>
+    <string name="home_badge_save">節約</string>
+    <string name="home_badge_love">あるものを大切に</string>
+    <string name="home_badge_ideas_sub">創造的で実用的</string>
+    <string name="home_badge_save_sub">すでにあるものを使う</string>
+    <string name="home_badge_love_sub">サステナブルで意味がある</string>
+    <string name="home_pairs_title">ふたつでひとつのアイデア</string>
+    <string name="home_pair_inputs">%1$s + %2$s</string>
+    <string name="home_quick_modes">かんたんモード</string>
+    <string name="home_mode_surprise">おまかせ</string>
+    <string name="home_mode_surprise_sub">こちらで選びます</string>
+    <string name="home_mode_zero_buy">買わないモード</string>
+    <string name="home_mode_zero_buy_sub">今あるもので作る</string>
+    <string name="home_mode_one_object">ひとつのものに、たくさんの用途</string>
+    <string name="home_mode_one_object_sub">別の使い道を探す</string>
+    <string name="home_mode_what_if">もしも？</string>
+    <string name="home_mode_what_if_sub">意外な組み合わせを試す</string>
+    <string name="home_add_item">ものを追加</string>
+    <string name="home_add_item_sub">カメラ、ギャラリー、手入力</string>
+    <string name="home_throw_title">捨てる前に</string>
+    <string name="home_throw_body">ごみ箱に入れる前に、ひとつ確かめてみましょう。</string>
+    <string name="home_throw_cta">ひとつ確かめる</string>
+    <string name="scan_body_single">画面には 1 つだけ写してください。確信が持てたときだけ登録します。</string>
+    <string name="scan_missed_matches">あなたのリストから</string>
+    <string name="home_throw_slot">ものの箱</string>
+    <string name="home_throw_browse">またはファイルから選ぶ</string>
+    <string name="throwit_photo_reading">写真を読み取り中…</string>
+    <string name="throwit_photo_unknown">認識できませんでした。下の持ちものから選んでください。</string>
+    <string name="cd_throwit_photo">選んだ写真</string>
+    <string name="home_todays_idea">今日のアイデア</string>
+    <string name="home_badge_todays_idea">今日のアイデア</string>
+    <string name="home_badge_zero_buy">買わずに</string>
+    <string name="home_badge_saved">%1$s の節約</string>
+    <string name="home_badge_active">進行中</string>
+    <plurals name="home_item_count">
+        <item quantity="other">%1$d 点</item>
+    </plurals>
+    <string name="home_make_this">これを作る</string>
+    <string name="home_made_from">あなたのもので作れます</string>
+    <string name="home_see_all">すべて見る</string>
+    <string name="home_continue">続ける</string>
+    <string name="home_join">参加する</string>
+    <string name="home_stat_items_saved">救ったもの</string>
+    <string name="home_stat_items_saved_sub">ごみ箱から</string>
+    <string name="home_stat_projects">作った企画</string>
+    <string name="home_stat_projects_sub">あなたの手で</string>
+    <string name="home_stat_money">節約できた額</string>
+    <string name="home_stat_money_sub">これまでに</string>
+
+    <!-- My Stuff -->
+    <string name="stuff_title">持ちもの</string>
+    <string name="stuff_subtitle">すでに手元にあるすべて</string>
+    <string name="stuff_your_items">あなたの持ちもの</string>
+    <string name="stuff_sort_by">並べ替え</string>
+    <string name="stuff_sort_recent">最近追加した順</string>
+    <string name="stuff_sort_most">数が多い順</string>
+    <string name="stuff_sort_alpha">名前順</string>
+    <string name="stuff_stat_items">もの</string>
+    <string name="stuff_stat_items_sub">合計</string>
+    <string name="stuff_stat_categories">分類</string>
+    <string name="stuff_stat_categories_sub">整理済み</string>
+    <string name="stuff_stat_projects">企画</string>
+    <string name="stuff_stat_projects_sub">作れます</string>
+    <string name="stuff_stat_waste">ごみ</string>
+    <string name="stuff_stat_waste_sub">減らせます</string>
+    <string name="stuff_add_more">もっと追加する</string>
+    <string name="stuff_add_more_body">追加するものが増えるほど、出てくるアイデアも増えます。</string>
+    <string name="stuff_add_item">ものを追加</string>
+    <string name="stuff_empty_title">まだ何もありません</string>
+    <string name="stuff_empty_body">すでにあるものを追加しましょう。瓶、箱、古いシャツなど。データが端末の外に出ることはありません。</string>
+    <string name="stuff_item_count">%1$d 点</string>
+    <string name="stuff_item_count_one">1 点</string>
+
+    <!-- Categories -->
+    <string name="cat_all">すべて</string>
+    <string name="cat_containers">容器</string>
+    <string name="cat_fabric">布</string>
+    <string name="cat_paper_card">紙・厚紙</string>
+    <string name="cat_plastic">プラスチック</string>
+    <string name="cat_glass">ガラス</string>
+    <string name="cat_wood">木</string>
+    <string name="cat_misc">その他</string>
+
+    <!-- Add item sheet -->
+    <string name="add_title">ものを追加</string>
+    <string name="add_search">リストを検索</string>
+    <string name="add_quantity">数量</string>
+    <string name="add_photo">写真を追加</string>
+    <string name="add_photo_attached">写真を追加しました</string>
+    <string name="add_photo_failed">写真の保存先を用意できませんでした。</string>
+    <string name="add_photo_no_camera">この端末にはカメラアプリがありません。</string>
+    <string name="add_pick_first">まずリストから選んでください</string>
+    <string name="add_kind_title">何に似ていますか？</string>
+    <string name="add_kind_hint">最も近いものを選ぶとアイデアで使えます。任意です。</string>
+    <string name="stuff_needs_kind">タップして種類を設定</string>
+    <string name="room_all">家全体</string>
+    <string name="room_kitchen">キッチン</string>
+    <string name="room_living">リビング</string>
+    <string name="room_bedroom">寝室</string>
+    <string name="room_bathroom">浴室</string>
+    <string name="room_utility">ユーティリティ</string>
+    <string name="room_outdoor">屋外</string>
+    <string name="add_cta">持ちものに追加</string>
+
+    <!-- Combine -->
+    <string name="combine_title">持ちものを組み合わせる</string>
+    <string name="combine_subtitle">持ちものから 2〜5 点を選んでください</string>
+    <string name="combine_reset">リセット</string>
+    <string name="combine_hero_title">2〜5 点を選ぶ</string>
+    <string name="combine_hero_body">それが何になるかをお見せします</string>
+    <string name="combine_search">持ちものを検索</string>
+    <string name="combine_search_placeholder">持ちものを検索</string>
+    <string name="combine_count_of">%1$d / %2$d</string>
+    <string name="combine_selected">選んだもの（%1$d）</string>
+    <string name="combine_select_hint">2 点以上選んでください</string>
+    <string name="combine_cta">組み合わせる</string>
+    <string name="combine_cta_count">組み合わせる（%1$d）</string>
+    <string name="combine_cta_sub">アイデアを探す</string>
+    <string name="combine_mixing">持ちものを組み合わせています…</string>
+    <string name="combine_load_1">400 以上のアイデアを確認中</string>
+    <string name="combine_load_2">手持ちのものと照合中</string>
+    <string name="combine_load_3">素材で評価中</string>
+    <string name="combine_load_4">手間の少ない順に並べ替え中</string>
+    <string name="combine_results">結果</string>
+    <string name="combine_result_count">%1$d 通りのものが作れます</string>
+    <string name="combine_result_count_one">1 通りのものが作れます</string>
+    <string name="combine_filter_all">すべて</string>
+    <string name="combine_filter_easy">かんたん</string>
+    <string name="combine_filter_quick">30 分未満</string>
+    <string name="combine_filter_zero_buy">無料</string>
+    <string name="combine_filter_low_budget">低予算</string>
+    <string name="combine_filter_home">家と収納</string>
+    <string name="combine_filter_garden">庭</string>
+    <string name="combine_filter_complete">追加購入なし</string>
+    <plurals name="combine_ribbon_all">
+        <item quantity="other">%1$d 点すべてを使用</item>
+    </plurals>
+    <string name="combine_ribbon_one_more">あと 1 点必要</string>
+    <string name="combine_saves">約 %1$s の節約</string>
+    <string name="combine_empty_title">この組み合わせでは形になりませんでした</string>
+    <string name="combine_almost_title">あと一つ</string>
+    <string name="combine_almost_body">この組み合わせで完成するものはありませんが、これらはあと一つで作れます。</string>
+    <string name="combine_empty_body">1 つ外すか、下のどれかを入れ替えてみてください。道はきっとあります。</string>
+    <string name="combine_needs_kind_title">まず、これは何ですか？</string>
+    <string name="combine_needs_kind_body">%1$s が何に似ているかまだ設定されていないため、どのアイデアも使えません。設定すれば一致し始めます。</string>
+    <string name="combine_needs_kind_cta">何かを設定する</string>
+    <string name="combine_change_items">ものを変える</string>
+    <string name="combine_surprise">おまかせ</string>
+
+    <!-- Scan -->
+    <string name="scan_title">持ちものをスキャン</string>
+    <string name="scan_on_device">端末内で処理</string>
+    <string name="scan_body">棚や引き出し、積んだものに向けてください。認識できたものに名前を付けます。データが端末の外に出ることはありません。</string>
+    <string name="scan_results_title">スキャン結果</string>
+    <string name="scan_rescan">もう一度スキャン</string>
+    <string name="scan_capture_failed">写真を撮影できませんでした。もう一度お試しください。</string>
+    <string name="scan_commit_failed">保存できませんでした。何も追加されていません。もう一度お試しください。</string>
+    <plurals name="scan_found">
+        <item quantity="other">%1$d 点が見つかりました</item>
+    </plurals>
+    <plurals name="scan_found_detail">
+        <item quantity="other">%1$d 点を認識して選択しました。%2$d 点は名前が必要です。下で確認するか名前を変えてください。</item>
+    </plurals>
+    <string name="scan_detected">この写真から検出</string>
+    <string name="scan_confidence">確度 %1$d%%</string>
+    <string name="scan_needs_name">名前が必要</string>
+    <string name="scan_in_your_items">持ちものにあります</string>
+    <string name="scan_confirm_rename">確認または名前を変更</string>
+    <string name="scan_missed_title">見落としがありましたか</string>
+    <string name="scan_missed_body">名前を入力するか、単独で撮影してください。同じスキャンに追加します。</string>
+    <string name="scan_missed_hint">例：ビスケットの缶</string>
+    <string name="scan_shoot_alone">単独で撮影する</string>
+    <string name="scan_best_match">このスキャンで最も近いもの</string>
+    <plurals name="scan_commit">
+        <item quantity="other">%1$d 点を持ちものに追加</item>
+    </plurals>
+    <string name="scan_watch_video">このスキャンの動画を見る</string>
+    <string name="scan_watch_video_sub">どうやって認識したかを見る</string>
+    <string name="scan_privacy">データは非公開で、この端末に留まります。</string>
+    <string name="scan_nothing_title">何も認識できませんでした</string>
+    <string name="scan_nothing_body">明るくするか、1 つずつ試してみてください。名前で追加することはいつでもできます。</string>
+    <string name="scan_add_by_name">名前で追加</string>
+    <string name="scan_pick_from_gallery">ギャラリーから選ぶ</string>
+    <string name="scan_photo_unreadable">この写真は読み取れませんでした。</string>
+    <string name="scan_no_camera_banner">名前でものを追加することもできます。</string>
+    <string name="scan_low_light">少し暗いようです。明るくすると認識しやすくなります。</string>
+    <string name="scan_no_link_app">この端末にはリンクを開けるアプリがありません。</string>
+
+    <!-- Project details &amp; guide -->
+    <string name="project_time">所要時間</string>
+    <string name="project_effort">手間</string>
+    <string name="project_cost">費用</string>
+    <string name="project_free">無料</string>
+    <string name="project_what_you_need">必要なもの</string>
+    <string name="project_you_have_this">これは手元にあります</string>
+    <string name="project_you_have_all">すべて揃っています</string>
+    <string name="project_also_needs">さらに必要: %1$s</string>
+    <string name="project_optional">任意</string>
+    <string name="project_substitutes">代わりになるもの</string>
+    <string name="project_steps">手順</string>
+    <string name="project_see_all_steps">%1$d 手順すべてを見る</string>
+    <string name="project_start">作りはじめる</string>
+    <string name="guide_step_of">%2$d 手順中 %1$d 番目</string>
+    <string name="guide_step">手順 %1$d</string>
+    <string name="guide_done">この手順は完了</string>
+    <string name="guide_back">戻る</string>
+    <string name="guide_next">次へ</string>
+    <string name="guide_finish">完了する</string>
+
+    <!-- Completion -->
+    <string name="complete_title">できあがりました</string>
+    <string name="complete_body">%1$s が完成しました。%2$s の節約と、%3$s のごみ削減です。</string>
+    <string name="complete_stat_project">企画</string>
+    <string name="complete_stat_items">救ったもの</string>
+    <string name="complete_stat_xp">XP</string>
+    <string name="complete_save">作品に保存</string>
+    <string name="complete_share">共有</string>
+    <string name="complete_home">ホームに戻る</string>
+
+    <!-- Discover -->
+    <string name="discover_title">見つける</string>
+    <string name="discover_subtitle">手元にあるものを活かすアイデアと企画を見つけましょう。</string>
+    <string name="discover_search">400 以上の企画を検索</string>
+    <string name="discover_browse">見てまわる</string>
+    <string name="discover_collections">コレクション</string>
+    <string name="discover_view_all">すべて見る</string>
+    <string name="discover_project_count">%1$d 件の企画</string>
+    <string name="discover_cat_storage">収納と整理</string>
+    <string name="discover_cat_garden">庭と植物</string>
+    <string name="discover_cat_kids">子どもと休み</string>
+    <string name="discover_cat_lighting">照明</string>
+    <string name="discover_cat_gifts">贈りもの</string>
+    <string name="discover_cat_repair">買わずに直す</string>
+    <string name="discover_empty_title">見つかりませんでした</string>
+    <string name="discover_empty_body">別の言葉で試すか、下の分類を見てみてください。</string>
+    <string name="discover_all">すべての企画</string>
+    <string name="discover_popular">人気の企画</string>
+    <string name="discover_zero_buy">買わないモード</string>
+    <string name="discover_quick">5 分でできるアイデア</string>
+    <string name="discover_results">%1$d 件</string>
+
+    <!-- Project details extras -->
+    <string name="project_substitute_for">%1$s の代わりに</string>
+    <string name="project_tip">コツ</string>
+    <string name="project_you_need_count">%2$d 中 %1$d</string>
+
+    <!-- Guide extras -->
+    <string name="guide_leave">手順を終了</string>
+
+    <!-- Modes -->
+    <string name="zero_buy_title">買わないモード</string>
+    <string name="zero_buy_subtitle">つい買ってしまうものと、代わりに作れるもの。</string>
+    <string name="zero_buy_toggle_on">Combine はお金のかからないプロジェクトだけを提案します。</string>
+    <string name="zero_buy_toggle_off">オンにすると Combine は無料のプロジェクトだけになります。</string>
+    <string name="zero_buy_turn_off">オフにする</string>
+    <string name="zero_buy_make_instead">買わずに作る</string>
+    <string name="zero_buy_avoided">%1$d 回の買い物を避けました</string>
+    <string name="oneobject_pick">ものをひとつ選ぶ</string>
+    <string name="oneobject_pick_body">持ちものをひとつ選ぶと、再利用のしかたをすべてお見せします。</string>
+    <string name="throwit_pick_body">捨てようとしていたものを選んでください。</string>
+    <string name="throwit_empty_title">まだ何も選ばれていません</string>
+    <string name="throwit_empty_body">上のあなたのものをタップするか写真を使ってください。取っておく価値があるかをお伝えします。</string>
+    <string name="throwit_uses">まだこう使えます</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_projects_title">まだ何もありません</string>
+    <string name="empty_no_projects_body">いくつか追加すれば、すぐに埋まります。</string>
+
+    <!-- Settings leaves -->
+    <string name="confirm_language">選択中</string>
+    <string name="privacy_policy_body">Use What You Have は何も収集しません。\n\nアカウントもログインも解析もありません。このアプリには INTERNET 権限自体がないため、送ろうとしても送れません。\n\n追加したものはすべて — 持ちもの、写真、作品、チャレンジ、設定 — この端末のアプリ専用領域だけに残ります。クラウドバックアップからも、端末間の移行からも除外されています。\n\nカメラ：任意です。撮った写真はアプリ専用領域に残り、アップロードされることはありません。認識はすべて端末内で、アプリに同梱されたモデルによって行われます。\n\n通知：任意です。今日のアイデアは、アプリに同梱された企画の中から端末上で選ばれます。\n\nアプリの外に出るのは、あなた自身がリンクや共有ボタンを押したときだけで、その内容はあなたが選んだアプリに渡されます。\n\n設定からすべてを JSON ファイルに書き出すことも、すべて削除することもできます。アプリをアンインストールしても、すべて消えます。</string>
+    <string name="licenses_body">このアプリはオープンソースソフトウェアの上に作られており、いずれも寛容なライセンスです。\n\nApache License 2.0:\n• AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, Room, DataStore, WorkManager, CameraX)\n• Jetpack Compose と Material 3\n• Google ML Kit — Object Detection と Image Labeling（同梱モデル）\n• Kotlin と Kotlin 標準ライブラリ\n• kotlinx.coroutines, kotlinx.serialization, kotlinx.collections.immutable\n• Koin\n• Lottie for Android\n\nApache License 2.0:\n• Coil\n\nSIL Open Font License 1.1:\n• Inter（Rasmus Andersson）\n• Manrope（Mikhail Sharanda）\n\nこのアプリのどこにも、有料のライブラリ・フォント・アイコン・イラストは使われていません。アイコンはすべてアプリ内でベクターとして描かれ、イラストはすべてコードで生成されています。</string>
+
+    <!-- Creations &amp; favourites -->
+    <string name="creations_title">作品</string>
+    <string name="creations_delete">削除</string>
+    <string name="creations_delete_title">この作品を削除しますか</string>
+    <string name="creations_delete_body">「%1$s」と進捗が削除されます。企画そのものは「見つける」に残ります。</string>
+    <string name="creations_in_progress">進行中</string>
+    <string name="creations_completed">完成</string>
+    <string name="creations_empty_title">まだ何も作っていません</string>
+    <string name="creations_empty_body">小さなものから始めましょう。</string>
+    <string name="favorites_title">お気に入り</string>
+    <string name="favorites_empty_title">まだ何も保存していません</string>
+    <string name="favorites_empty_body">どの企画でもしおりを押せば、ここに残ります。</string>
+
+    <!-- Challenges -->
+    <string name="challenges_streak">%1$d 日連続 🔥</string>
+    <string name="challenges_streak_sub">その調子です、とても順調です</string>
+    <string name="challenges_history">連続記録</string>
+    <string name="challenges_day_of">%2$d 日中 %1$d 日目</string>
+    <string name="challenges_on_fire">絶好調です 🔥</string>
+    <string name="challenges_percent">%1$d%%</string>
+    <string name="challenges_unlock_in">%2$d 日チャンピオンバッジまであと %1$d 日</string>
+    <string name="challenges_unlock_done">%1$d 日チャンピオンバッジを獲得しました</string>
+    <string name="cd_challenges_trophy">金色のトロフィー</string>
+    <string name="challenges_stat_avoided">避けた買い物</string>
+    <string name="challenges_stat_kept">節約できた額</string>
+    <string name="challenges_stat_waste">減らしたごみ</string>
+    <string name="challenges_seven_day">7 日間の記録</string>
+    <string name="challenges_legend_done">達成</string>
+    <string name="challenges_legend_missed">未達成</string>
+    <string name="cd_week_done">%1$s、達成</string>
+    <string name="cd_week_today">%1$s、今日</string>
+    <string name="cd_week_missed">%1$s、未達成</string>
+    <string name="cd_week_upcoming">%1$s、これから</string>
+    <string name="challenges_completed">達成</string>
+    <string name="challenges_missed">未達成</string>
+    <string name="challenges_title">チャレンジ</string>
+    <string name="challenges_state_active">進行中</string>
+    <string name="challenges_state_new">新着</string>
+    <string name="challenges_state_done">達成</string>
+    <string name="challenges_tasks">%1$d / %2$d 件</string>
+    <plurals name="challenges_days">
+        <item quantity="other">%1$d 日間</item>
+    </plurals>
+    <string name="challenges_achievements">実績</string>
+    <string name="challenges_unlocked">解除済み</string>
+    <string name="challenges_locked">未解除</string>
+    <string name="challenges_daily_tip">今日のヒント</string>
+    <string name="challenges_daily_tip_body">今日の小さな一歩が、明日をよくします。</string>
+
+    <!-- Impact -->
+    <string name="impact_headline">%1$d 点を救いました</string>
+    <string name="impact_since">%1$s からごみ箱行きを回避</string>
+    <string name="impact_stat_reused">再利用した数</string>
+    <string name="impact_stat_completed">完成した企画</string>
+    <string name="impact_stat_money">節約できた額</string>
+    <string name="impact_stat_waste">減らしたごみ</string>
+    <string name="impact_last_six">直近 6 か月</string>
+    <string name="impact_by_material">素材別</string>
+    <string name="impact_footnote">保存した企画にもとづく概算です。アップロードは行いません。</string>
+
+    <!-- Profile &amp; settings -->
+    <string name="profile_no_account">アカウント不要 · 完全オフライン</string>
+    <string name="profile_maker_since">%1$s から作っています</string>
+    <string name="profile_reminders_off">リマインダーはオフです</string>
+    <string name="profile_reminders_off_body">通知は届きません</string>
+    <string name="profile_turn_on">オンにする</string>
+    <string name="profile_stat_made">作った数</string>
+    <string name="profile_stat_made_sub">完成した企画</string>
+    <string name="profile_stat_saved">保存した数</string>
+    <string name="profile_stat_saved_sub">保存したアイデア</string>
+    <string name="profile_stat_streak">連続</string>
+    <string name="profile_stat_streak_sub">続けましょう</string>
+    <string name="settings_preferences">設定</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_theme_system">システムに従う</string>
+    <string name="settings_language">言語</string>
+    <string name="language_welcome">ようこそ！</string>
+    <string name="language_subtitle">言語を選んで、今あるものからもっと作りはじめましょう。</string>
+    <string name="language_default">既定</string>
+    <string name="language_continue">続ける</string>
+    <string name="cd_language_hero">地球儀の横に置かれた家庭用品のかご。さまざまな言語のあいさつ付き</string>
+    <string name="settings_units">単位</string>
+    <string name="settings_currency">通貨</string>
+    <string name="settings_reminders">リマインダー</string>
+    <string name="settings_daily_idea">毎日のアイデア</string>
+    <string name="settings_reminder_on">オン、%1$s</string>
+    <string name="settings_reminder_off">オフ</string>
+    <string name="settings_reminder_blocked">ブロック中</string>
+    <string name="settings_my_data">自分のデータ</string>
+    <string name="settings_export">データを書き出す</string>
+    <string name="settings_export_value">JSON</string>
+    <string name="settings_export_failed">書き出しファイルを作成できませんでした。</string>
+    <string name="complete_share_text">手持ちのものだけで %1$s を作りました。新しい材料はゼロです。</string>
+    <string name="settings_clear_items">持ちものを削除</string>
+    <string name="settings_reset">すべてリセット</string>
+    <string name="settings_about">アプリについて</string>
+    <string name="settings_privacy">プライバシーポリシー</string>
+    <string name="settings_licenses">オープンソースライセンス</string>
+    <string name="settings_version">バージョン</string>
+    <string name="settings_privacy_statement">このアプリは完全にオフラインで動作します。アカウントも追跡もデータ収集もありません。すべてこの端末に留まります。</string>
+
+    <!-- Special modes -->
+    <string name="surprise_title">おまかせ ✨</string>
+    <string name="surprise_subtitle">持ちものから、面白いものを選びます</string>
+    <string name="surprise_how">しくみ</string>
+    <string name="surprise_heading">今回のおすすめ</string>
+    <string name="surprise_sub">今あるものから、いいアイデアが見つかりました。</string>
+    <string name="surprise_great_match">相性ばつぐん</string>
+    <string name="surprise_eco">家にも地球にもやさしい</string>
+    <string name="surprise_saves">%1$s の節約</string>
+    <string name="surprise_needs">これで作れます</string>
+    <string name="surprise_why">なぜこれ？</string>
+    <string name="surprise_why_body">どれも手元にあり、組み合わせの相性もいいからです。</string>
+    <string name="surprise_shuffle">もう一度選ぶ</string>
+    <string name="surprise_open">企画を開く</string>
+    <string name="surprise_footer">100%% おまかせ。100%% 手持ちのものから。</string>
+    <string name="whatif_title">もしも</string>
+    <string name="whatif_subtitle">面白い組み合わせを試して、新しいアイデアを</string>
+    <string name="whatif_prompt_lead">もし</string>
+    <string name="whatif_prompt_combine">を組み合わせたら</string>
+    <string name="whatif_prompt_and">と</string>
+    <string name="whatif_lets_see">何が作れるか見てみましょう</string>
+    <string name="whatif_your_items">あなたの持ちもの</string>
+    <string name="whatif_scenarios">別の条件で試す</string>
+    <string name="whatif_ideas">作れるもの</string>
+    <string name="whatif_wild">大胆なアイデア</string>
+    <string name="whatif_feasibility">実現しやすさ</string>
+    <string name="whatif_why_works">うまくいく理由</string>
+    <string name="whatif_more">アイデアをもっと見る</string>
+    <string name="oneobject_title">ひとつのものに、たくさんの用途</string>
+    <string name="oneobject_subtitle">ひとつのものが、どれだけの使い道を持つか見てみましょう。</string>
+    <string name="oneobject_selected">選んだもの</string>
+    <string name="oneobject_lives">%1$d 通りの使い道</string>
+    <string name="oneobject_another_title">別のアイデアがありますか</string>
+    <string name="oneobject_another_body">このものから、自分だけのアイデアを考えることもできます。</string>
+    <string name="throwit_title">捨てる前に</string>
+    <plurals name="throwit_dont">
+        <item quantity="other">捨てないで — %1$d 通りの使い道</item>
+    </plurals>
+    <string name="throwit_recycle">正しく分別して出す</string>
+    <string name="throwit_recycle_body">これを使うアイデアはありません。正しい分別に出して、上から別のものを試してみてください。</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_camera_title">持ちものの写真を追加しますか</string>
+    <string name="dialog_camera_body">写真は端末内に留まります。アップロードは行いません。</string>
+    <string name="dialog_camera_allow">カメラをオンにする</string>
+    <string name="dialog_camera_skip">スキップ</string>
+    <string name="dialog_camera_blocked">写真なしでも追加できます。</string>
+    <string name="dialog_open_settings">設定を開く</string>
+    <string name="dialog_how_title">しくみ</string>
+    <string name="dialog_how_body">持ちものの一覧を読み取り、どれだけ手元にそろっているかで各企画を採点し、上位の中から 1 つ選びます。インターネットもアカウントも不要で、一覧はすべてアプリの中にあります。</string>
+    <string name="dialog_got_it">わかりました</string>
+    <string name="dialog_exit_title">もう終わりますか</string>
+    <string name="dialog_exit_body">途中のアイデアが %1$d 件あります。</string>
+    <string name="dialog_stay">続ける</string>
+    <string name="dialog_exit">終了する</string>
+    <string name="dialog_leave_guide_title">この手順を終了しますか</string>
+    <string name="dialog_leave_guide_body">進捗は保存されています。</string>
+    <string name="dialog_keep_making">作業を続ける</string>
+    <string name="dialog_leave">終了する</string>
+    <string name="dialog_keep_everything">すべて残す</string>
+    <string name="dialog_type_to_confirm">確認するには「%1$s」と入力してください</string>
+    <string name="dialog_clear_items_title">持ちものを削除しますか</string>
+    <string name="dialog_clear_items_body">すべてのものとスキャン記録が削除されます。作品とチャレンジは残ります。</string>
+    <string name="dialog_reset_title">すべてリセットしますか</string>
+    <string name="dialog_reset_body">この端末上のすべてのもの、作品、チャレンジ、設定が削除されます。元に戻せません。</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">かんたん</string>
+    <string name="difficulty_medium">ふつう</string>
+    <string name="difficulty_hard">むずかしい</string>
+
+    <!-- Units -->
+    <string name="unit_minutes">分</string>
+    <string name="unit_hours">時間</string>
+    <string name="units_metric">メートル法</string>
+    <string name="units_imperial">ヤード・ポンド法</string>
+
+    <!-- Generic -->
+    <string name="action_back">戻る</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_search">検索</string>
+    <string name="action_sort">並べ替え</string>
+    <string name="action_filter">絞り込み</string>
+    <string name="action_share">共有</string>
+    <string name="action_delete">削除</string>
+    <string name="action_edit">編集</string>
+    <string name="action_retry">再試行</string>
+    <string name="action_bookmark">しおり</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="profile_rename">名前を変更</string>
+    <string name="profile_rename_body">あいさつに使うだけです。この端末に留まります。</string>
+    <string name="profile_rename_placeholder">お名前</string>
+    <string name="action_favorite_add">お気に入りに追加</string>
+    <string name="action_favorite_remove">お気に入りから削除</string>
+    <string name="action_scan">スキャン</string>
+    <string name="action_add">追加</string>
+    <string name="action_remove">削除</string>
+    <string name="action_more">その他のオプション</string>
+    <string name="action_increase">増やす</string>
+    <string name="action_decrease">減らす</string>
+    <string name="error_generic_title">問題が発生しました</string>
+    <string name="share_app">アプリを共有</string>
+
+    <!-- Accessibility -->
+    <string name="cd_selected_position">%1$s、選択中、%3$d 件中 %2$d 件目</string>
+    <string name="cd_not_selected">%1$s、未選択</string>
+    <string name="cd_splash_shelf">植物、ガラス瓶、本、たたんだ布が並んだ棚</string>
+    <string name="cd_onb_1">丸めた布をつめたガラス瓶と、その横の鉢植え</string>
+    <string name="cd_onb_2">植物、たたんだ毛布、ひも、瓶が入った木箱</string>
+    <string name="cd_onb_3">ランプ、植物、電飾入りの瓶、メモボードが置かれた机</string>
+    <string name="cd_notif_box">植物、瓶、たたんだデニム、素焼きの鉢が入った「持ちもの」と書かれた箱</string>
+    <string name="cd_home_basket">工作の材料が入ったかご</string>
+    <string name="cd_scan_photo">撮ったばかりの写真</string>
+    <plurals name="cd_home_streak">
+        <item quantity="other">%1$d 日連続。チャレンジが解除されます。</item>
+    </plurals>
+
+</resources>
